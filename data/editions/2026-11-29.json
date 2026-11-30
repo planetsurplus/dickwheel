@@ -1,30 +1,86 @@
 {
   "date": "2026-11-29",
-  "compiled": "03:32 AKST",
-  "window": "Nov. 28–29, 2026",
-  "summary": "Alaska State Troopers reported two incidents in the Fairbanks area on Nov. 29: a criminal summons for driving with a canceled license after a traffic stop on Van Horn Road, and a collision under investigation on the Richardson Highway at Delta Junction. Three further items reached the police and trooper feeds after Saturday evening: a disorderly conduct arrest on East Cowles Street in Fairbanks, a domestic violence assault arrest at Tok on which the man was remanded to the Fairbanks jail, and assault charges referred to prosecutors after a report at North Pole. No criminal case was filed at the Fairbanks, Nenana, Healy or Delta Junction courthouses between Saturday afternoon and Sunday morning. The Alaska Court System's weekly charges report, covering Nov. 22 to Nov. 28, lists 39 Fairbanks cases and no cases at Nenana, Healy or Delta Junction; it also lists case 4FA-26-02346CR, which the court's own online case database returns no record of, and omits case 4FA-26-02342CR, which that database holds in full.",
+  "compiled": "17:20 AKST",
+  "window": "Nov. 28-29, 2026",
+  "summary": "The Fairbanks court opened three criminal cases on Sunday afternoon, Nov. 29, all three on offenses dated Nov. 28: three domestic violence assault counts against one defendant, one of them assault with a child present; a domestic violence assault count behind a Saturday night arrest on Cowles Street; and a third case on which no charging document has yet been filed. Alaska State Troopers reported a Fairbanks arrest for violating a domestic violence protective order, a criminal summons for driving with a canceled license after a traffic stop on Van Horn Road, and a collision under investigation on the Richardson Highway at Delta Junction. Two further items reached the trooper feed from Saturday: a domestic violence assault arrest at Tok on which the man was remanded to the Fairbanks jail, and assault charges referred to prosecutors after a report at North Pole. The Alaska Court System's weekly charges report covers Nov. 22 to Nov. 28 and lists 39 Fairbanks cases and no cases at Nenana, Healy or Delta Junction; the three cases opened on Nov. 29 fall outside that window and do not appear in it. The report also lists case 4FA-26-02346CR, which the court's online case database returns no record of, and omits case 4FA-26-02342CR, which that database holds in full.",
   "commentary": null,
   "entries": [
     {
-      "id": "dwlc-summons-van-horn",
-      "date": "2026-11-29",
+      "id": "dv-assault-child-miller",
+      "date": "2026-11-28",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02366CR"
+      ],
+      "title": "Domestic violence assault and child-present charges: Nikita Marie Paniyag Miller",
+      "body": [
+        "Nikita Marie Paniyag Miller is charged with two counts of assault in the fourth degree - recklessly causing physical injury to another person - and one count of assault when a child is present, which is committing a fourth-degree assault in a child's presence. All three counts are Class A misdemeanors and all three are recorded by the court as domestic violence related.",
+        "The offense date on all three counts is Nov. 28 and the offense location is Fairbanks. The case was opened on Nov. 29 and she was arraigned the same afternoon.",
+        "Case 4FA-26-02366CR. A pre-trial conference is set for Jan. 21, 2027 and a trial week for Feb. 1, 2027. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02366CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-murkowski",
+      "date": "2026-11-28",
+      "time": "23:56",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003613",
+        "4FA-26-02365CR"
+      ],
+      "title": "Assault arrest: Kristen Cole Murkowski",
+      "body": [
+        "Kristen Cole Murkowski, 60, was arrested on a charge of assault in the fourth degree - recklessly causing physical injury to another person - a Class A misdemeanor on the court file, which also records the count as domestic violence related. 900 block of Cowles Street, Fairbanks, Nov. 28 at 11:56 p.m.; Fairbanks Police.",
+        "Police case 26003613. A court case was opened on Nov. 29, case 4FA-26-02365CR, and she was arraigned that afternoon. A pre-trial conference is set for Jan. 28, 2027 and a trial week for Feb. 8, 2027. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Nov. 28",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02365CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-protective-order-boyles",
+      "date": "2026-11-28",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
-      "category": "other",
-      "severity": "other",
+      "category": "violent",
+      "severity": "misdemeanor",
       "cases": [
-        "AK26117053"
+        "AK26116826",
+        "4FA-26-02362CR"
       ],
-      "title": "Criminal summons: driving while license canceled",
+      "title": "Violating a protective order: Isaac Henry Boyles",
       "body": [
-        "A driver was issued a criminal summons for driving while license revoked or canceled — driving after a license has been taken away — after a traffic stop in Fairbanks on Nov. 29. The trooper dispatch does not name the driver and gives no charge classification.",
-        "Troopers say they stopped the vehicle after watching it fail to stop before entering Van Horn Road from the Club Soda parking lot, and that the driver was found to be operating with a canceled driver's license. The driver also received a citation for the traffic violation. No arrest was made and the vehicle was released to a licensed driver.",
-        "No court file has been opened."
+        "Isaac Henry Boyles is charged with violating a domestic violence protective order - knowingly breaching a term of a protective order - a Class A misdemeanor, recorded by the court as domestic violence related. The offense date is Nov. 28 and the offense location is Fairbanks.",
+        "Troopers say they responded to a disturbance at a Fairbanks apartment on Nov. 28, located him inside, and determined he had violated an active protective order by maintaining contact with the protected party. Troopers say he was arrested for violating a protective order and for unlawful contact in the first degree; the charging document carries the protective-order count only.",
+        "Case 4FA-26-02362CR. He was arraigned on Nov. 28 and a pre-trial conference is set for Jan. 21, 2027. He is charged, not convicted."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Nov. 29",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=11/29/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02362CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -37,12 +93,13 @@
       "category": "other",
       "severity": "misdemeanor",
       "cases": [
-        "26003611"
+        "26003611",
+        "4FA-26-02364CR"
       ],
       "title": "Disorderly conduct arrest: Logan Jeffery Lucas",
       "body": [
-        "Logan Jeffery Lucas, 32, was arrested on a charge of disorderly conduct — loud noise disturbing neighbors — recorded by police as a misdemeanor. 1600 block of East Cowles Street, Fairbanks, Nov. 28 at 7:49 p.m.; Fairbanks Police.",
-        "Police case 26003611. No criminal case has been opened in his name at the Fairbanks court."
+        "Logan Jeffery Lucas, 32, was arrested on a charge of disorderly conduct - loud noise disturbing neighbors - recorded by police as a misdemeanor. 1600 block of East Cowles Street, Fairbanks, Nov. 28 at 7:49 p.m.; Fairbanks Police.",
+        "Police case 26003611. A court case was opened on Nov. 29, case 4FA-26-02364CR, with an arraignment set for Dec. 4. No charging document has been filed, so the court record states no charge."
       ],
       "sources": [
         {
@@ -50,8 +107,30 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, case 4FA-26-02364CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dwlc-summons-van-horn",
+      "date": "2026-11-29",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26117053"
+      ],
+      "title": "Criminal summons: driving while license canceled",
+      "body": [
+        "A driver was issued a criminal summons for driving while license revoked or canceled - driving after a license has been taken away - after a traffic stop in Fairbanks on Nov. 29. The trooper dispatch does not name the driver and gives no charge classification.",
+        "Troopers say they stopped the vehicle after watching it fail to stop before entering Van Horn Road from the Club Soda parking lot, and that the driver was found to be operating with a canceled driver's license. The driver also received a citation for the traffic violation. No arrest was made and the vehicle was released to a licensed driver."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Nov. 29",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=11/29/2026+12:00:00+AM"
         }
       ]
     },
@@ -68,9 +147,9 @@
       ],
       "title": "Domestic violence assault arrest: Lake Heuer",
       "body": [
-        "Lake Heuer, 48, of Tok was arrested on charges of domestic violence assault in the second degree and domestic violence assault in the fourth degree. Assault in the second degree is a Class B felony under Alaska law, punishable by up to 10 years; assault in the fourth degree is a Class A misdemeanor.",
+        "Lake Heuer, 48, of Tok was arrested on charges of domestic violence assault in the second degree - causing injury with a weapon - and domestic violence assault in the fourth degree. Assault in the second degree is a Class B felony under Alaska law, punishable by up to 10 years; assault in the fourth degree is a Class A misdemeanor.",
         "Troopers say they responded to a report of a disturbance in Tok at 3:46 p.m. on Nov. 28 and that an investigation determined Heuer had committed domestic violence assault. Troopers say he was to be remanded to the Fairbanks Correctional Center.",
-        "Tok is outside the Fairbanks area; the arrest is listed here because of the remand to Fairbanks. No court file has been opened and no charge classification appears on the court record."
+        "Tok is outside the Fairbanks area; the arrest is listed here because of the remand to Fairbanks. He is arrested, not convicted."
       ],
       "sources": [
         {
@@ -92,16 +171,12 @@
       "title": "Assault charges referred to prosecutors: Victoria Patsy",
       "body": [
         "Troopers say an investigation at a residence off Repp Road in North Pole on Nov. 28 determined that Victoria Patsy assaulted a family member in the presence of a minor, and that charges of assault in the fourth degree and assault in the presence of a child are being forwarded to the district attorney's office.",
-        "No charge has been filed in court. The case database holds no 2026 file in that name."
+        "A referral to prosecutors is not a charging document, and the court record states no charge."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Nov. 28",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=11/28/2026+12:00:00+AM"
-        },
-        {
-          "label": "Alaska CourtView",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -130,7 +205,7 @@
     }
   ],
   "filings": {
-    "window": "Nov. 22–28, 2026",
+    "window": "Nov. 22-28, 2026",
     "courts": [
       {
         "court": "Fairbanks (4FA)",
@@ -149,116 +224,69 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02366CR",
+        "defendant": "Miller, Nikita Marie Paniyag",
+        "charges": "Two counts assault 4, recklessly injure; assault when a child is present - all three domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02365CR",
+        "defendant": "Murkowski, Kristen Cole",
+        "charges": "Assault 4, recklessly injure, domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02364CR",
+        "defendant": "Lucas, Logan F",
+        "charges": "Charging document pending or not filed",
+        "felony": false
+      },
+      {
+        "case": "4NE-26-00111CR",
+        "defendant": "Canyurt, Haydar",
+        "charges": "Charging document pending or not filed; offense location Coldfoot",
+        "felony": false
+      }
+    ]
   },
   "open_cases": [
     {
-      "case": "4FA-26-02308CR",
-      "defendant": "Geuea, Donald Lawrence",
-      "level": "",
-      "charges": "",
-      "next": "Arraignment Dec. 2, 2026",
+      "case": "4FA-26-02366CR",
+      "defendant": "Miller, Nikita Marie Paniyag",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts assault 4, recklessly injure; assault when a child is present - all three domestic violence related",
+      "next": "Pre-trial Jan. 21, 2027",
       "judge": "",
-      "last_docket": "2026-11-25"
+      "last_docket": "2026-11-29"
     },
     {
-      "case": "4FA-26-01857CR",
-      "defendant": "Clarke, Brenden James",
+      "case": "4FA-26-02365CR",
+      "defendant": "Murkowski, Kristen Cole",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, recklessly injure, domestic violence related",
+      "next": "Pre-trial Jan. 28, 2027",
+      "judge": "",
+      "last_docket": "2026-11-29"
+    },
+    {
+      "case": "4FA-26-02364CR",
+      "defendant": "Lucas, Logan F",
       "level": "",
-      "charges": "Fugitive from justice",
+      "charges": "Charging document pending or not filed",
+      "next": "Arraignment Dec. 4, 2026",
+      "judge": "",
+      "last_docket": ""
+    },
+    {
+      "case": "4NE-26-00111CR",
+      "defendant": "Canyurt, Haydar",
+      "level": "",
+      "charges": "Charging document pending or not filed; offense location Coldfoot",
       "next": "No hearing calendared",
       "judge": "",
-      "last_docket": "2026-11-24"
-    },
-    {
-      "case": "4FA-26-01826CR",
-      "defendant": "Burks, Joshua Jon",
-      "level": "",
-      "charges": "",
-      "next": "Omnibus hearing Jan. 21, 2027",
-      "judge": "",
-      "last_docket": "2026-11-20"
-    },
-    {
-      "case": "4FA-26-01818CR",
-      "defendant": "Ostlund, William Bruce",
-      "level": "",
-      "charges": "",
-      "next": "Calendar call Dec. 22, 2026",
-      "judge": "",
-      "last_docket": "2026-11-17"
-    },
-    {
-      "case": "4FA-26-01890CR",
-      "defendant": "Claxton, Dante Nathaniel Larry",
-      "level": "Unclassified felony",
-      "charges": "Kidnapping",
-      "next": "Calendar call Dec. 22, 2026",
-      "judge": "",
-      "last_docket": "2026-11-17"
-    },
-    {
-      "case": "4NE-26-00095CR",
-      "defendant": "Hansen, Lillybeth Elyce",
-      "level": "",
-      "charges": "",
-      "next": "Calendar call Dec. 22, 2026",
-      "judge": "",
-      "last_docket": "2026-11-17"
-    },
-    {
-      "case": "4DJ-26-00058CR",
-      "defendant": "Parlin, Sara Mae",
-      "level": "",
-      "charges": "",
-      "next": "Rural calendar call Jan. 19, 2027",
-      "judge": "",
-      "last_docket": "2026-11-17"
-    },
-    {
-      "case": "4FA-24-02118CR",
-      "defendant": "Sarten, Cedar Mae",
-      "level": "",
-      "charges": "",
-      "next": "Sentencing Jan. 29, 2027",
-      "judge": "",
-      "last_docket": "2026-11-09"
-    },
-    {
-      "case": "4FA-26-01896CR",
-      "defendant": "Moff, Amanda Elizabeth",
-      "level": "Class C felony",
-      "charges": "Tampering",
-      "next": "Omnibus hearing Jan. 28, 2027",
-      "judge": "",
-      "last_docket": "2026-11-05"
-    },
-    {
-      "case": "4NE-24-00034CR",
-      "defendant": "Forness, Joseph Trygve",
-      "level": "",
-      "charges": "",
-      "next": "Omnibus hearing Dec. 3, 2026",
-      "judge": "",
-      "last_docket": "2026-11-04"
-    },
-    {
-      "case": "4FA-26-01644CR",
-      "defendant": "Rudolph-Munro, Cody Steven",
-      "level": "",
-      "charges": "",
-      "next": "Case disposed Oct. 14, 2026; remaining hearings vacated",
-      "judge": "",
-      "last_docket": "2026-10-14"
-    },
-    {
-      "case": "4FA-26-00112CR",
-      "defendant": "Davenport, Brian Jeffery",
-      "level": "",
-      "charges": "Murder in the first degree (dismissed)",
-      "next": "Charge dismissed Oct. 9, 2026 on a finding of incompetence",
-      "judge": "",
-      "last_docket": "2026-10-09"
+      "last_docket": ""
     },
     {
       "case": "4FA-26-02363CR",
@@ -381,7 +409,7 @@
       "case": "4FA-26-02350CR",
       "defendant": "Verbus, Jr, Adam Dwayne",
       "level": "Class A misdemeanor",
-      "charges": "Assault 4, recklessly injure; criminal mischief 5 — both domestic violence related",
+      "charges": "Assault 4, recklessly injure; criminal mischief 5 - both domestic violence related",
       "next": "Pre-trial Jan. 21, 2027",
       "judge": "",
       "last_docket": "2026-11-26"
@@ -408,7 +436,7 @@
       "case": "4FA-26-02347CR",
       "defendant": "Weeks, Isaiah Joseph",
       "level": "Class A misdemeanor",
-      "charges": "Unlawful contact and violating felony release conditions — the weekly court report prints 30 counts, the case database serves 5",
+      "charges": "Unlawful contact and violating felony release conditions - the weekly court report prints 30 counts, the case database serves 5",
       "next": "No hearing calendared; warrant issued",
       "judge": "",
       "last_docket": "2026-11-27"
@@ -534,7 +562,7 @@
       "case": "4FA-26-02333CR",
       "defendant": "Heller, Levi Richard",
       "level": "Class A misdemeanor",
-      "charges": "Assault 4, recklessly injure; assault when a child is present — both domestic violence related",
+      "charges": "Assault 4, recklessly injure; assault when a child is present - both domestic violence related",
       "next": "Pre-trial Jan. 7, 2027",
       "judge": "",
       "last_docket": "2026-11-24"
@@ -619,6 +647,114 @@
       "next": "Pre-trial Jan. 21, 2027",
       "judge": "",
       "last_docket": "2026-11-27"
+    },
+    {
+      "case": "4FA-26-02308CR",
+      "defendant": "Geuea, Donald Lawrence",
+      "level": "",
+      "charges": "",
+      "next": "Arraignment Dec. 2, 2026",
+      "judge": "",
+      "last_docket": "2026-11-25"
+    },
+    {
+      "case": "4FA-26-01857CR",
+      "defendant": "Clarke, Brenden James",
+      "level": "",
+      "charges": "Fugitive from justice",
+      "next": "No hearing calendared",
+      "judge": "",
+      "last_docket": "2026-11-24"
+    },
+    {
+      "case": "4FA-26-01826CR",
+      "defendant": "Burks, Joshua Jon",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing Jan. 21, 2027",
+      "judge": "",
+      "last_docket": "2026-11-20"
+    },
+    {
+      "case": "4FA-26-01818CR",
+      "defendant": "Ostlund, William Bruce",
+      "level": "",
+      "charges": "",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4FA-26-01890CR",
+      "defendant": "Claxton, Dante Nathaniel Larry",
+      "level": "Unclassified felony",
+      "charges": "Kidnapping",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4NE-26-00095CR",
+      "defendant": "Hansen, Lillybeth Elyce",
+      "level": "",
+      "charges": "",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4DJ-26-00058CR",
+      "defendant": "Parlin, Sara Mae",
+      "level": "",
+      "charges": "",
+      "next": "Rural calendar call Jan. 19, 2027",
+      "judge": "",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4FA-24-02118CR",
+      "defendant": "Sarten, Cedar Mae",
+      "level": "",
+      "charges": "",
+      "next": "Sentencing Jan. 29, 2027",
+      "judge": "",
+      "last_docket": "2026-11-09"
+    },
+    {
+      "case": "4FA-26-01896CR",
+      "defendant": "Moff, Amanda Elizabeth",
+      "level": "Class C felony",
+      "charges": "Tampering",
+      "next": "Omnibus hearing Jan. 28, 2027",
+      "judge": "",
+      "last_docket": "2026-11-05"
+    },
+    {
+      "case": "4NE-24-00034CR",
+      "defendant": "Forness, Joseph Trygve",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing Dec. 3, 2026",
+      "judge": "",
+      "last_docket": "2026-11-04"
+    },
+    {
+      "case": "4FA-26-01644CR",
+      "defendant": "Rudolph-Munro, Cody Steven",
+      "level": "",
+      "charges": "",
+      "next": "Case disposed Oct. 14, 2026; remaining hearings vacated",
+      "judge": "",
+      "last_docket": "2026-10-14"
+    },
+    {
+      "case": "4FA-26-00112CR",
+      "defendant": "Davenport, Brian Jeffery",
+      "level": "",
+      "charges": "Murder in the first degree (dismissed)",
+      "next": "Charge dismissed Oct. 9, 2026 on a finding of incompetence",
+      "judge": "",
+      "last_docket": "2026-10-09"
     }
   ],
   "sources": [
@@ -635,11 +771,11 @@
       "url": "https://records.courts.alaska.gov/eaccess/home.page"
     },
     {
-      "name": "Alaska Court System — criminal charges filed (weekly)",
+      "name": "Alaska Court System - criminal charges filed (weekly)",
       "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
     },
     {
-      "name": "Alaska Court System — criminal cases disposed",
+      "name": "Alaska Court System - criminal cases disposed",
       "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
     },
     {
