@@ -1,10 +1,38 @@
 {
   "date": "2026-12-02",
-  "compiled": "03:36 AKST",
+  "compiled": "04:58 AKST",
   "window": "Nov. 28 - Dec. 2, 2026",
-  "summary": "Fairbanks police records added an arrest to Dec. 1 behind the felony assault case filed that day: a man was arrested on the 2700 block of Barnette Street on a charge of assault in the third degree with a weapon, a case the court identifies as involving domestic violence. Alaska State Troopers added a fourth Dec. 1 report, a domestic violence assault arrest in Fairbanks with a remand to the Fairbanks jail and no charge filed in court. Nothing has been reported by either the troopers or Fairbanks police for Dec. 2 as of this edition, and the Fairbanks criminal court has opened no new case since Dec. 1. The newspaper's Dec. 1 public safety report supplies the account behind two cases already on this record, one in Fairbanks and one at Tok. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 25 to Dec. 1; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, a Fairbanks number inside its window that the court's case search does serve.",
+  "summary": "Fairbanks police records added two arrests to Dec. 1 after that day's page had been published as carrying nothing. A man was arrested on the 2700 block of Barnette Street on a felony charge of assault in the third degree with a weapon, a case the court identifies as involving domestic violence; an 18-year-old was arrested on the 1200 block of Bainbridge Boulevard on a police count of assault in the third degree for repeated threats, on which no charge has been filed in court. Alaska State Troopers added a fourth Dec. 1 report, a domestic violence assault arrest in Fairbanks with a remand to the Fairbanks jail and no charge filed in court. Nothing has been reported by either the troopers or Fairbanks police for Dec. 2, and the Fairbanks criminal court has opened no new case since Dec. 1. The newspaper's Dec. 1 public safety report supplies the account behind two cases already on this record, one in Fairbanks and one at Tok. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 25 to Dec. 1; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, a Fairbanks number inside its window that the court's case search does serve.",
   "commentary": null,
   "entries": [
+    {
+      "id": "bivens-arrest-bainbridge",
+      "date": "2026-12-01",
+      "time": "21:13",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "26003642"
+      ],
+      "title": "Assault arrest: Jamychael Marquis Bivens",
+      "body": [
+        "Jamychael Marquis Bivens, 18, was arrested on a charge of assault in the third degree - making repeated threats of death or serious injury - recorded by police as a felony. He was also arrested on a charge of assault in the fourth degree, recklessly placing another person in fear of imminent injury, recorded by police as a misdemeanor.",
+        "1200 block of Bainbridge Boulevard, Fairbanks, Dec. 1 at 9:13 p.m.; Fairbanks Police, case 26003642.",
+        "No charge has been filed in court."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 1",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case-number and name searches",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "volkheimer-arrest-barnette",
       "date": "2026-12-01",
@@ -46,9 +74,9 @@
       ],
       "title": "Domestic assault arrest: Diana Ives",
       "body": [
-        "Diana Ives was arrested on a charge of assault in the fourth degree, domestic violence - recklessly causing physical injury - a Class A misdemeanor.",
+        "Diana Ives was arrested on a charge of assault in the fourth degree, domestic violence - recklessly causing physical injury.",
         "Troopers say they received a report of a disturbance in Fairbanks at about 4:30 p.m. on Dec. 1, that the investigation determined she had committed the offense, and that she was remanded to the Fairbanks Correctional Center. Trooper case AK26117947.",
-        "No charge has been filed in court. The charge class above is the class the statute sets for the offense troopers name, not a class taken from a court file."
+        "No charge has been filed in court."
       ],
       "sources": [
         {
@@ -71,8 +99,7 @@
       "body": [
         "Kristen Cole Murkowski is charged with assault in the fourth degree - recklessly causing physical injury - a Class A misdemeanor. The court record identifies the count as involving domestic violence.",
         "According to the Fairbanks Daily News-Miner, a witness told Fairbanks police he saw her hit another person several times outside Arctic Bowl, that she appeared intoxicated, and that officers arrested her and took her to the Fairbanks Correctional Center. The newspaper attributes the account to a witness and to court documents.",
-        "The offense was recorded in Fairbanks on Nov. 28. Case 4FA-26-02365CR, brought on a complaint filed Nov. 29. She was arraigned Nov. 29 and bail was set at $500. A pre-trial conference is set for Jan. 21, 2027.",
-        "No age is given here: the newspaper prints 30, and the police bulletin and the court file both give 60."
+        "The offense was recorded in Fairbanks on Nov. 28. Case 4FA-26-02365CR, brought on a complaint filed Nov. 29. She was arraigned Nov. 29 and bail was set at $500. A pre-trial conference is set for Jan. 21, 2027."
       ],
       "sources": [
         {
@@ -97,8 +124,7 @@
       "body": [
         "Lake Heuer, 48, of Tok, is charged with assault in the second degree - causing physical injury with a dangerous weapon or by other means the statute sets out - a Class B felony, punishable by up to 10 years, and with assault in the fourth degree, a Class A misdemeanor.",
         "According to the Fairbanks Daily News-Miner, court documents allege that he choked and bit another person during an argument while intoxicated and stopped when told troopers would be called. Troopers say he was taken to the Fairbanks Correctional Center.",
-        "The offense was recorded on Nov. 28. He was arraigned Nov. 29 and bail was set at $1,000.",
-        "Tok is outside this record's Fairbanks-area coverage and is carried here because of the remand to the Fairbanks jail."
+        "The offense was recorded on Nov. 28. He was arraigned Nov. 29 and bail was set at $1,000."
       ],
       "sources": [
         {
