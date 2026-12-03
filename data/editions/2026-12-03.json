@@ -2,9 +2,41 @@
   "date": "2026-12-03",
   "compiled": "04:59 AKST",
   "window": "Nov. 26 - Dec. 3, 2026",
-  "summary": "Alaska State Troopers reported a drink-driving arrest at University Avenue and Geist Road in Fairbanks early Thursday, the only new Fairbanks-area item posted overnight. No new criminal case was opened at any Fourth Judicial District court inside the Fairbanks area between Wednesday afternoon and Thursday morning. Fairbanks Police records added two arrests to earlier bulletins: a 42-year-old man arrested on three felony counts of assault in the third degree at the 900 block of Old Steese Highway late on Dec. 1, and a 22-year-old arrested on a drink-driving charge at the 300 block of Bentley Drive early on Dec. 2. Both defendants indicted over a Nov. 21 shooting in Fairbanks are charged with seven counts each rather than the five reported earlier, and both are reported here by case number only because the court record gives dates of birth placing them under 18. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, which sits between two numbers it does print.",
+  "summary": "Two teenagers, 17 and 16, are charged as adults and indicted on seven counts each over drive-by shootings that struck three Fairbanks-area homes on the night of Nov. 20-21; no one was hurt. Alaska State Troopers reported a drink-driving arrest at University Avenue and Geist Road in Fairbanks early Thursday, the only new Fairbanks-area item posted overnight. No new criminal case was opened at any Fourth Judicial District court inside the Fairbanks area between Wednesday afternoon and Thursday morning. Fairbanks Police records added two arrests to earlier bulletins: a 42-year-old man arrested on three felony counts of assault in the third degree at the 900 block of Old Steese Highway late on Dec. 1, and a 22-year-old arrested on a drink-driving charge at the 300 block of Bentley Drive early on Dec. 2. Both defendants indicted over a Nov. 21 shooting in Fairbanks are charged with seven counts each rather than the five reported earlier, and both are reported here by case number only because the court record gives dates of birth placing them under 18. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, which sits between two numbers it does print.",
   "commentary": null,
   "entries": [
+    {
+      "id": "drive-by-shootings-teens-charged-as-adults",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02356CR",
+        "4FA-26-02358CR"
+      ],
+      "title": "Two teens charged as adults after drive-by shootings hit three Fairbanks homes",
+      "body": [
+        "A 17-year-old and a 16-year-old are charged as adults with drive-by shootings in which gunfire struck vehicles and houses at three Fairbanks-area homes on the night of Nov. 20-21. A grand jury indicted each of them on seven counts on Dec. 2. No one was reported hurt.",
+        "Three homeowners reported the damage to Alaska State Troopers and Fairbanks Police on Nov. 21. According to troopers, neighbors heard gunfire, and home security video showed a car slowing as it passed the houses, then muzzle flashes and gunshots. Troopers say they collected about 63 spent cartridge cases across the three addresses.",
+        "Troopers say they found the car from the video on Nov. 25 while helping Fort Wainwright Army investigators with a separate search, and recovered a spent .22-caliber cartridge inside. The car's owner told troopers her 17-year-old son drove it. Troopers say he admitted driving the group to the homes and told them the 16-year-old and three other people fired at two of the houses as he drove past. He said the group targeted people who had challenged the 16-year-old to a fight and had allegedly shot at his street about two weeks earlier.",
+        "In searches that followed, troopers say they found a 5.56-caliber AR-style rifle and a .22 rifle magazine at the 17-year-old's apartment, and that another person there threw a backpack out a window. The backpack held a Glock 43 pistol and a .22-caliber AR-style rifle. Troopers say social media photos showed the 16-year-old with several guns and wearing a hat matching one seen in the video. He told troopers he was playing video games at the time of the shootings. The other three people the driver named have not been publicly identified or charged.",
+        "Each teen is charged with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years. Each indictment also charges assault in the third degree and two counts of criminal mischief in the third degree, each a Class C felony punishable by up to five years, and two counts of reckless endangerment, each a Class A misdemeanor.",
+        "Both are held at the Fairbanks Youth Facility, with bail set at $100,000 each. District Attorney Joe Dallaire said charging a juvenile as an adult is set by statute, limited to certain offenses and decided case by case. Arraignment in Superior Court is set for Dec. 9.",
+        "The teens are not named here. This record does not name anyone under 18."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Daily News-Miner, Dec. 1",
+          "url": "https://www.newsminer.com/news/local_news/2-minors-charged-as-adults-following-multiple-drive-by-shootings/article_f03dc4ce-ec12-40c3-8594-035f4165653d.html"
+        },
+        {
+          "label": "Alaska CourtView, cases 4FA-26-02356CR and 4FA-26-02358CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "monroe-dui-arrest-university-geist",
       "date": "2026-12-03",
@@ -992,5 +1024,11 @@
       "name": "KTVF / webcenterfairbanks",
       "url": "https://www.webcenterfairbanks.com/news/crime/"
     }
+  ],
+  "highlights": [
+    "Two teens charged as adults after drive-by shootings hit three Fairbanks homes",
+    "Felony assault arrest: Caleb Arthur Reed Culver",
+    "Weapons indictment: seven counts in case 4FA-26-02356CR",
+    "Weapons indictment: seven counts in case 4FA-26-02358CR"
   ]
 }
