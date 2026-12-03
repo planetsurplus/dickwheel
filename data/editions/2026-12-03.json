@@ -1,10 +1,34 @@
 {
   "date": "2026-12-03",
-  "compiled": "03:44 AKST",
+  "compiled": "04:59 AKST",
   "window": "Nov. 26 - Dec. 3, 2026",
-  "summary": "No new criminal case was opened at any Fourth Judicial District court inside the Fairbanks area between Wednesday afternoon and early Thursday, and neither the Alaska State Troopers nor Fairbanks Police had posted anything for Thursday at the time of this reading. Fairbanks Police records added an arrest to Tuesday's bulletin: a 42-year-old Fairbanks man arrested on three felony counts of assault in the third degree at the 900 block of Old Steese Highway late on Dec. 1, the arrest behind a court file opened the next day. A second arrest was added to Wednesday's bulletin, on a charge of driving under the influence. Both defendants indicted over a Nov. 21 shooting in Fairbanks are charged with seven counts each rather than the five reported earlier, and both are reported here by case number only because the court record gives dates of birth placing them under 18. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week.",
+  "summary": "Alaska State Troopers reported a drink-driving arrest at University Avenue and Geist Road in Fairbanks early Thursday, the only new Fairbanks-area item posted overnight. No new criminal case was opened at any Fourth Judicial District court inside the Fairbanks area between Wednesday afternoon and Thursday morning. Fairbanks Police records added two arrests to earlier bulletins: a 42-year-old man arrested on three felony counts of assault in the third degree at the 900 block of Old Steese Highway late on Dec. 1, and a 22-year-old arrested on a drink-driving charge at the 300 block of Bentley Drive early on Dec. 2. Both defendants indicted over a Nov. 21 shooting in Fairbanks are charged with seven counts each rather than the five reported earlier, and both are reported here by case number only because the court record gives dates of birth placing them under 18. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, which sits between two numbers it does print.",
   "commentary": null,
   "entries": [
+    {
+      "id": "monroe-dui-arrest-university-geist",
+      "date": "2026-12-03",
+      "time": "00:00",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "AK26118433"
+      ],
+      "title": "DUI arrest: William Monroe",
+      "body": [
+        "William Monroe, 22, was arrested on a charge of driving under the influence - driving while impaired by alcohol.",
+        "Troopers say they stopped a dark sedan at about midnight on Dec. 3, that a drink-driving investigation followed around University Avenue and Geist Road, and that Monroe was arrested and remanded to the Fairbanks Correctional Center.",
+        "University Avenue and Geist Road, Fairbanks, Dec. 3 at about 12 a.m.; Alaska State Troopers. Trooper case AK26118433."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 3",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
     {
       "id": "culver-assault-arrest-old-steese",
       "date": "2026-12-01",
@@ -20,7 +44,7 @@
       "title": "Felony assault arrest: Caleb Arthur Reed Culver",
       "body": [
         "Caleb Arthur Reed Culver, 42, is charged with three counts of assault in the third degree - placing another person in fear of injury with a dangerous weapon - each a Class C felony, punishable by up to five years.",
-        "According to the Fairbanks Police daily bulletin, Culver was arrested at the 900 block of Old Steese Highway, Fairbanks, at 11:48 p.m. on Dec. 1 on three counts the bulletin records as felonies. Police case 26003644.",
+        "According to Fairbanks Police, Culver was arrested at the 900 block of Old Steese Highway, Fairbanks, at 11:48 p.m. on Dec. 1. Police case 26003644.",
         "Case 4FA-26-02385CR, brought on a complaint filed Dec. 2. He was arraigned the same afternoon and preliminary hearings are set for Dec. 10 and Dec. 22."
       ],
       "sources": [
@@ -48,8 +72,8 @@
       ],
       "title": "DUI arrest: Ezra Bryan Hunt",
       "body": [
-        "Ezra Bryan Hunt, 22, was arrested on a charge of driving under the influence with a blood alcohol level of .08 or more - driving with a blood alcohol level above the legal limit - recorded by police as a misdemeanor. The court file charges driving under the influence, a Class A misdemeanor.",
-        "300 block of Bentley Drive, Fairbanks, Dec. 2 at 12:24 a.m.; Fairbanks Police. Police case 26003646.",
+        "Ezra Bryan Hunt, 22, is charged with driving under the influence - driving with a blood alcohol level above the legal limit - a Class A misdemeanor.",
+        "According to Fairbanks Police, Hunt was arrested at the 300 block of Bentley Drive, Fairbanks, at 12:24 a.m. on Dec. 2. Police case 26003646.",
         "Case 4FA-26-02381CR; arraignment Dec. 8."
       ],
       "sources": [
