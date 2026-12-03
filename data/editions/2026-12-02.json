@@ -1,10 +1,125 @@
 {
   "date": "2026-12-02",
-  "compiled": "04:58 AKST",
-  "window": "Nov. 28 - Dec. 2, 2026",
-  "summary": "Fairbanks police records added two arrests to Dec. 1 after that day's page had been published as carrying nothing. A man was arrested on the 2700 block of Barnette Street on a felony charge of assault in the third degree with a weapon, a case the court identifies as involving domestic violence; an 18-year-old was arrested on the 1200 block of Bainbridge Boulevard on a police count of assault in the third degree for repeated threats, on which no charge has been filed in court. Alaska State Troopers added a fourth Dec. 1 report, a domestic violence assault arrest in Fairbanks with a remand to the Fairbanks jail and no charge filed in court. Nothing has been reported by either the troopers or Fairbanks police for Dec. 2, and the Fairbanks criminal court has opened no new case since Dec. 1. The newspaper's Dec. 1 public safety report supplies the account behind two cases already on this record, one in Fairbanks and one at Tok. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 25 to Dec. 1; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, a Fairbanks number inside its window that the court's case search does serve.",
+  "compiled": "17:26 AKST",
+  "window": "Nov. 21 - Dec. 2, 2026",
+  "summary": "The Fairbanks criminal court opened five criminal files on Dec. 2 and arraigned four of them the same afternoon, and a grand jury returned four indictments, all four transferred to the Superior Court for arraignment on Dec. 9. Two of the indictments are over a Nov. 21 incident in Fairbanks in which two men are each charged with two Class A felony counts of firing a gun from a vehicle. The heaviest of the new files charges three Class C felony counts of assault in the third degree over a Dec. 1 offense in Fairbanks. A court file opened over a Dec. 1 domestic violence arrest in Fairbanks was closed the same day with no charge filed. Two files took a change of plea and a judgment order. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 25 to Dec. 1; the five files opened on Dec. 2 are newer than that window and are published from the court's case search, and the report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week.",
   "commentary": null,
   "entries": [
+    {
+      "id": "limoges-weapons-indictment",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02356CR"
+      ],
+      "title": "Weapons indictment: Liam James Limoges",
+      "body": [
+        "Liam James Limoges is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
+        "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. The offense is recorded in Fairbanks on Nov. 21.",
+        "Case 4FA-26-02356CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02356CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "rutter-weapons-indictment",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02358CR"
+      ],
+      "title": "Weapons indictment: Thor Rutter",
+      "body": [
+        "Thor Rutter is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
+        "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. The offense is recorded in Fairbanks on Nov. 21.",
+        "Case 4FA-26-02358CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02358CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "arazo-mischief-indictment",
+      "date": "2026-11-25",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02348CR"
+      ],
+      "title": "Criminal mischief indictment: Za'quiohn E'Mar Arazo",
+      "body": [
+        "Za'quiohn E'Mar Arazo is charged by grand jury indictment with criminal mischief in the third degree - damaging another person's property by $750 or more - a Class C felony, punishable by up to five years, and with criminal trespass in the first degree, entering or remaining unlawfully in a dwelling, a Class A misdemeanor.",
+        "The offense is recorded in Fairbanks on Nov. 25.",
+        "Case 4FA-26-02348CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02348CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "alexander-assault-indictment",
+      "date": "2026-11-24",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02340CR"
+      ],
+      "title": "Assault indictment: Jeremiah Alexander",
+      "body": [
+        "Jeremiah Alexander is charged by grand jury indictment with assault in the third degree - placing another person in fear of injury with a dangerous weapon - a Class C felony, punishable by up to five years.",
+        "The offense is recorded in Fairbanks on Nov. 24.",
+        "Case 4FA-26-02340CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02340CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "culver-assault-charges",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02385CR"
+      ],
+      "title": "Felony assault charges: Caleb Arthur Reed Culver",
+      "body": [
+        "Caleb Arthur Reed Culver is charged with three counts of assault in the third degree - placing another person in fear of injury with a dangerous weapon - each a Class C felony, punishable by up to five years.",
+        "The offense is recorded in Fairbanks on Dec. 1. None of the three counts is identified in the court record as involving domestic violence.",
+        "Case 4FA-26-02385CR, brought on a complaint filed Dec. 2. He was arraigned the same afternoon and a preliminary hearing is set for Dec. 10."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02385CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "bivens-arrest-bainbridge",
       "date": "2026-12-01",
@@ -12,15 +127,16 @@
       "place": "Fairbanks",
       "agency": "Fairbanks Police",
       "category": "violent",
-      "severity": "felony",
+      "severity": "misdemeanor",
       "cases": [
-        "26003642"
+        "26003642",
+        "4FA-26-02382CR"
       ],
       "title": "Assault arrest: Jamychael Marquis Bivens",
       "body": [
-        "Jamychael Marquis Bivens, 18, was arrested on a charge of assault in the third degree - making repeated threats of death or serious injury - recorded by police as a felony. He was also arrested on a charge of assault in the fourth degree, recklessly placing another person in fear of imminent injury, recorded by police as a misdemeanor.",
-        "1200 block of Bainbridge Boulevard, Fairbanks, Dec. 1 at 9:13 p.m.; Fairbanks Police, case 26003642.",
-        "No charge has been filed in court."
+        "Jamychael Marquis Bivens, 18, is charged with assault in the fourth degree - recklessly placing another person in fear of imminent physical injury - a Class A misdemeanor. The court record identifies the count as involving domestic violence.",
+        "1200 block of Bainbridge Boulevard, Fairbanks, Dec. 1 at 9:13 p.m.; Fairbanks Police, case 26003642. Police recorded the arrest on a felony count of assault in the third degree; the charge filed in court is the single misdemeanor count above.",
+        "Case 4FA-26-02382CR, brought on a complaint filed Dec. 2. He was arraigned the same afternoon and a pre-trial conference is set for Jan. 28, 2027."
       ],
       "sources": [
         {
@@ -28,7 +144,7 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView, case-number and name searches",
+          "label": "Alaska CourtView, case 4FA-26-02382CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -42,11 +158,12 @@
       "category": "violent",
       "severity": "felony",
       "cases": [
-        "26003631"
+        "26003631",
+        "4FA-26-02380CR"
       ],
       "title": "Assault arrest: Dennis Timothy Volkheimer",
       "body": [
-        "Dennis Timothy Volkheimer, 56, was arrested on a charge of assault in the third degree - causing injury with a dangerous weapon - a Class C felony, punishable by up to five years. He was also arrested on a charge of assault in the fourth degree, recklessly causing physical injury, a Class A misdemeanor. The court record identifies both counts as involving domestic violence.",
+        "Dennis Timothy Volkheimer, 56, is charged with assault in the third degree - causing injury with a dangerous weapon - a Class C felony, punishable by up to five years, and with assault in the fourth degree, recklessly causing physical injury, a Class A misdemeanor. The court record identifies both counts as involving domestic violence.",
         "2700 block of Barnette Street, Fairbanks, Dec. 1 at 11:06 a.m.; Fairbanks Police, case 26003631.",
         "Case 4FA-26-02380CR, filed Dec. 1 before Judge Thomas I. Temple. He was arraigned the same afternoon, counsel was appointed and release conditions were set. Preliminary hearings are set for Dec. 10 and Dec. 21."
       ],
@@ -68,20 +185,173 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "misdemeanor",
+      "severity": "other",
       "cases": [
-        "AK26117947"
+        "AK26117947",
+        "4FA-26-02384CR"
       ],
-      "title": "Domestic assault arrest: Diana Ives",
+      "title": "Domestic assault arrest: Diana Ives, no charge filed",
       "body": [
-        "Diana Ives was arrested on a charge of assault in the fourth degree, domestic violence - recklessly causing physical injury.",
-        "Troopers say they received a report of a disturbance in Fairbanks at about 4:30 p.m. on Dec. 1, that the investigation determined she had committed the offense, and that she was remanded to the Fairbanks Correctional Center. Trooper case AK26117947.",
-        "No charge has been filed in court."
+        "Diana Ives was arrested on Dec. 1 on a trooper report of assault in the fourth degree involving domestic violence.",
+        "Troopers say they received a report of a disturbance in Fairbanks at about 4:30 p.m., that the investigation determined the offense had been committed, and that she was arrested and remanded to the Fairbanks Correctional Center. Trooper case AK26117947.",
+        "A court file, 4FA-26-02384CR, was opened on Dec. 2 and closed the same day. Its charge line reads that a charging document is pending or not filed, and its docket records that no complaint or citation was filed and the case is closed. No charge was filed against her."
       ],
       "sources": [
         {
           "label": "Alaska State Troopers daily dispatch, Dec. 1",
           "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02384CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "adams-dui-ballaine",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "AK26118064",
+        "4FA-26-02383CR"
+      ],
+      "title": "DUI arrest: Danny Wayne Adams",
+      "body": [
+        "Danny Wayne Adams, 38, is charged with driving under the influence with a blood alcohol level of .08 or more, a Class A misdemeanor; with unlawful contact, contacting a person a court order forbids him to contact, a Class A misdemeanor the court record identifies as involving domestic violence; and with violating conditions of release, a Class B misdemeanor.",
+        "Troopers say they responded to a report of a disturbance off Ballaine Road in Fairbanks at about 2:13 a.m. on Nov. 2, that he was contacted while driving in his driveway and arrested for driving under the influence, and that the further charges were added because he was on conditions not to consume alcohol and not to contact two people who were on scene. Trooper case AK26118064.",
+        "Case 4FA-26-02383CR, brought on an Information filed Dec. 2. He was arraigned the same afternoon and a pre-trial conference is set for Jan. 28, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 2",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02383CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "rowan-dui-chena-ridge",
+      "date": "2026-11-30",
+      "time": "03:00",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "AK26117297",
+        "4FA-26-02368CR"
+      ],
+      "title": "DUI arrest: John Walker Rowan",
+      "body": [
+        "John Walker Rowan is charged with driving under the influence, a Class A misdemeanor.",
+        "Troopers say they responded to the area of Old Chena Ridge Road at about 3 a.m. on Nov. 30 for a vehicle stuck in a ditch, that the investigation found he had been driving under the influence of alcohol, and that he was arrested and remanded to the Fairbanks Correctional Center. Trooper case AK26117297.",
+        "Case 4FA-26-02368CR. The offense is recorded in Fairbanks on Nov. 30 and an arraignment is set for Dec. 4."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Nov. 30",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02368CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "hunt-dui-charge",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02381CR"
+      ],
+      "title": "Driving under the influence charge: Ezra Bryan Hunt",
+      "body": [
+        "Ezra Bryan Hunt is charged with driving under the influence, a Class A misdemeanor.",
+        "The offense is recorded in Fairbanks on Dec. 2.",
+        "Case 4FA-26-02381CR, brought on a complaint filed Dec. 2. An arraignment is set for Dec. 8."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02381CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "bentley-drive-dui-incident",
+      "date": "2026-12-01",
+      "time": "23:36",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "26003646"
+      ],
+      "title": "Driving under the influence reported on Bentley Drive",
+      "body": [
+        "Fairbanks police recorded an incident of driving under the influence at the 300 block of Bentley Drive, Fairbanks, late on Dec. 1 at 11:36 p.m. Police case 26003646. No arrest is recorded and no one is named."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 1",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "newman-change-of-plea",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02199CR"
+      ],
+      "title": "Change of plea and judgment: Maya Jade Newman",
+      "body": [
+        "Maya Jade Newman was charged with assault in the fourth degree - placing a person in fear of injury - a Class A misdemeanor the court record identifies as involving domestic violence, together with unlawful contact in the second degree, also identified as involving domestic violence, and violating conditions of release, both Class B misdemeanors.",
+        "The court record shows a change of plea and a criminal judgment order entered on Dec. 2. It does not state the outcome on each count. The offenses are recorded in Fairbanks on Oct. 29 and Nov. 6.",
+        "Case 4FA-26-02199CR, before Judge Maria P. Bahr."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02199CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "knix-change-of-plea",
+      "date": "2026-12-02",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4DJ-25-00014CR"
+      ],
+      "title": "Change of plea and judgment: Benjamin H. S. Knix",
+      "body": [
+        "Benjamin H. S. Knix was charged with burglary in the second degree - entering a building unlawfully intending to commit a crime - a Class C felony, punishable by up to five years.",
+        "The court record shows a change of plea and a criminal judgment order entered on Dec. 2. It does not state the outcome on the count. The offense is recorded at Delta Junction on Jan. 25, 2023.",
+        "Case 4DJ-25-00014CR, before Judge Bethany Harbison."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4DJ-25-00014CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -181,9 +451,85 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02381CR",
+        "defendant": "Hunt, Ezra Bryan",
+        "charges": "Driving under the influence",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02382CR",
+        "defendant": "Bivens, Jamychael Marquis",
+        "charges": "Assault 4, cause fear of injury, domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02383CR",
+        "defendant": "Adams, Danny Wayne",
+        "charges": "DUI, blood alcohol .08 or more; unlawful contact per court order; violating conditions of release",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02384CR",
+        "defendant": "Ives, Diana Lee",
+        "charges": "Charging document pending or not filed; case closed Dec. 2",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02385CR",
+        "defendant": "Culver, Caleb Arthur Reed",
+        "charges": "Three counts assault 3, cause fear of injury with a weapon",
+        "felony": true
+      }
+    ]
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02385CR",
+      "defendant": "Culver, Caleb Arthur Reed",
+      "level": "Class C felony",
+      "charges": "Three counts assault 3, cause fear of injury with a weapon",
+      "next": "Preliminary hearing Dec. 10, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02384CR",
+      "defendant": "Ives, Diana Lee",
+      "level": "",
+      "charges": "Charging document pending or not filed",
+      "next": "Case closed Dec. 2, 2026; no complaint or citation filed",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02383CR",
+      "defendant": "Adams, Danny Wayne",
+      "level": "Class A misdemeanor",
+      "charges": "DUI, blood alcohol .08 or more; unlawful contact per court order, domestic violence related; violating conditions of release for a misdemeanor",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02382CR",
+      "defendant": "Bivens, Jamychael Marquis",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, cause fear of injury, domestic violence related",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02381CR",
+      "defendant": "Hunt, Ezra Bryan",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Dec. 8, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-02"
+    },
     {
       "case": "4FA-26-02380CR",
       "defendant": "Volkheimer, Dennis Timothy",
@@ -200,7 +546,7 @@
       "charges": "Assault 3, cause fear of injury with a weapon, domestic violence related",
       "next": "Preliminary hearing Dec. 10, 2026",
       "judge": "",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02378CR",
@@ -227,7 +573,7 @@
       "charges": "Assault 3, cause fear of injury with a weapon, domestic violence related; five counts assault when a child is present",
       "next": "Preliminary hearing Dec. 10, 2026",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02375CR",
@@ -243,9 +589,9 @@
       "defendant": "Lucas, Logan Jeffery",
       "level": "Class B misdemeanor",
       "charges": "Criminal trespass 2; violating conditions of release for a misdemeanor",
-      "next": "Arraignment Dec. 2, 2026 (continued from Dec. 1)",
+      "next": "Arraigned Dec. 2, 2026; next hearing Jan. 21, 2027",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02373CR",
@@ -286,11 +632,11 @@
     {
       "case": "4FA-26-02368CR",
       "defendant": "Rowan, John Walker",
-      "level": "",
-      "charges": "Charging document pending or not filed",
-      "next": "No hearing calendared",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Dec. 4, 2026",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02367CR",
@@ -367,11 +713,11 @@
     {
       "case": "4FA-26-02358CR",
       "defendant": "Rutter, Thor",
-      "level": "Class B misdemeanor",
-      "charges": "Criminal trespass 2, upon premises",
-      "next": "Arraignment Dec. 2, 2026",
+      "level": "Class A felony",
+      "charges": "Two counts misconduct involving weapons 1, firing from a vehicle; assault 3, cause fear of injury with a weapon; two counts criminal mischief 3, damage $750 or more - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
+      "next": "Superior Court arraignment Dec. 9, 2026",
       "judge": "Peterson, Earl A",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02357CR",
@@ -385,11 +731,11 @@
     {
       "case": "4FA-26-02356CR",
       "defendant": "Limoges, Liam James",
-      "level": "Class B misdemeanor",
-      "charges": "Criminal trespass 2, upon premises",
-      "next": "Arraignment Dec. 2, 2026",
+      "level": "Class A felony",
+      "charges": "Two counts misconduct involving weapons 1, firing from a vehicle; assault 3, cause fear of injury with a weapon; two counts criminal mischief 3, damage $750 or more - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
+      "next": "Superior Court arraignment Dec. 9, 2026",
       "judge": "Peterson, Earl A",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02355CR",
@@ -457,11 +803,11 @@
     {
       "case": "4FA-26-02348CR",
       "defendant": "Arazo, Za'quiohn E'Mar",
-      "level": "Class A misdemeanor",
-      "charges": "Criminal mischief 4; criminal trespass 2",
-      "next": "Pre-trial conference Jan. 21, 2027",
-      "judge": "",
-      "last_docket": "2026-12-01"
+      "level": "Class C felony",
+      "charges": "Criminal mischief 3, damage $750 or more; criminal trespass 1, in a dwelling - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
+      "next": "Superior Court arraignment Dec. 9, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02347CR",
@@ -521,19 +867,19 @@
       "case": "4FA-26-02340CR",
       "defendant": "Alexander, Jeremiah",
       "level": "Class C felony",
-      "charges": "Assault 3, cause fear of injury with a weapon",
-      "next": "",
-      "judge": "",
-      "last_docket": "2026-11-24"
+      "charges": "Assault 3, cause fear of injury with a weapon - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
+      "next": "Superior Court arraignment Dec. 9, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02339CR",
       "defendant": "Bouling, Roger L",
       "level": "Class B felony",
       "charges": "Assault 2, injury with a weapon with intent; assault when a child is present - both domestic violence related",
-      "next": "Superior Court arraignment Dec. 2, 2026",
+      "next": "Next hearing Dec. 17, 2026",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02338CR",
@@ -558,9 +904,9 @@
       "defendant": "Fuzzard, Caryn Conwell",
       "level": "",
       "charges": "",
-      "next": "",
+      "next": "Next hearing Jan. 14, 2027",
       "judge": "",
-      "last_docket": "2026-11-24"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02335CR",
@@ -594,27 +940,27 @@
       "defendant": "Burgess, William Doug",
       "level": "",
       "charges": "",
-      "next": "Bail hearing continued Dec. 1, 2026",
+      "next": "Bail hearing held Dec. 2, 2026; next hearing Jan. 28, 2027",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02331CR",
       "defendant": "Bidwell, Timothy Royal",
       "level": "",
       "charges": "",
-      "next": "",
+      "next": "Next hearing Jan. 7, 2027",
       "judge": "",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02330CR",
       "defendant": "Woods, Ian Ray",
       "level": "Class C felony",
       "charges": "Burglary 2; criminal mischief 5, damage under $250 - indicted by a grand jury Dec. 1, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026",
+      "next": "Hearing rescheduled to Dec. 7, 2026",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02329CR",
@@ -714,6 +1060,24 @@
       "next": "",
       "judge": "",
       "last_docket": "2026-11-30"
+    },
+    {
+      "case": "4FA-26-02213CR",
+      "defendant": "Peter, Zakkary Aaron",
+      "level": "Class B misdemeanor",
+      "charges": "Theft 4, under $250",
+      "next": "Process canceled Dec. 2, 2026",
+      "judge": "Bahr, Maria P",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02199CR",
+      "defendant": "Newman, Maya Jade",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, cause fear of injury, domestic violence related; unlawful contact 2, domestic violence related; violating conditions of release for a misdemeanor",
+      "next": "Change of plea and judgment order entered Dec. 2, 2026",
+      "judge": "Bahr, Maria P",
+      "last_docket": "2026-12-02"
     },
     {
       "case": "4FA-26-02186CR",
@@ -891,9 +1255,18 @@
       "defendant": "Ognevchuk, Ruslan",
       "level": "",
       "charges": "",
-      "next": "Omnibus hearing held Dec. 1, 2026; trial week Dec. 14, 2026",
+      "next": "Hearing Jan. 12, 2027",
       "judge": "Harbison, Bethany",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4DJ-25-00014CR",
+      "defendant": "Knix, Benjamin H. S.",
+      "level": "Class C felony",
+      "charges": "Burglary 2",
+      "next": "Change of plea and judgment order entered Dec. 2, 2026",
+      "judge": "Harbison, Bethany",
+      "last_docket": "2026-12-02"
     }
   ],
   "sources": [
