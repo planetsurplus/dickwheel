@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "compiled": "04:59 AKST",
+  "compiled": "17:16 AKST",
   "window": "Nov. 26 - Dec. 3, 2026",
-  "summary": "Two teenagers, 17 and 16, are charged as adults and indicted on seven counts each over drive-by shootings that struck three Fairbanks-area homes on the night of Nov. 20-21; no one was hurt. Alaska State Troopers reported a drink-driving arrest at University Avenue and Geist Road in Fairbanks early Thursday, the only new Fairbanks-area item posted overnight. No new criminal case was opened at any Fourth Judicial District court inside the Fairbanks area between Wednesday afternoon and Thursday morning. Fairbanks Police records added two arrests to earlier bulletins: a 42-year-old man arrested on three felony counts of assault in the third degree at the 900 block of Old Steese Highway late on Dec. 1, and a 22-year-old arrested on a drink-driving charge at the 300 block of Bentley Drive early on Dec. 2. Both defendants indicted over a Nov. 21 shooting in Fairbanks are charged with seven counts each rather than the five reported earlier, and both are reported here by case number only because the court record gives dates of birth placing them under 18. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, which sits between two numbers it does print.",
+  "summary": "Two teenagers, 17 and 16, are charged as adults and indicted on seven counts each over drive-by shootings that struck three Fairbanks-area homes on the night of Nov. 20-21; no one was hurt, and neither case had new court activity on Dec. 3. The Fairbanks court opened seven criminal cases during the day, none of them carrying a felony count: a drink-driving charge against the man troopers arrested at University Avenue and Geist Road around midnight, a charge of violating a domestic violence protective order, a criminal trespass charge, two instruction-permit charges, a charge of driving on a canceled license, and one case on which no charging document has yet been filed. Court records also supply the charge and the account behind two Nov. 28 cases reported earlier with charges alone: a drink-driving charge against a 24-year-old Fairbanks woman stopped for running a red light, and a felony assault and drink-driving case against a 20-year-old man who police say fled a traffic stop. Fairbanks Police added a shoplifting report at a Johansen Expressway business to their Nov. 30 bulletin. No Fairbanks-area item appeared on the trooper dispatch beyond the one reported this morning. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 26 to Dec. 2, which closes before the seven cases above were opened; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02345CR, which sits between two numbers it does print.",
   "commentary": null,
   "entries": [
     {
@@ -23,7 +23,7 @@
         "Troopers say they found the car from the video on Nov. 25 while helping Fort Wainwright Army investigators with a separate search, and recovered a spent .22-caliber cartridge inside. The car's owner told troopers her 17-year-old son drove it. Troopers say he admitted driving the group to the homes and told them the 16-year-old and three other people fired at two of the houses as he drove past. He said the group targeted people who had challenged the 16-year-old to a fight and had allegedly shot at his street about two weeks earlier.",
         "In searches that followed, troopers say they found a 5.56-caliber AR-style rifle and a .22 rifle magazine at the 17-year-old's apartment, and that another person there threw a backpack out a window. The backpack held a Glock 43 pistol and a .22-caliber AR-style rifle. Troopers say social media photos showed the 16-year-old with several guns and wearing a hat matching one seen in the video. He told troopers he was playing video games at the time of the shootings. The other three people the driver named have not been publicly identified or charged.",
         "Each teen is charged with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years. Each indictment also charges assault in the third degree and two counts of criminal mischief in the third degree, each a Class C felony punishable by up to five years, and two counts of reckless endangerment, each a Class A misdemeanor.",
-        "Both are held at the Fairbanks Youth Facility, with bail set at $100,000 each. District Attorney Joe Dallaire said charging a juvenile as an adult is set by statute, limited to certain offenses and decided case by case. Arraignment in Superior Court is set for Dec. 9.",
+        "Both are held at the Fairbanks Youth Facility, with bail set at $100,000 each. District Attorney Joe Dallaire said charging a juvenile as an adult is set by statute, limited to certain offenses and decided case by case. Arraignment in Superior Court is set for Dec. 9. Neither case had any new court activity on Dec. 3.",
         "The teens are not named here. This record does not name anyone under 18."
       ],
       "sources": [
@@ -44,20 +44,226 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "dui",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02386CR",
         "AK26118433"
       ],
       "title": "DUI arrest: William Monroe",
       "body": [
-        "William Monroe, 22, was arrested on a charge of driving under the influence - driving while impaired by alcohol.",
+        "William Monroe, 22, is charged with driving under the influence - driving with a blood alcohol level of .08 or more - a Class A misdemeanor.",
         "Troopers say they stopped a dark sedan at about midnight on Dec. 3, that a drink-driving investigation followed around University Avenue and Geist Road, and that Monroe was arrested and remanded to the Fairbanks Correctional Center.",
-        "University Avenue and Geist Road, Fairbanks, Dec. 3 at about 12 a.m.; Alaska State Troopers. Trooper case AK26118433."
+        "University Avenue and Geist Road, Fairbanks, Dec. 3 at about 12 a.m.; Alaska State Troopers. Trooper case AK26118433.",
+        "Case 4FA-26-02386CR, brought on a complaint filed Dec. 3; he was released on conditions. Arraignment Dec. 8."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 3",
           "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02386CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "wuttke-dui-charge",
+      "date": "2026-11-28",
+      "time": "01:50",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02359CR",
+        "26003601"
+      ],
+      "title": "DUI charge: Madison Claire Wuttke",
+      "body": [
+        "Madison Claire Wuttke, 24, of Fairbanks, is charged with driving under the influence - driving while impaired by alcohol - a Class A misdemeanor.",
+        "According to the Fairbanks Daily News-Miner, an officer saw a black Jeep Wrangler fail to stop at a red light at Barnette Street and First Avenue and made a traffic stop. The newspaper reports that the driver appeared intoxicated, said she had had two drinks less than an hour earlier, failed sobriety tests and gave a breath sample of 0.178, and was taken to the Fairbanks Correctional Center.",
+        "200 block of Cowles Street at Third Avenue, Fairbanks, Nov. 28 at 1:50 a.m.; Fairbanks Police. Police case 26003601.",
+        "Case 4FA-26-02359CR, brought on a complaint filed Nov. 29; she was released on conditions. Arraignment Dec. 4."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Daily News-Miner public safety report, Dec. 3",
+          "url": "https://www.newsminer.com/news/public_safety_report/public-safety-report-dec-3-2026/article_2f48cf61-58c9-49c9-9ffa-4da26ed34d0d.html"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02359CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Police daily bulletin, Nov. 28",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "reiser-assault-dui-charges",
+      "date": "2026-11-28",
+      "time": "04:30",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02363CR"
+      ],
+      "title": "Felony assault and DUI charges: Vincent Timothy Reiser",
+      "body": [
+        "Vincent Timothy Reiser, 20, of Bardstown, Kentucky, is charged with assault in the third degree - placing another person in fear of injury with a dangerous weapon - a Class C felony, punishable by up to five years, and with driving under the influence, a Class A misdemeanor.",
+        "According to the Fairbanks Daily News-Miner, an officer saw a silver Jeep Grand Cherokee fishtail while leaving the parking lot of Midnite Mine and run the stop sign on Dunkel Street. The newspaper reports that the driver did not stop when the officer turned on his overhead lights and accelerated through Noble Street and First Avenue before stopping on Second Street, that the officer found him in the back seat with another person in the driver's seat, and that he admitted hitting a vehicle in the parking lot and driving throughout. The newspaper reports a breath sample of 0.138 and that the owner of the vehicle struck said the Jeep almost hit him before driving away.",
+        "400 block of Second Avenue, Fairbanks, Nov. 28 at 4:30 a.m.; Fairbanks Police.",
+        "Case 4FA-26-02363CR. He was arraigned Nov. 28, bail was set at $500, and preliminary hearings are set for Dec. 8 and Dec. 17."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Daily News-Miner public safety report, Dec. 3",
+          "url": "https://www.newsminer.com/news/public_safety_report/public-safety-report-dec-3-2026/article_2f48cf61-58c9-49c9-9ffa-4da26ed34d0d.html"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02363CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Police daily bulletin, Nov. 28",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "newell-protective-order-charge",
+      "date": "2026-10-29",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02390CR"
+      ],
+      "title": "Protective order violation charge: Tyler Hale Newell",
+      "body": [
+        "Tyler Hale Newell is charged with violating a domestic violence protective order - doing something such an order forbids - a Class A misdemeanor. The count is recorded as domestic violence related.",
+        "Fairbanks, Oct. 29; Alaska Court System. Case 4FA-26-02390CR, brought on a complaint filed Dec. 2. No hearing is set.",
+        "Nothing beyond the court record is reported here."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02390CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "born-criminal-trespass-charge",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02388CR"
+      ],
+      "title": "Criminal trespass charge: John H Born",
+      "body": [
+        "John H Born is charged with criminal trespass in the second degree - entering or remaining unlawfully on another person's property - a Class B misdemeanor.",
+        "Fairbanks, Dec. 2; Alaska Court System. Case 4FA-26-02388CR, brought on a complaint filed Dec. 3. Arraignment Dec. 8."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02388CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "tosland-license-charge",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02391CR"
+      ],
+      "title": "Driving on a canceled license: Garrett Ray Tosland",
+      "body": [
+        "Garrett Ray Tosland is charged with driving while his license was canceled, revoked or suspended for a criminal offense, a Class A misdemeanor.",
+        "Fairbanks, Nov. 21; Alaska Court System. Case 4FA-26-02391CR, filed Dec. 3. Arraignment Dec. 8."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02391CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "adetayo-permit-charge",
+      "date": "2026-11-24",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02389CR"
+      ],
+      "title": "Instruction permit charge: Moyosola Eyelade Adetayo",
+      "body": [
+        "Moyosola Eyelade Adetayo is charged with driving in violation of an instruction permit - driving outside the limits a learner's permit allows - recorded by the court as a misdemeanor without a class.",
+        "Fairbanks, Nov. 24; Alaska Court System. Case 4FA-26-02389CR, brought on a citation filed Dec. 3. Arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02389CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "ishee-permit-charge",
+      "date": "2026-12-02",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02392CR"
+      ],
+      "title": "Instruction permit charge: Jaimie Nicole Ishee",
+      "body": [
+        "Jaimie Nicole Ishee is charged with driving in violation of an instruction permit - driving outside the limits a learner's permit allows - recorded by the court as a misdemeanor without a class.",
+        "North Pole, Dec. 2; Alaska Court System. Case 4FA-26-02392CR, filed Dec. 3. Arraignment Dec. 15."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02392CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "johansen-shoplifting-report",
+      "date": "2026-11-30",
+      "time": "07:24",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "26003625"
+      ],
+      "title": "Shoplifting reported at a Johansen Expressway business",
+      "body": [
+        "Fairbanks Police recorded a shoplifting report at a business in the 500 block of Johansen Expressway. The report was made at 7:24 a.m. on Nov. 30, and police give an occurrence window beginning at 6:04 p.m. on Nov. 25. No arrest is recorded and nobody is named. Police case 26003625."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Nov. 30",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     },
@@ -137,7 +343,7 @@
       "body": [
         "A defendant in case 4FA-26-02356CR is charged by grand jury indictment with seven counts. Two are misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
         "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. Two further counts are reckless endangerment - recklessly creating a substantial risk of serious injury - each a Class A misdemeanor.",
-        "The offense is recorded in Fairbanks on Nov. 21. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9.",
+        "The offense is recorded in Fairbanks on Nov. 21. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9, followed by a calendar call on Dec. 22 and a trial week beginning Jan. 11, 2027.",
         "The defendant is not named here. The court record gives a date of birth that places him under 18, and this record does not name juveniles."
       ],
       "sources": [
@@ -165,7 +371,7 @@
       "body": [
         "A defendant in case 4FA-26-02358CR is charged by grand jury indictment with seven counts. Two are misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
         "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. Two further counts are reckless endangerment - recklessly creating a substantial risk of serious injury - each a Class A misdemeanor.",
-        "The offense is recorded in Fairbanks on Nov. 21. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9.",
+        "The offense is recorded in Fairbanks on Nov. 21. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9, followed by a calendar call on Dec. 22 and a trial week beginning Jan. 11, 2027.",
         "The defendant is not named here. The court record gives a date of birth that places him under 18, and this record does not name juveniles."
       ],
       "sources": [
@@ -204,13 +410,76 @@
   },
   "open_cases": [
     {
+      "case": "4FA-26-02392CR",
+      "defendant": "Ishee, Jaimie Nicole",
+      "level": "Misdemeanor, no class recorded",
+      "charges": "Driving in violation of an instruction permit",
+      "next": "Arraignment Dec. 15, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02391CR",
+      "defendant": "Tosland, Garrett Ray",
+      "level": "Class A misdemeanor",
+      "charges": "Driving with a license canceled, revoked or suspended for a criminal offense",
+      "next": "Arraignment Dec. 8, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02390CR",
+      "defendant": "Newell, Tyler Hale",
+      "level": "Class A misdemeanor",
+      "charges": "Violating a domestic violence protective order, domestic violence related",
+      "next": "No hearing calendared",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-02"
+    },
+    {
+      "case": "4FA-26-02389CR",
+      "defendant": "Eyelade Adetayo, Moyosola",
+      "level": "Misdemeanor, no class recorded",
+      "charges": "Driving in violation of an instruction permit",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02388CR",
+      "defendant": "Born, John H",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass 2, upon premises",
+      "next": "Arraignment Dec. 8, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02387CR",
+      "defendant": "Gauthier, Mark",
+      "level": "",
+      "charges": "Charging document pending or not filed",
+      "next": "Arraignment Dec. 8, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02386CR",
+      "defendant": "Monroe, William Charles",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence, blood alcohol .08 or more",
+      "next": "Arraignment Dec. 8, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-03"
+    },
+    {
       "case": "4FA-26-02385CR",
       "defendant": "Culver, Caleb Arthur Reed",
       "level": "Class C felony",
       "charges": "Three counts assault 3, cause fear of injury with a weapon",
       "next": "Preliminary hearings Dec. 10 and Dec. 22, 2026",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02384CR",
@@ -228,7 +497,7 @@
       "charges": "DUI, blood alcohol .08 or more; unlawful contact per court order, domestic violence related; violating conditions of release for a misdemeanor",
       "next": "Pre-trial conference Jan. 28, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02382CR",
@@ -237,7 +506,7 @@
       "charges": "Assault 4, cause fear of injury, domestic violence related",
       "next": "Pre-trial conference Jan. 28, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02381CR",
@@ -246,7 +515,7 @@
       "charges": "Driving under the influence",
       "next": "Arraignment Dec. 8, 2026",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02380CR",
@@ -255,7 +524,7 @@
       "charges": "Assault 3, injury with a weapon; assault 4, recklessly injure - both domestic violence related",
       "next": "Preliminary hearing Dec. 10, 2026",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02379CR",
@@ -280,9 +549,9 @@
       "defendant": "Name withheld (defendant under 18)",
       "level": "Class A misdemeanor",
       "charges": "Driving under the influence",
-      "next": "No hearing calendared; summons issued Dec. 1, 2026",
+      "next": "No hearing calendared",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02376CR",
@@ -318,14 +587,14 @@
       "charges": "Two counts failure to stop at the direction of a peace officer; driving under the influence; reckless driving",
       "next": "Preliminary hearing Dec. 10, 2026",
       "judge": "",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02371CR",
       "defendant": "Patsy, Victoria",
       "level": "Class A misdemeanor",
       "charges": "Assault 4, recklessly injure; assault when a child is present - both domestic violence related",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "",
       "last_docket": "2026-12-01"
     },
@@ -334,7 +603,7 @@
       "defendant": "Pungalik, Faith Elma",
       "level": "Class B misdemeanor",
       "charges": "Theft 4, under $250; violating conditions of release for a misdemeanor",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "",
       "last_docket": "2026-11-30"
     },
@@ -343,9 +612,9 @@
       "defendant": "Cooks Sr, Desmond Jermaine",
       "level": "Class A misdemeanor",
       "charges": "Violating a domestic violence protective order; unlawful contact - both domestic violence related",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Bail set at $500 Dec. 3, 2026",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02368CR",
@@ -388,7 +657,7 @@
       "defendant": "Reiser, Vincent Timothy",
       "level": "Class C felony",
       "charges": "Assault 3, cause fear of injury with a weapon; driving under the influence",
-      "next": "Preliminary hearing Dec. 8, 2026",
+      "next": "Preliminary hearings Dec. 8 and Dec. 17, 2026",
       "judge": "Temple, Thomas I",
       "last_docket": "2026-12-01"
     },
@@ -399,7 +668,7 @@
       "charges": "Violating a domestic violence protective order; unlawful contact - domestic violence related",
       "next": "Pre-trial conference Jan. 21, 2027",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02361CR",
@@ -423,17 +692,17 @@
       "case": "4FA-26-02359CR",
       "defendant": "Wuttke, Madison Claire",
       "level": "Class A misdemeanor",
-      "charges": "Driving under the influence, blood alcohol .08 or more",
-      "next": "Pre-trial conference Jan. 21, 2027",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Dec. 4, 2026; pre-trial conference Jan. 28, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02358CR",
       "defendant": "",
       "level": "Class A felony",
       "charges": "Seven counts: two counts misconduct involving weapons 1, firing from a vehicle, each a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; and two counts reckless endangerment, each a Class A misdemeanor - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026",
+      "next": "Superior Court arraignment Dec. 9, 2026; calendar call Dec. 22, 2026; trial week Jan. 11, 2027",
       "judge": "Peterson, Earl A",
       "last_docket": "2026-12-02"
     },
@@ -451,7 +720,7 @@
       "defendant": "",
       "level": "Class A felony",
       "charges": "Seven counts: two counts misconduct involving weapons 1, firing from a vehicle, each a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; and two counts reckless endangerment, each a Class A misdemeanor - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026",
+      "next": "Superior Court arraignment Dec. 9, 2026; calendar call Dec. 22, 2026; trial week Jan. 11, 2027",
       "judge": "Peterson, Earl A",
       "last_docket": "2026-12-02"
     },
@@ -460,7 +729,7 @@
       "defendant": "Perea, Roman Anthony",
       "level": "Class A misdemeanor",
       "charges": "Assault 4, recklessly injure",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "Christian, Matthew C",
       "last_docket": "2026-11-27"
     },
@@ -478,7 +747,7 @@
       "defendant": "Burt-Chico, Gregory Christopher",
       "level": "Class A misdemeanor",
       "charges": "Assault 4, recklessly injure",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "Christian, Matthew C",
       "last_docket": "2026-11-27"
     },
@@ -487,7 +756,7 @@
       "defendant": "Prince, Philip Oryne",
       "level": "Class A misdemeanor",
       "charges": "Assault 4, recklessly injure",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "Seekins, Ben A",
       "last_docket": "2026-11-27"
     },
@@ -514,7 +783,7 @@
       "defendant": "Richardson, Raidyn",
       "level": "Class B misdemeanor",
       "charges": "Criminal trespass 2, upon premises",
-      "next": "Arraignment Dec. 2, 2026",
+      "next": "Arraigned Dec. 2, 2026",
       "judge": "Welch, Amy K",
       "last_docket": "2026-11-26"
     },
@@ -523,27 +792,27 @@
       "defendant": "Arazo, Za'quiohn E'Mar",
       "level": "Class C felony",
       "charges": "Criminal mischief 3, damage $750 or more; criminal trespass 1, in a dwelling - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026",
+      "next": "Superior Court arraignment Dec. 9, 2026; the Dec. 3 preliminary hearing was vacated",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02347CR",
       "defendant": "Weeks, Isaiah Joseph",
       "level": "Class A misdemeanor",
       "charges": "Fifteen counts unlawful contact; fifteen counts violating conditions of release for a felony",
-      "next": "Pre-trial conference Dec. 10, 2026",
+      "next": "Bail review applied for Dec. 3, 2026; pre-trial conference Dec. 10, 2026",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02345CR",
       "defendant": "Crane, Michael S",
       "level": "",
       "charges": "",
-      "next": "",
+      "next": "Return of service entered Dec. 3, 2026",
       "judge": "",
-      "last_docket": "2026-11-23"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02344CR",
@@ -586,27 +855,27 @@
       "defendant": "Alexander, Jeremiah",
       "level": "Class C felony",
       "charges": "Assault 3, cause fear of injury with a weapon - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026",
+      "next": "Superior Court arraignment Dec. 9, 2026; the Dec. 3 preliminary hearing was vacated",
       "judge": "Peterson, Earl A",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02339CR",
       "defendant": "Bouling, Roger L",
       "level": "Class B felony",
       "charges": "Assault 2, injury with a weapon with intent; assault when a child is present - both domestic violence related",
-      "next": "Next hearing Dec. 17, 2026",
+      "next": "Next hearing Dec. 17, 2026; the Dec. 3 preliminary hearing was vacated",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-02"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02338CR",
       "defendant": "Sarten, Ishi Santana",
       "level": "",
       "charges": "",
-      "next": "",
+      "next": "Bail review applied for Dec. 3, 2026",
       "judge": "",
-      "last_docket": "2026-11-24"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02337CR",
@@ -807,22 +1076,67 @@
       "last_docket": "2026-11-25"
     },
     {
+      "case": "4FA-26-02117CR",
+      "defendant": "",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02114CR",
+      "defendant": "",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
+    },
+    {
       "case": "4FA-26-02109CR",
       "defendant": "Hill, Roderick Antoino",
       "level": "",
       "charges": "",
-      "next": "Bail hearing held Dec. 1, 2026; release conditions entered. Trial week Dec. 28, 2026",
+      "next": "Bail reset Dec. 3, 2026; trial week Dec. 28, 2026",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-01"
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02088CR",
+      "defendant": "",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02067CR",
+      "defendant": "",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing continued Dec. 3, 2026; motion for a judicial evaluation of competency filed the same day",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-02011CR",
       "defendant": "Baker, Tal Xavier",
       "level": "",
       "charges": "",
-      "next": "Bail hearing held Dec. 1, 2026; release conditions entered. Omnibus hearing Dec. 3, 2026",
-      "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-01"
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
+    },
+    {
+      "case": "4FA-26-02010CR",
+      "defendant": "",
+      "level": "",
+      "charges": "",
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4FA-26-01896CR",
@@ -937,9 +1251,9 @@
       "defendant": "Forness, Joseph Trygve",
       "level": "",
       "charges": "",
-      "next": "",
-      "judge": "",
-      "last_docket": "2026-11-16"
+      "next": "Omnibus hearing continued Dec. 3, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4DJ-26-00073CR",
@@ -964,9 +1278,9 @@
       "defendant": "Weidner, Brock Dustin",
       "level": "",
       "charges": "",
-      "next": "Omnibus hearing held Dec. 1, 2026; trial week Dec. 14, 2026",
+      "next": "Status hearing held Dec. 3, 2026; trial week Dec. 14, 2026",
       "judge": "Harbison, Bethany",
-      "last_docket": "2026-11-30"
+      "last_docket": "2026-12-03"
     },
     {
       "case": "4DJ-26-00007CR",
@@ -1009,6 +1323,14 @@
       "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
     },
     {
+      "name": "U.S. District Court, District of Alaska - public docket feed",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska - public calendar",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+    },
+    {
       "name": "Alaska Department of Law press releases",
       "url": "https://law.alaska.gov/press/news.html"
     },
@@ -1027,8 +1349,9 @@
   ],
   "highlights": [
     "Two teens charged as adults after drive-by shootings hit three Fairbanks homes",
-    "Felony assault arrest: Caleb Arthur Reed Culver",
-    "Weapons indictment: seven counts in case 4FA-26-02356CR",
-    "Weapons indictment: seven counts in case 4FA-26-02358CR"
+    "Felony assault and DUI charges: Vincent Timothy Reiser",
+    "Protective order violation charge: Tyler Hale Newell",
+    "DUI arrest: William Monroe",
+    "DUI charge: Madison Claire Wuttke"
   ]
 }
