@@ -1,34 +1,89 @@
 {
   "date": "2026-12-04",
-  "compiled": "05:00 AKST",
-  "window": "Dec. 3–4, 2026",
-  "summary": "An armed robbery arrest at Fort Wainwright remains the main item: Fairbanks Police report arresting a 21-year-old man on Dec. 3 on felony counts of robbery and assault, and no court case has been opened on it. Three further arrests were reported overnight and no court case has been opened on any of them: the Alaska State Troopers report two domestic violence assault arrests in the Fairbanks area, and Fairbanks Police report an arrest on a count of violating conditions of release. A criminal case was also filed at the Nenana courthouse with no charge recorded on it. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 27 to Dec. 3; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02356CR, one of two weapons cases indicted on Dec. 2, while printing the numbers on either side of it.",
+  "compiled": "17:19 AKST",
+  "window": "Dec. 1–4, 2026",
+  "summary": "An armed robbery on Cushman Street in Fairbanks on Dec. 2 is the main item: Fairbanks Police record a robbery involving a firearm there, and a 21-year-old man arrested the next day at Fort Wainwright was charged on Dec. 4 with robbery in the first degree while armed with a deadly weapon, a Class A felony. A third person, a 17-year-old who is not named here, was charged as an adult on Dec. 4 over the Nov. 21 shootings from a vehicle, and the two cases charged earlier over the same events moved to two different Superior Court judges with two new trial weeks. The Fairbanks court opened five criminal cases on Dec. 4. The court filing counts below are the weekly charges report's own counts for its own window of Nov. 27 to Dec. 3, which closes before any of those five cases; that report prints no section at all for the Healy or Delta Junction courts, which for those courts is an ordinary week, and it prints no row for case 4FA-26-02356CR, one of two weapons cases indicted on Dec. 2, while printing the numbers on either side of it.",
   "commentary": null,
   "entries": [
     {
-      "id": "golden-robbery-arrest-gaffney-road",
-      "date": "2026-12-03",
-      "time": "13:34",
-      "place": "Fort Wainwright",
+      "id": "cushman-street-armed-robbery",
+      "date": "2026-12-02",
+      "time": "08:49",
+      "place": "Fairbanks",
       "agency": "Fairbanks Police",
       "category": "violent",
       "severity": "felony",
       "cases": [
+        "4FA-26-02393CR",
         "26003650"
       ],
-      "title": "Armed robbery arrest: Quintin Edward Golden",
+      "title": "Armed robbery on Cushman Street: Quintin Edward Golden charged",
       "body": [
-        "Quintin Edward Golden, 21, was arrested on one count of robbery in the first degree while armed with a deadly weapon and one count of assault in the third degree for causing fear of injury with a weapon. Robbery in the first degree means taking property by force while armed with a dangerous weapon. Fairbanks Police recorded both counts as felonies.",
-        "1000 block of Gaffney Road, Fort Wainwright, Dec. 3 at 1:34 p.m.; Fairbanks Police, case 26003650.",
-        "No court case has been opened on the arrest, so no charge classification and no court date are available yet. The arrest was re-checked against the court case database, the court's name index, the trooper dispatch, the Department of Law press releases and six newsrooms on Dec. 4, and it remains on the police bulletin alone."
+        "Fairbanks Police record a robbery involving a firearm at the 1300 block of Cushman Street in Fairbanks on the morning of Dec. 2, between 8:49 and 8:50 a.m. Neither the police incident record nor the arrest record states that anyone was injured.",
+        "Police say Quintin Edward Golden, 21, was arrested the following afternoon, Dec. 3, at 1:34 p.m. at the 1000 block of Gaffney Road at Fort Wainwright. The arrest and the robbery are recorded under the same police case number, 26003650, and by the same officer.",
+        "A criminal case was filed on Dec. 4. Golden is charged with robbery in the first degree while armed with a deadly weapon — taking property by force while armed with a deadly weapon — a Class A felony, punishable by up to 20 years; assault in the third degree for causing fear of injury with a weapon — placing someone in fear of serious injury with a weapon — a Class C felony, punishable by up to five years; and theft in the third degree, property worth $250 to $749, a Class A misdemeanor, added by the State on Dec. 4. No count is recorded as domestic violence related.",
+        "He was arraigned on Dec. 4 at 1:30 p.m. and an order setting conditions of release was entered the same day. He is represented by the Public Defender Agency. Preliminary hearings are set for Dec. 14 and Dec. 24, both at 3:15 p.m. Case 4FA-26-02393CR, before Judge Brent E. Bennett."
       ],
       "sources": [
         {
-          "label": "Fairbanks Police daily bulletin, Dec. 3",
+          "label": "Fairbanks Police daily bulletin, Dec. 2 and Dec. 3",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView case and name search",
+          "label": "Alaska CourtView, 4FA-26-02393CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "nov-21-shootings-third-defendant-charged",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02397CR"
+      ],
+      "title": "Third person charged as an adult over the Nov. 21 shootings from a vehicle",
+      "body": [
+        "A third person has been charged as an adult over the shootings from a vehicle in Fairbanks on Nov. 21. The defendant is 17 and is not named here. A criminal case was filed on Dec. 4 and he was arraigned the same day at 1:00 p.m. before Judge Kirk F. Schwalm.",
+        "He is charged with seven counts, all on an offense date of Nov. 21 in Fairbanks: two counts of misconduct involving weapons in the first degree, firing a firearm from a moving vehicle in circumstances risking injury or damage — one a Class A felony, punishable by up to 20 years, and one a Class B felony carrying a conspiracy modifier, punishable by up to 10 years; one count of assault in the third degree for causing fear of injury with a weapon, a Class C felony, punishable by up to five years; two counts of criminal mischief in the third degree, damage of $750 or more, each a Class C felony; and two counts of reckless endangerment, recklessly creating a substantial risk of serious injury, each a Class A misdemeanor.",
+        "Preliminary hearings are set for Dec. 14 and Dec. 24, both at 3:15 p.m. Case 4FA-26-02397CR. No case judge has been assigned and no attorney is recorded for the defendant.",
+        "The two people charged earlier over the same events, both of them also juveniles and neither named here, were indicted by a grand jury on Dec. 2. Their cases moved to two different Superior Court judges on Dec. 4 after the State disqualified the judge assigned to each. Case 4FA-26-02356CR is now before Judge Brent E. Bennett, with an omnibus hearing on Dec. 17 and a trial week opening Jan. 4, 2027. Case 4FA-26-02358CR is now before Judge Thomas I. Temple, with an omnibus hearing on Jan. 28, 2027 and a trial week opening Feb. 15, 2027. On both cases a Superior Court arraignment remains set for Dec. 9, and the Dec. 22 calendar call and the Jan. 11, 2027 trial week have been vacated."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02397CR, 4FA-26-02356CR and 4FA-26-02358CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "college-road-firearm-assault-culver",
+      "date": "2026-12-01",
+      "time": "23:06",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02385CR",
+        "26003644"
+      ],
+      "title": "Aggravated assault with a firearm on College Road: Caleb Arthur Culver charged",
+      "body": [
+        "Fairbanks Police record an aggravated assault involving a firearm at the 100 block of College Road in Fairbanks on the night of Dec. 1, between 11:06 and 11:07 p.m., under police case 26003644.",
+        "Police say Caleb Arthur Culver, 42, was arrested 42 minutes later, at 11:48 p.m., at the 900 block of Old Steese Highway, under the same police case number.",
+        "He is charged with three counts of assault in the third degree for causing fear of injury with a weapon — placing someone in fear of serious injury with a weapon — each a Class C felony, punishable by up to five years, on an offense date of Dec. 1 in Fairbanks. Preliminary hearings are set for Dec. 10 and Dec. 22, both at 3:15 p.m. Case 4FA-26-02385CR."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 1",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02385CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -39,15 +94,16 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02395CR",
         "AK26118798"
       ],
       "title": "Domestic violence assault arrest: Dylan Eilers",
       "body": [
-        "Dylan Eilers was arrested on charges of domestic violence assault in the fourth degree, interfering with a report of a domestic violence crime, and domestic violence criminal mischief in the fifth degree. Assault in the fourth degree means recklessly causing physical injury to another person, and criminal mischief in the fifth degree means damaging property worth less than $250. The trooper release states no charge class for any of the three counts.",
+        "Dylan Glenn Dale Eilers is charged with assault in the fourth degree, recklessly causing physical injury, a Class A misdemeanor recorded as domestic violence related; interfering with a report of a domestic violence crime, preventing someone from reporting a domestic violence crime, a Class A misdemeanor; and criminal mischief in the fifth degree, damaging property worth less than $250, a Class B misdemeanor, also recorded as domestic violence related. There is no felony count on the case.",
         "Troopers say they responded to a report of a domestic disturbance at a residence on Totem Drive in Fairbanks on Dec. 3, that Eilers tackled a woman during an argument and caused her pain, and that he prevented her from contacting police by taking and throwing her phone after she said she was going to call them. Troopers say he was located and arrested later the same day. Trooper case AK26118798.",
-        "No court case has been opened on the arrest, so no charge classification and no court date are available yet."
+        "A criminal case was filed on Dec. 4 and he was arraigned the same day at 1:30 p.m. A pre-trial conference is set for Jan. 28, 2027 and a trial week opens Feb. 8, 2027. Case 4FA-26-02395CR, before Judge Ben A. Seekins."
       ],
       "sources": [
         {
@@ -55,7 +111,7 @@
           "url": "https://dailydispatch.dps.alaska.gov/"
         },
         {
-          "label": "Alaska CourtView name search",
+          "label": "Alaska CourtView, 4FA-26-02395CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -66,15 +122,16 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02396CR",
         "AK26118816"
       ],
       "title": "Domestic violence assault arrest: Auraylia Pike",
       "body": [
-        "Auraylia Pike was arrested on one count of assault in the fourth degree, domestic violence. In this form the count means placing another person in fear of imminent physical injury rather than causing injury. The trooper release states no charge class.",
-        "Troopers say they responded to a domestic disturbance at a residence in the Fairbanks area on Dec. 4 and determined that Pike placed another person in fear of imminent physical injury after advancing toward them during an argument. Troopers say no serious injuries were reported and that she was arrested and remanded. Trooper case AK26118816.",
-        "No court case has been opened on the arrest, so no charge classification and no court date are available yet."
+        "Auraylia Willow Pike, 27, is charged with one count of assault in the fourth degree for causing fear of injury — placing another person in fear of imminent physical injury — a Class A misdemeanor recorded as domestic violence related, on an offense date of Dec. 4 in Fairbanks.",
+        "Troopers say they responded to a domestic disturbance at a residence in the Fairbanks area on Dec. 4 and determined that Pike placed another person in fear of imminent physical injury during an argument. Troopers say no serious injuries were reported and that she was arrested and remanded. Trooper case AK26118816.",
+        "A criminal case was filed on Dec. 4 and she was arraigned the same day at 1:30 p.m. A pre-trial conference is set for Jan. 28, 2027 and a trial week opens Feb. 8, 2027. Case 4FA-26-02396CR, before Judge Ben A. Seekins."
       ],
       "sources": [
         {
@@ -82,7 +139,36 @@
           "url": "https://dailydispatch.dps.alaska.gov/"
         },
         {
-          "label": "Alaska CourtView name search",
+          "label": "Alaska CourtView, 4FA-26-02396CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "egland-dui-peger-road",
+      "date": "2026-12-03",
+      "time": "23:10",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02394CR",
+        "26003676"
+      ],
+      "title": "DUI arrest: Nicholas Boyd Egland",
+      "body": [
+        "Nicholas Boyd Egland, 58, is charged with driving under the influence — operating a vehicle while under the influence of alcohol or drugs — a Class A misdemeanor, on an offense date of Dec. 3 in Fairbanks. Police recorded the arrest on a count of driving with a blood alcohol concentration of .08 percent or more.",
+        "600 block of Peger Road, Fairbanks, Dec. 3 at 11:10 p.m.; Fairbanks Police, case 26003676.",
+        "A criminal case was filed on Dec. 4 and he was arraigned the same day at 1:30 p.m. A pre-trial conference is set for Jan. 28, 2027 and a trial week opens Feb. 8, 2027. Case 4FA-26-02394CR, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02394CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -102,7 +188,7 @@
       "body": [
         "John Henri Born, 42, was arrested on one count of violating conditions of release, recorded by police as a misdemeanor. The count means breaking a condition a court set as a term of a person's release in a pending case.",
         "1000 block of Turner Street, Fairbanks, Dec. 4 at 2:01 a.m.; Fairbanks Police, case 26003677.",
-        "No court case has been opened on the arrest, so no charge classification and no court date are available yet."
+        "No court case has been opened on the arrest."
       ],
       "sources": [
         {
@@ -110,8 +196,125 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView name search",
+          "label": "Alaska CourtView case and name search",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "steele-assault-arrest-lacey-street",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "26003110"
+      ],
+      "title": "Assault arrest: Alexander James Steele",
+      "body": [
+        "Alexander James Steele, 31, was arrested on one count of assault in the third degree for causing injury with a weapon — causing physical injury to another person with a weapon — recorded by police as a felony.",
+        "100 block of Lacey Street, Fairbanks, Dec. 3 at 12:00 noon; Fairbanks Police, case 26003110."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "ramos-rivera-theft-arrests-lacey-street",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "26003046",
+        "26003199",
+        "26003200"
+      ],
+      "title": "Theft arrests: Iaan Joel Ramos-Rivera",
+      "body": [
+        "Iaan Joel Ramos-Rivera, 27, was arrested on three separate counts of theft in the second degree, property worth $750 to $24,999, each recorded by police as a felony.",
+        "100 block of Lacey Street, Fairbanks, Dec. 3 at 12:00 noon; Fairbanks Police, cases 26003046, 26003199 and 26003200."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "gundersen-leaving-scene-lacey-street",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "26002349"
+      ],
+      "title": "Leaving the scene of an accident: Kourtney Ann Gundersen",
+      "body": [
+        "Kourtney Ann Gundersen, 34, was arrested on one count of leaving the scene of a property-damage-only accident in a non-commercial vehicle — driving away from a crash that damaged property without stopping — recorded by police as a misdemeanor.",
+        "100 block of Lacey Street, Fairbanks, Dec. 3 at 12:00 noon; Fairbanks Police, case 26002349."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "white-criminal-mischief-lacey-street",
+      "date": "2026-12-02",
+      "time": "12:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26001254"
+      ],
+      "title": "Criminal mischief arrest: David Wesley White",
+      "body": [
+        "David Wesley White, 71, was arrested on one count of criminal mischief in the fourth degree, damage of $250 to $749 — damaging another person's property within that value — recorded by police as a misdemeanor.",
+        "100 block of Lacey Street, Fairbanks, Dec. 2 at 12:00 noon; Fairbanks Police, case 26001254."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 2",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "north-pole-collision-citations-badger-peede",
+      "date": "2026-12-01",
+      "time": "16:50",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26117957"
+      ],
+      "title": "Collision with citations at a North Pole intersection",
+      "body": [
+        "Troopers say a Ford Escape failed to yield the right of way to oncoming traffic while making a left turn at the intersection of Badger Road and Peede Road in North Pole on Dec. 1 at about 4:50 p.m., and was struck by an oncoming vehicle.",
+        "Troopers say the driver of the Escape was taken to Fairbanks Memorial Hospital and issued several citations. No citation and no name are stated. Alaska Wildlife Troopers and Alaska State Troopers at Fairbanks responded. Trooper case AK26117957."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 4",
+          "url": "https://dailydispatch.dps.alaska.gov/"
         }
       ]
     },
@@ -164,6 +367,36 @@
     ],
     "new": [
       {
+        "case": "4FA-26-02393CR",
+        "defendant": "Golden, Quintin Edward",
+        "charges": "Robbery 1 armed with a deadly weapon; assault 3, cause fear of injury with a weapon; theft 3, value $250-$749",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02394CR",
+        "defendant": "Egland, Nicholas B",
+        "charges": "Driving under the influence",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02395CR",
+        "defendant": "Eilers, Dylan Glenn Dale",
+        "charges": "Assault 4, recklessly injure; interfering with a report of a domestic violence crime; criminal mischief 5",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02396CR",
+        "defendant": "Pike, Auraylia Willow",
+        "charges": "Assault 4, cause fear of injury, domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02397CR",
+        "defendant": "Name withheld (defendant under 18)",
+        "charges": "Two counts misconduct involving weapons 1, firing from a vehicle; assault 3, cause fear of injury with a weapon; two counts criminal mischief 3; two counts reckless endangerment",
+        "felony": true
+      },
+      {
         "case": "4NE-26-00112CR",
         "defendant": "Miller, Calvin Jaymz",
         "charges": "Charging document pending or not filed",
@@ -172,6 +405,51 @@
     ]
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02397CR",
+      "defendant": "Name withheld (defendant under 18)",
+      "level": "Class A felony",
+      "charges": "Seven counts: two counts misconduct involving weapons 1, firing from a vehicle, one a Class A felony and one a Class B felony with a conspiracy modifier; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; two counts reckless endangerment, each a Class A misdemeanor",
+      "next": "Preliminary hearings Dec. 14 and Dec. 24, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-04"
+    },
+    {
+      "case": "4FA-26-02396CR",
+      "defendant": "Pike, Auraylia Willow",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, cause fear of injury, domestic violence related",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-04"
+    },
+    {
+      "case": "4FA-26-02395CR",
+      "defendant": "Eilers, Dylan Glenn Dale",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, recklessly injure, domestic violence related; interfering with a report of a domestic violence crime; criminal mischief 5, damage under $250, domestic violence related",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-04"
+    },
+    {
+      "case": "4FA-26-02394CR",
+      "defendant": "Egland, Nicholas B",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-04"
+    },
+    {
+      "case": "4FA-26-02393CR",
+      "defendant": "Golden, Quintin Edward",
+      "level": "Class A felony",
+      "charges": "Robbery 1, armed with a deadly weapon, a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; theft 3, value $250-$749, a Class A misdemeanor",
+      "next": "Preliminary hearings Dec. 14 and Dec. 24, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-04"
+    },
     {
       "case": "4NE-26-00112CR",
       "defendant": "Miller, Calvin Jaymz",
@@ -471,12 +749,12 @@
     },
     {
       "case": "4FA-26-02358CR",
-      "defendant": "",
+      "defendant": "Name withheld (defendant under 18)",
       "level": "Class A felony",
       "charges": "Seven counts: two counts misconduct involving weapons 1, firing from a vehicle, each a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; and two counts reckless endangerment, each a Class A misdemeanor - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026; calendar call Dec. 22, 2026; trial week Jan. 11, 2027",
-      "judge": "Peterson, Earl A",
-      "last_docket": "2026-12-02"
+      "next": "Superior Court arraignment Dec. 9, 2026; omnibus hearing Jan. 28, 2027; trial week Feb. 15, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-04"
     },
     {
       "case": "4FA-26-02357CR",
@@ -489,12 +767,12 @@
     },
     {
       "case": "4FA-26-02356CR",
-      "defendant": "",
+      "defendant": "Name withheld (defendant under 18)",
       "level": "Class A felony",
       "charges": "Seven counts: two counts misconduct involving weapons 1, firing from a vehicle, each a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; and two counts reckless endangerment, each a Class A misdemeanor - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
-      "next": "Superior Court arraignment Dec. 9, 2026; calendar call Dec. 22, 2026; trial week Jan. 11, 2027",
-      "judge": "Peterson, Earl A",
-      "last_docket": "2026-12-02"
+      "next": "Superior Court arraignment Dec. 9, 2026; omnibus hearing Dec. 17, 2026; trial week Jan. 4, 2027",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-04"
     },
     {
       "case": "4FA-26-02355CR",
