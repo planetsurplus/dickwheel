@@ -1,37 +1,84 @@
 {
   "date": "2026-12-05",
-  "compiled": "03:45 AKST",
+  "compiled": "17:18 AKST",
   "window": "Nov. 29 – Dec. 5, 2026",
-  "summary": "No new criminal case was filed at any Interior court on Saturday, and neither the police bulletin nor the trooper dispatch had posted anything for the day by early morning. The main items are a felony pursuit and DUI case from Nov. 29, in which troopers say a pickup fled a Fairbanks traffic stop and crashed into a building at Cushman Street and Gaffney Road, and two arrests posted late on Friday: a felony drink-driving arrest on the Parks Highway near Cantwell, with the driver held at the Fairbanks jail and due in court Saturday, and a Nenana case in which the charges filed are narrower than those troopers announced. The court's weekly charges report refreshed overnight onto the week ending Dec. 4; its own counts are given below, and it omits two Fairbanks case numbers that fall between others it lists.",
+  "summary": "A fourth person has been charged as an adult over the Nov. 21 drive-by shootings in Fairbanks, on eight counts including two Class A felony counts of firing a gun from a vehicle. The Fairbanks court opened five criminal files on Saturday and arraigned four of them, among them a felony domestic violence assault charge over an arrest on Eureka Avenue late Friday night and a set of domestic violence charges including an assault a child was present for. Charges were also filed in the felony DUI case from the Parks Highway near Cantwell. The court's weekly charges report covers the week ending Dec. 4; its own counts are given below, so none of Saturday's filings appear in it.",
   "commentary": null,
   "entries": [
     {
-      "id": "cullen-pursuit-crash-cushman-street",
-      "date": "2026-11-29",
-      "time": "18:18",
+      "id": "drive-by-shootings-fourth-defendant-charged",
+      "date": "2026-11-21",
       "place": "Fairbanks",
-      "agency": "Alaska State Troopers",
-      "category": "dui",
+      "agency": "Alaska Court System",
+      "category": "violent",
       "severity": "felony",
       "cases": [
-        "4FA-26-02373CR",
-        "AK26117211"
+        "4FA-26-02402CR",
+        "4FA-26-02397CR",
+        "4FA-26-02358CR",
+        "4FA-26-02356CR"
       ],
-      "title": "Felony failure to stop and DUI: Michael David Cullen",
+      "title": "Fourth person charged as an adult over Fairbanks drive-by shootings",
       "body": [
-        "Michael David Cullen, 40, of Fairbanks, is charged with failure to stop at the direction of a peace officer — fleeing a police stop while driving recklessly — a Class C felony, punishable by up to five years. A second Class C felony count alleges the flight caused serious physical injury. He is also charged with driving under the influence and reckless driving, both misdemeanors.",
-        "Troopers say that at about 6:18 p.m. on Nov. 29 they tried to stop a green Ford F-150 for equipment violations near South Cushman Street and 30th Avenue, that the driver fled north on South Cushman Street at high speed, and that the pickup crashed into a building at Cushman Street and Gaffney Road. Troopers say they saw signs of impairment and obtained a search warrant for a blood sample to be tested for intoxicating substances.",
-        "Case 4FA-26-02373CR. A preliminary hearing is set for Dec. 10."
+        "A fourth person has been charged as an adult over the shootings from a vehicle in Fairbanks on Nov. 21. The defendant is under 18 and is not named here. The file, 4FA-26-02402CR, was opened on Dec. 5 and charges eight counts.",
+        "Counts 1 and 2 are misconduct involving weapons in the first degree — firing a gun from a vehicle — each a Class A felony, punishable by up to 20 years. Count 3 is assault in the third degree for causing fear of injury with a weapon, a Class C felony, punishable by up to 5 years. Counts 4 and 5 are criminal mischief in the third degree — damaging another person's property by $750 or more — each a Class C felony. Counts 6 and 7 are reckless endangerment — recklessly creating a substantial risk of serious injury — each a Class A misdemeanor. Count 8 is attempted tampering with physical evidence — destroying or altering evidence to impair its use — a Class A misdemeanor.",
+        "The charges were brought on an Information rather than a grand jury indictment. The evidence-tampering count is the first of its kind on any of the four files arising from the same night.",
+        "Three people were already charged as adults on the same Nov. 21 offense date. Two of those files, 4FA-26-02356CR and 4FA-26-02358CR, were indicted by a grand jury on Dec. 2 and transferred to the Superior Court, each on seven counts. The first is set for a Superior Court arraignment on Dec. 9, an omnibus hearing on Dec. 17 and a trial week opening Jan. 4, 2027; the second for the same Dec. 9 arraignment, an omnibus hearing on Jan. 28, 2027 and a trial week opening Feb. 15, 2027. The third file, 4FA-26-02397CR, was opened on Dec. 4 on seven counts and is set for preliminary hearings on Dec. 14 and Dec. 24. All three of those defendants are also under 18 and are not named.",
+        "The fourth defendant was arraigned on Dec. 5 at 1:30 p.m. in Courtroom 102 of the Fairbanks Courthouse, with counsel appointed and release conditions set. Preliminary hearings are set for Dec. 15 and Dec. 24. Case 4FA-26-02402CR. All four are charged, not convicted."
       ],
       "sources": [
         {
-          "label": "AST daily dispatch, incident AK26117211, Nov. 29",
-          "url": "https://dailydispatch.dps.alaska.gov/Home/DisplayIncident?incidentNumber=AK26117211"
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "peterson-felony-assault-eureka-avenue",
+      "date": "2026-12-04",
+      "time": "23:35",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02401CR",
+        "26003686"
+      ],
+      "title": "Felony assault arrest: Jareth Jett Basjun Tri Peterson",
+      "body": [
+        "Jareth Jett Basjun Tri Peterson, 21, is charged with assault in the third degree — recklessly injuring someone with a dangerous instrument — a Class C felony, punishable by up to 5 years. The count is recorded as domestic violence related.",
+        "400 block of Eureka Avenue, Fairbanks, Dec. 4 at 11:35 p.m.; Fairbanks Police. Police case 26003686.",
+        "Case 4FA-26-02401CR. He was arraigned Dec. 5 and release conditions were set. Preliminary hearings are set for Dec. 15 and Dec. 24."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 4",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska Court System weekly criminal charges filed report",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
-        },
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "johnny-dv-assault-child-present",
+      "date": "2026-12-05",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02400CR"
+      ],
+      "title": "Domestic violence assault charges: David Frank Johnny Jr.",
+      "body": [
+        "David Frank Johnny Jr. is charged with assault in the fourth degree — recklessly injuring someone — and with assault committed when a child is present, both Class A misdemeanors, and with criminal mischief in the fifth degree for tampering with property, a Class B misdemeanor. All three counts are recorded as domestic violence related.",
+        "Fairbanks, Dec. 5. The charges were brought on a complaint.",
+        "Case 4FA-26-02400CR. He was arraigned Dec. 5, counsel was appointed and release conditions were set. A pre-trial conference is set for Jan. 21, 2027 and a trial week opens Feb. 1, 2027."
+      ],
+      "sources": [
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
@@ -52,14 +99,99 @@
       ],
       "title": "Felony DUI arrest: Ronald Demientieff",
       "body": [
-        "Ronald Demientieff, 31, of Anchorage, was arrested on a charge of felony driving under the influence — driving while impaired with two prior convictions in the past ten years — along with driving with a revoked license, unlawful contact in the first degree and violating conditions of release. The court file does not yet record a charging document, so no charge classification is given here.",
+        "Ronald Demientieff, 31, of Anchorage, is charged with felony driving under the influence — driving impaired with two or more prior convictions in ten years — a Class C felony, punishable by up to 5 years. He is also charged with driving while his license was revoked for a criminal offense and with unlawful contact, both Class A misdemeanors, and with violating conditions of release, a Class B misdemeanor. The unlawful contact count is recorded as domestic violence related.",
         "Troopers say they stopped a speeding vehicle near Mile 212 of the Parks Highway at Cantwell at 9:39 p.m. on Dec. 3, found the driver to be impaired and driving on a revoked license, and that after his arrest he tried to contact a person he was barred from contacting under conditions of release on a pending case. Troopers say he was remanded to the Fairbanks Correctional Center and held without bail, and that a petition to revoke felony probation is being submitted.",
-        "Case 4NE-26-00114CR. An arraignment is set for Dec. 5."
+        "Case 4NE-26-00114CR. He was arraigned Dec. 5 and a preliminary hearing is set for Dec. 15."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 4",
           "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "foolbear-beaver-dv-assault",
+      "date": "2026-12-04",
+      "time": "04:06",
+      "place": "Beaver",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FY-26-00029CR",
+        "AK26118829"
+      ],
+      "title": "Domestic violence assault arrest: Deron Foolbear",
+      "body": [
+        "Deron Foolbear, 25, of Beaver, is charged with assault in the fourth degree — recklessly injuring someone — a Class A misdemeanor, recorded as domestic violence related.",
+        "Troopers say that at 4:06 a.m. on Dec. 4 troopers in Fairbanks received a report of a disturbance from the Native Village of Beaver, that investigation revealed he assaulted a household member, and that he was arrested and transported to the Fairbanks Correctional Center.",
+        "Case 4FY-26-00029CR, filed at the Fort Yukon court. He was arraigned Dec. 5 at the Fairbanks Courthouse, counsel was appointed and release conditions were set. A rural calendar call is set for Jan. 19, 2027 at Fort Yukon."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 5",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/DisplayIncident?incidentNumber=AK26118829"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "fairbanks-protective-order-violation-referral",
+      "date": "2026-11-30",
+      "time": "09:40",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26117475"
+      ],
+      "title": "Protective order violation reported to troopers",
+      "body": [
+        "Troopers say that at about 9:40 a.m. on Nov. 30 troopers in Fairbanks received a report that a domestic violence protective order had been violated, and that investigation indicated the order may have been violated. Troopers say the matter was forwarded to the district attorney's office for review.",
+        "No arrest was made and no charge has been filed. Trooper incident AK26117475."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 5",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/DisplayIncident?incidentNumber=AK26117475"
+        }
+      ]
+    },
+    {
+      "id": "cullen-pursuit-crash-cushman-street",
+      "date": "2026-11-29",
+      "time": "18:18",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02373CR",
+        "AK26117211"
+      ],
+      "title": "Felony failure to stop and DUI: Michael David Cullen",
+      "body": [
+        "Michael David Cullen, 40, of Fairbanks, is charged with failure to stop at the direction of a peace officer — fleeing a police stop while driving recklessly — a Class C felony, punishable by up to 5 years. A second Class C felony count alleges the flight caused serious physical injury. He is also charged with driving under the influence and reckless driving, both misdemeanors.",
+        "Troopers say that at about 6:18 p.m. on Nov. 29 they tried to stop a green Ford F-150 for equipment violations near South Cushman Street and 30th Avenue, that the driver fled north on South Cushman Street at high speed, and that the pickup crashed into a building at Cushman Street and Gaffney Road. Troopers say they saw signs of impairment and obtained a search warrant for a blood sample.",
+        "Case 4FA-26-02373CR. A preliminary hearing is set for Dec. 10."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, incident AK26117211, Nov. 29",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/DisplayIncident?incidentNumber=AK26117211"
+        },
+        {
+          "label": "Alaska Court System weekly criminal charges filed report",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
         },
         {
           "label": "Alaska CourtView",
@@ -81,8 +213,8 @@
       ],
       "title": "Criminal mischief and bail-condition charges: Natasha Grant",
       "body": [
-        "Natasha Nicole Marie Grant, 23, of Nenana, is charged with criminal mischief in the fifth degree — damaging property worth less than $250 — and with violating conditions of release, both Class B misdemeanors.",
-        "Troopers say they received a 911 call reporting a disturbance at Nenana at 12:31 a.m. on Dec. 4, that she assaulted a family member and broke property, and that she was arrested and remanded to the Fairbanks Correctional Center. Troopers recorded alcohol as a contributing factor. The two counts above are the charges the State filed; no assault count appears on the court file.",
+        "Natasha Nicole Marie Grant, 23, of Nenana, is charged with criminal mischief in the fifth degree — damaging property worth less than $250 — and with violating conditions of release, both Class B misdemeanors. No assault count was filed, although troopers announced one.",
+        "Troopers say they received a 911 call reporting a disturbance at Nenana at 12:31 a.m. on Dec. 4, that she assaulted a family member and broke property, and that she was arrested and remanded to the Fairbanks Correctional Center. Troopers recorded alcohol as a contributing factor.",
         "Case 4NE-26-00113CR. She was arraigned Dec. 4 and released on conditions. A rural calendar call is set for Jan. 19, 2027 at Nenana."
       ],
       "sources": [
@@ -110,7 +242,7 @@
       "title": "Theft and criminal mischief arrest: Rosalyn Nakayla Bennett",
       "body": [
         "Rosalyn Nakayla Bennett, 24, was arrested on charges of theft in the third degree — taking property worth $250 to $749 — and criminal mischief in the fifth degree for tampering with property, both recorded by police as misdemeanors.",
-        "100 block of Lacey Street, Fairbanks, Dec. 4 at 2 p.m.; Fairbanks Police. Police case 26002703. No court file has been opened on the arrest."
+        "100 block of Lacey Street, Fairbanks, Dec. 4 at 2 p.m.; Fairbanks Police. Police case 26002703."
       ],
       "sources": [
         {
@@ -150,20 +282,74 @@
       {
         "case": "4NE-26-00114CR",
         "defendant": "Demientieff II, Ronald Alfred",
-        "charges": "Charging document pending or not filed",
-        "felony": false
+        "charges": "Felony DUI, two or more prior convictions; driving with a license revoked for a criminal offense; unlawful contact per court order; violating conditions of release",
+        "felony": true
       }
     ]
   },
   "open_cases": [
     {
+      "case": "4FA-26-02402CR",
+      "defendant": "Name withheld (defendant under 18)",
+      "level": "Class A felony",
+      "charges": "Eight counts: two counts misconduct involving weapons 1, firing from a vehicle, each a Class A felony; assault 3, cause fear of injury with a weapon, a Class C felony; two counts criminal mischief 3, damage $750 or more, each a Class C felony; two counts reckless endangerment, each a Class A misdemeanor; and attempted tampering with physical evidence, a Class A misdemeanor - brought on an Information",
+      "next": "Preliminary hearings Dec. 15 and Dec. 24, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-05"
+    },
+    {
+      "case": "4FA-26-02401CR",
+      "defendant": "Peterson, Jareth Jett Basjun Trinity",
+      "level": "Class C felony",
+      "charges": "Assault 3, cause injury with a weapon, domestic violence related",
+      "next": "Preliminary hearings Dec. 15 and Dec. 24, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-05"
+    },
+    {
+      "case": "4FA-26-02400CR",
+      "defendant": "Johnny Jr, David Frank",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, recklessly injure; assault when a child is present; criminal mischief 5, tamper with property - all three domestic violence related",
+      "next": "Pre-trial conference Jan. 21, 2027; trial week Feb. 1, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-05"
+    },
+    {
+      "case": "4FA-26-02399CR",
+      "defendant": "Chokwak-Stevens, Sarah M",
+      "level": "",
+      "charges": "Charging document pending or not filed",
+      "next": "Arraignment Dec. 11, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": ""
+    },
+    {
+      "case": "4FA-26-02398CR",
+      "defendant": "Davis, Punahele Bradley Issac",
+      "level": "",
+      "charges": "Charging document pending or not filed; offense location North Pole",
+      "next": "Arraignment Dec. 11, 2026",
+      "judge": "Christian, Matthew C",
+      "last_docket": ""
+    },
+    {
+      "case": "4FY-26-00029CR",
+      "defendant": "Foolbear, Deron",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, recklessly injure, domestic violence related; offense location Beaver",
+      "next": "Rural calendar call Jan. 19, 2027, Fort Yukon",
+      "judge": "Huisingh, Raechyl D",
+      "last_docket": "2026-12-05"
+    },
+    {
       "case": "4NE-26-00114CR",
       "defendant": "Demientieff II, Ronald Alfred",
-      "level": "Not yet classified",
-      "charges": "Charging document pending or not filed",
-      "next": "Arraignment Dec. 5, 2026",
-      "judge": "Peterson",
-      "last_docket": "2026-12-04"
+      "level": "Class C felony",
+      "charges": "Felony DUI, two or more prior convictions, a Class C felony; driving with a license revoked for a criminal offense, a Class A misdemeanor; unlawful contact per court order, a Class A misdemeanor, domestic violence related; violating conditions of release, a Class B misdemeanor - complaint true filed Dec. 5, 2026",
+      "next": "Preliminary hearing Dec. 15, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-05"
     },
     {
       "case": "4NE-26-00113CR",
@@ -206,9 +392,9 @@
       "defendant": "Egland, Nicholas B",
       "level": "Class A misdemeanor",
       "charges": "Driving under the influence",
-      "next": "Pre-trial conference Jan. 28, 2027",
+      "next": "Arraigned Dec. 5, 2026; pre-trial conference Jan. 28, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-04"
+      "last_docket": "2026-12-05"
     },
     {
       "case": "4FA-26-02393CR",
@@ -980,7 +1166,7 @@
       "defendant": "Clarke, Brenden James",
       "level": "",
       "charges": "Fugitive from justice",
-      "next": "No hearing set; the Dec. 15, 2026 hearing is vacated. A governor’s warrant of arrest was filed Nov. 24, 2026",
+      "next": "No hearing set; the Dec. 15, 2026 hearing is vacated. A governor's warrant of arrest was filed Nov. 24, 2026",
       "judge": "Seekins, Ben A",
       "last_docket": "2026-11-24"
     },
