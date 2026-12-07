@@ -1,10 +1,436 @@
 {
   "date": "2026-12-07",
-  "compiled": "03:39 AKST",
-  "window": "Nov. 30 - Dec. 7, 2026",
-  "summary": "The charging document against a Fairbanks man arrested late on Dec. 5 lists seven counts - one count of felony assault with a weapon and six counts of assault when a child was present - and not the five reported here on Dec. 6. Troopers arrested a man after a foot chase near Airport Way early on Dec. 7 on charges of disorderly conduct, resisting arrest and assault, and arrested a 21-year-old on a drink-driving charge on University Avenue on Dec. 6; no court file has been opened on either. The Fairbanks court opened no new criminal file after its Sunday arraignment calendar, and no file was opened at Nenana, Healy or Delta Junction. The court's weekly charges report now covers Nov. 30 to Dec. 6 and lists 38 Fairbanks cases and three Nenana cases, with no section for Healy or Delta Junction; its own counts are given below. Two Fairbanks cases this report has noted as missing from that report, 4FA-26-02369CR and 4FA-26-02370CR, were filed on Nov. 27, three days before the report's window opens, which is why it does not list them.",
+  "compiled": "05:05 AKST",
+  "window": "Nov. 1 - Dec. 7, 2026",
+  "summary": "A man has been convicted of criminally negligent homicide over a 2024 rollover near Nenana that killed his 19-year-old passenger, on a charge reduced from the manslaughter count a grand jury returned against him in February 2025; he was sentenced on Nov. 25 and the court record does not state the term of confinement. A jury acquitted a second Nenana defendant on Oct. 5 of felony assault with a weapon and first-degree burglary after a six-day trial at the Fairbanks courthouse, and he later pleaded guilty to a misdemeanor assault count. Fourteen Fairbanks cases were closed between Dec. 1 and Dec. 4, among them a guilty plea to failing to stop for an officer with three reckless endangerment counts dismissed. The charging document against a Fairbanks man arrested late on Dec. 5 lists seven counts - one count of felony assault with a weapon and six counts of assault when a child was present - and not the five reported here on Dec. 6. Troopers arrested a man after a foot chase near Airport Way early on Dec. 7 on charges of disorderly conduct, resisting arrest and assault, and arrested a 21-year-old on a drink-driving charge on University Avenue on Dec. 6; no court file has been opened on either. The court's weekly charges report covers Nov. 30 to Dec. 6 and lists 38 Fairbanks cases and three Nenana cases, with no section for Healy or Delta Junction; its own counts are given below.",
   "commentary": null,
   "entries": [
+    {
+      "id": "bailey-negligent-homicide-conviction-nenana",
+      "date": "2026-11-25",
+      "place": "Nenana",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4NE-25-00004CR"
+      ],
+      "title": "Negligent homicide conviction: Jaydon Zachary Bailey",
+      "body": [
+        "Jaydon Zachary Bailey has been convicted of criminally negligent homicide - causing a death through criminal negligence - a Class B felony, punishable by up to 10 years, and of driving under the influence, a Class A misdemeanor. He pleaded guilty to both. A reckless driving count was dismissed by the prosecution.",
+        "The charge began as manslaughter, a Class A felony, which is what a grand jury returned against him on Feb. 13, 2025. It was amended to criminally negligent homicide in August 2026, and he changed his plea on Aug. 20, 2026.",
+        "Your Alaska Link reported in February 2025 that Bailey, then 22 and described as a Fort Wainwright man, was driving a vehicle that rolled over at about 6 a.m. on May 18, 2024, that a 19-year-old passenger was ejected and died at the scene, and that Bailey was taken to Fairbanks Memorial Hospital with serious injuries. The court record gives the offense location as Nenana and the offense date as May 18, 2024.",
+        "Case 4NE-25-00004CR, filed at Nenana on Jan. 21, 2025. He was sentenced on Nov. 25, 2026 before Judge Earl A. Peterson at the Fairbanks courthouse and the case was closed the same day; judgment was entered Dec. 1. The court record does not state the term of confinement, directing readers to the judgment in the case file. It records a $1,500 fine, a $200 police training surcharge, a $100 jail surcharge and a $200 judgment for the cost of appointed counsel, and a further $100 surcharge suspended against revocation of probation."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4NE-25-00004CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Your Alaska Link, Feb. 14, 2025",
+          "url": "https://www.youralaskalink.com/news/crime/fort-wainwright-man-indicted-on-charges-related-to-fatal-may-2024-crash/article_92887e80-eb36-11ef-b99d-df8dfcddadcf.html"
+        }
+      ]
+    },
+    {
+      "id": "purdy-acquitted-assault-burglary-nenana",
+      "date": "2026-10-05",
+      "place": "Nenana",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4NE-25-00008CR"
+      ],
+      "title": "Acquitted of felony assault and burglary: Luke William Purdy",
+      "body": [
+        "A jury has acquitted Luke William Purdy of assault in the second degree - injuring someone with a weapon, intending to - and of burglary in the first degree, unlawfully entering a dwelling to commit a crime. Each is a Class B felony. He was also acquitted of one count of assault in the fourth degree, a Class A misdemeanor.",
+        "The trial sat in Courtroom 403 at the Fairbanks courthouse on six days, Sept. 28 to Oct. 5, 2026, before Judge Kirk F. Schwalm. The verdict was returned on Oct. 5.",
+        "He later pleaded guilty to one remaining count of assault in the fourth degree - recklessly causing injury - a Class A misdemeanor, and the case was closed on Nov. 20, 2026.",
+        "Case 4NE-25-00008CR, filed at Nenana on Jan. 21, 2025. The court record gives the offense date as Jan. 1, 2025 and the offense locations as Manley Hot Springs and Nenana."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4NE-25-00008CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "williams-healy-theft-dismissed",
+      "date": "2026-11-20",
+      "place": "Healy",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4NE-26-00055CR"
+      ],
+      "title": "Theft charge dismissed: Reid George Williams",
+      "body": [
+        "A charge of theft in the fourth degree - taking property worth less than $250 - a Class B misdemeanor, against Reid George Williams has been dismissed by the prosecution.",
+        "Healy, May 31, 2026. Case 4NE-26-00055CR, filed June 30, 2026 and closed on Nov. 20, 2026 before Judge Raechyl D. Huisingh."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4NE-26-00055CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "ingraham-failure-to-stop-conviction",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02224CR"
+      ],
+      "title": "Failure-to-stop conviction: Westley Allen Ingraham",
+      "body": [
+        "Westley Allen Ingraham has pleaded guilty to failing to stop at the direction of a peace officer in the second degree. Three counts of reckless endangerment and one count of reckless driving were dismissed by the prosecution.",
+        "Fairbanks, Nov. 2, 2026. Case 4FA-26-02224CR, closed Dec. 1, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02224CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "ingrahm-dui-conviction-feb-offense",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-00192CR"
+      ],
+      "title": "DUI conviction: Westley Allen Ingrahm",
+      "body": [
+        "Westley Allen Ingrahm has pleaded guilty to driving under the influence, a Class A misdemeanor. A count of refusing to submit to a chemical test was dismissed by the prosecution.",
+        "Fairbanks, Feb. 5, 2026. Case 4FA-26-00192CR, closed Dec. 1, 2026. The court spells the surname Ingrahm on this file and Ingraham on a second file closed the same day; the two carry the same date of birth."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-00192CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "newman-unlawful-contact-conviction",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02199CR"
+      ],
+      "title": "Unlawful contact conviction: Maya Jade Newman",
+      "body": [
+        "Maya Jade Newman has pleaded guilty to unlawful contact in the second degree while charged with a Class A misdemeanor or felony offense, a Class A misdemeanor. A count of assault in the fourth degree for causing fear of injury and a count of violating conditions of release were dismissed under a plea agreement in another case.",
+        "Fairbanks, Oct. 29 and Nov. 6, 2026. Case 4FA-26-02199CR, closed Dec. 2, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02199CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "ward-protective-order-counts-dismissed",
+      "date": "2026-12-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02125CR"
+      ],
+      "title": "Protective-order charges dismissed: Marcus Anthony Ward",
+      "body": [
+        "All three charges against Marcus Anthony Ward have been dismissed by the prosecution: violating a domestic violence protective order, a Class A misdemeanor, and two counts of violating conditions of release in a misdemeanor case.",
+        "Fairbanks, Oct. 5, 2026. Case 4FA-26-02125CR, closed Dec. 4, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02125CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "sutherland-concealment-conviction",
+      "date": "2026-12-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01204CR"
+      ],
+      "title": "Shoplifting conviction: Kathleen Ann Sutherland",
+      "body": [
+        "Kathleen Ann Sutherland has pleaded guilty to concealment of merchandise worth less than $250. A count of possessing or selling metal knuckles was dismissed by the prosecution.",
+        "Fairbanks, June 26, 2026. Case 4FA-26-01204CR, closed Dec. 4, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-01204CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "defoyd-fugitive-count-dismissed",
+      "date": "2026-12-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-26-02023CR"
+      ],
+      "title": "Fugitive-arrest charge dismissed: Lisa Lynnette Defoyd",
+      "body": [
+        "A charge against Lisa Lynnette Defoyd of arrest prior to requisition as a fugitive from justice has been dismissed by the prosecution.",
+        "Fairbanks, Oct. 4, 2026. Case 4FA-26-02023CR, closed Dec. 4, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02023CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "lucas-disorderly-conduct-dismissed",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02364CR"
+      ],
+      "title": "Disorderly conduct charge dismissed: Logan Jeffery Lucas",
+      "body": [
+        "A charge of disorderly conduct for loud noise disturbing neighbors against Logan Jeffery Lucas has been dismissed by the prosecution.",
+        "Fairbanks, Nov. 28, 2026. Case 4FA-26-02364CR, closed Dec. 1, 2026, four days after the offense date."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02364CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "gissel-attempted-coercion-conviction",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-25-02238CR"
+      ],
+      "title": "Attempted coercion conviction: Jonathan Gissel",
+      "body": [
+        "Jonathan Gissel has pleaded guilty to attempted coercion by instilling fear of injury. A count of criminal mischief in the fifth degree for damage under $250 was dismissed by the prosecution.",
+        "Fairbanks, Nov. 16, 2025. Case 4FA-25-02238CR, closed Dec. 1, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-25-02238CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "jordan-dui-conviction-and-second-file",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01121CR",
+        "4FA-26-01548CR"
+      ],
+      "title": "DUI conviction: Brock Tanner Jordan",
+      "body": [
+        "Brock Tanner Jordan has pleaded guilty to driving under the influence, a Class A misdemeanor, over an offense dated June 14, 2026.",
+        "A second file against him, carrying a count of driving under the influence with a blood alcohol of .08 or more and a count of violating conditions of release over an offense dated Aug. 12, 2026, was dismissed in full under a plea agreement in another case.",
+        "Fairbanks. Cases 4FA-26-01121CR and 4FA-26-01548CR, both closed Dec. 1, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-01121CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "iacono-forgery-conviction",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01304CR"
+      ],
+      "title": "Forgery conviction: Nicole Iacono",
+      "body": [
+        "Nicole Iacono has pleaded guilty to forgery in the third degree for possessing a false written instrument.",
+        "Fairbanks, June 21, 2025. Case 4FA-26-01304CR, closed Dec. 1, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-01304CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "gerke-dui-conviction",
+      "date": "2026-12-02",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01527CR"
+      ],
+      "title": "DUI conviction: Naomi Taglin Gerke",
+      "body": [
+        "Naomi Taglin Gerke has pleaded guilty to driving under the influence, a Class A misdemeanor.",
+        "Fairbanks, Aug. 10, 2026. Case 4FA-26-01527CR, closed Dec. 2, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-01527CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "moses-dui-dismissed",
+      "date": "2026-12-03",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-00685CR"
+      ],
+      "title": "DUI charge dismissed: Conrad J Moses",
+      "body": [
+        "A charge against Conrad J Moses of driving under the influence with a blood alcohol of .08 or more has been dismissed by the prosecution.",
+        "Fairbanks, April 18, 2026. Case 4FA-26-00685CR, closed Dec. 3, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-00685CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "claus-plate-display-conviction",
+      "date": "2026-12-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-26-00334CR"
+      ],
+      "title": "Plate-display conviction: Marc Alan Claus",
+      "body": [
+        "Marc Alan Claus has pleaded guilty to failing to have plates properly attached and displayed. A count of having no motor vehicle liability insurance was dismissed by the prosecution.",
+        "Fairbanks, March 1, 2026. Case 4FA-26-00334CR, closed Dec. 1, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal dispositions report, Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-00334CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "donawho-seven-counts-update-2026-12-07",
       "date": "2026-12-05",
@@ -991,15 +1417,6 @@
       "last_docket": "2026-12-02"
     },
     {
-      "case": "4FA-26-02199CR",
-      "defendant": "Newman, Maya Jade",
-      "level": "Class A misdemeanor",
-      "charges": "Assault 4, cause fear of injury, domestic violence related; unlawful contact 2, domestic violence related; violating conditions of release for a misdemeanor",
-      "next": "Change of plea and judgment order entered Dec. 2, 2026",
-      "judge": "Bahr, Maria P",
-      "last_docket": "2026-12-02"
-    },
-    {
       "case": "4FA-26-02186CR",
       "defendant": "Rivera, Iaan Joel Ramos",
       "level": "Felony",
@@ -1290,6 +1707,10 @@
     {
       "name": "U.S. Attorney's Office, District of Alaska",
       "url": "https://www.justice.gov/usao-ak/pr"
+    },
+    {
+      "name": "Your Alaska Link",
+      "url": "https://www.youralaskalink.com/"
     }
   ]
 }
