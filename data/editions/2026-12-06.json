@@ -1,10 +1,112 @@
 {
   "date": "2026-12-06",
-  "compiled": "03:41 AKST",
-  "window": "Nov. 29 – Dec. 6, 2026",
-  "summary": "A U.S. Army staff sergeant has been sentenced to 151 months in confinement and a dishonorable discharge for sexual offenses against a child at a general court-martial held at Fort Wainwright on Oct. 28, one of six courts-martial tried to a conclusion on the post this year. Three of the other five are domestic violence convictions and a fourth is a child pornography conviction returned by a military panel. These cases are tried under federal military law and are published only on the Army's own public docket; none appeared in any Alaska court record, police feed or news outlet. Separately, troopers are asking for help finding a missing Fairbanks man, and the university police log records an aggravated assault closed by arrest and a sexual assault report on the UAF campus in November. No criminal case was opened at the Fairbanks, Nenana, Healy or Delta Junction courts on Sunday. The court's weekly charges report for Nov. 29 to Dec. 5 lists 37 Fairbanks cases and four Nenana cases, with no section for Healy or Delta Junction; its own counts are given below, and the report continues to omit two Fairbanks case numbers, 4FA-26-02369CR and 4FA-26-02370CR, that the court has filed and that appear in the open cases list.",
+  "compiled": "17:13 AKST",
+  "window": "Nov. 29 - Dec. 6, 2026",
+  "summary": "A Fairbanks man is charged with felony assault for injuring someone with a weapon and with four counts of assault when a child was present, on an arrest made late on Dec. 5; the police record listed two counts and the charging document lists five. The Fairbanks court opened four criminal files on Sunday and arraigned all four, including domestic violence assault counts on a Dec. 5 offense date that appears on neither the trooper nor the police daily feed. Troopers also arrested a driver on Van Horn Road on charges of driving under the influence, refusing a breath test and three counts of endangering the welfare of a child. The court's weekly charges report covers Nov. 29 to Dec. 5 and lists 37 Fairbanks cases and four Nenana cases, with no section for Healy or Delta Junction; its own counts are given below. That window closed on Dec. 5, so none of Sunday's four files appear in it, and the report also continues to omit two Fairbanks case numbers, 4FA-26-02369CR and 4FA-26-02370CR, that the court has filed and that appear in the open cases list.",
   "commentary": null,
   "entries": [
+    {
+      "id": "donawho-felony-assault-weapon-child-present-dec5",
+      "date": "2026-12-05",
+      "time": "23:38",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02405CR",
+        "26003698"
+      ],
+      "title": "Felony assault with a weapon: David Ray Donawho",
+      "body": [
+        "David Ray Donawho, 54, is charged with assault in the third degree - causing physical injury with a dangerous instrument - a Class C felony, punishable by up to five years. The court file adds four counts of assault when a child is present, each a Class A misdemeanor. The felony count and three of the four misdemeanor counts are recorded as domestic violence related.",
+        "1400 block of Hampstead Avenue, Fairbanks, Dec. 5 at 11:38 p.m.; Fairbanks Police, case 26003698. The police record lists two counts and the charging document filed the next day lists five.",
+        "Case 4FA-26-02405CR. He was arraigned Dec. 6 and counsel was appointed. Preliminary hearings are set for Dec. 16 and Dec. 24, 2026."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 5",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02405CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "steve-dui-child-endangerment-dec6",
+      "date": "2026-12-06",
+      "time": "00:37",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "4FA-26-02403CR",
+        "AK26119442"
+      ],
+      "title": "DUI arrest: Shernyence Steve",
+      "body": [
+        "Shernyence Steve was arrested on charges of driving under the influence, refusing to submit to a chemical breath test, and three counts of endangering the welfare of a child.",
+        "Troopers say they stopped a blue SUV traveling east on Van Horn Road in Fairbanks at about 12:37 a.m. on Dec. 6 for multiple moving violations, that the driver showed signs of impairment, and that Steve refused a chemical breath test and was remanded to the Fairbanks Correctional Center.",
+        "Van Horn Road, Fairbanks, Dec. 6; Alaska State Troopers, case AK26119442. Case 4FA-26-02403CR; arraignment Dec. 11, 2026."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 6",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/6/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02403CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "griffin-dv-assault-counts-dec5",
+      "date": "2026-12-05",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02404CR"
+      ],
+      "title": "Domestic violence assault charges: Jeremy Griffin",
+      "body": [
+        "Jeremy Griffin is charged with two counts of assault in the fourth degree - one for causing fear of imminent injury, one for recklessly causing injury - and one count of assault when a child is present. Each is a Class A misdemeanor and all three are recorded as domestic violence related.",
+        "Fairbanks, Dec. 5, 2026. Case 4FA-26-02404CR, filed Dec. 6 on a complaint. He was arraigned Dec. 6 and counsel was appointed. A pre-trial conference is set for Jan. 21, 2027 and a trial week for Feb. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02404CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "born-trespass-release-violation-dec6",
+      "date": "2026-12-06",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02406CR"
+      ],
+      "title": "Trespass and release-violation charges: John Henri Born",
+      "body": [
+        "John Henri Born is charged with criminal trespass in the second degree - entering or remaining unlawfully on premises - and with violating conditions of release in a misdemeanor case. Each is a Class B misdemeanor.",
+        "Fairbanks, Dec. 6, 2026. Case 4FA-26-02406CR, filed the same day on a complaint. He was arraigned Dec. 6. A pre-trial conference is set for Jan. 21, 2027 and a trial week for Feb. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02406CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "fort-wainwright-child-sex-court-martial-sentence",
       "date": "2026-10-28",
@@ -175,6 +277,42 @@
     "new": []
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02405CR",
+      "defendant": "Donawho, David",
+      "level": "Class C felony",
+      "charges": "Assault 3, cause injury with a weapon, a Class C felony, domestic violence related; and four counts of assault when a child is present, each a Class A misdemeanor",
+      "next": "Preliminary hearings Dec. 16 and Dec. 24, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-06"
+    },
+    {
+      "case": "4FA-26-02404CR",
+      "defendant": "Griffin, Jeremy",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts assault 4, causing fear of injury and recklessly causing injury; and assault when a child is present - all three Class A misdemeanors, all domestic violence related",
+      "next": "Pre-trial conference Jan. 21, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-06"
+    },
+    {
+      "case": "4FA-26-02406CR",
+      "defendant": "Born, John Henri",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass 2, upon premises; and violating conditions of release for a misdemeanor - each a Class B misdemeanor",
+      "next": "Pre-trial conference Jan. 21, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-06"
+    },
+    {
+      "case": "4FA-26-02403CR",
+      "defendant": "Steve, Shernyence Shantil",
+      "level": "No charging document filed",
+      "charges": "Charging document pending or not filed; troopers recorded the arrest on counts of driving under the influence, refusing a chemical test, and three counts of endangering the welfare of a child",
+      "next": "Arraignment Dec. 11, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-06"
+    },
     {
       "case": "4FA-26-02402CR",
       "defendant": "Name withheld (defendant under 18)",

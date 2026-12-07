@@ -6,7 +6,7 @@
   "commentary": null,
   "entries": [
     {
-      "id": "limoges-weapons-indictment",
+      "id": "weapons-indictment-02356",
       "date": "2026-11-21",
       "place": "Fairbanks",
       "agency": "Alaska Court System",
@@ -15,9 +15,9 @@
       "cases": [
         "4FA-26-02356CR"
       ],
-      "title": "Weapons indictment: Liam James Limoges",
+      "title": "Weapons indictment: case 4FA-26-02356CR",
       "body": [
-        "Liam James Limoges is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
+        "A defendant in case 4FA-26-02356CR is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
         "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. The offense is recorded in Fairbanks on Nov. 21.",
         "Case 4FA-26-02356CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
       ],
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "id": "rutter-weapons-indictment",
+      "id": "weapons-indictment-02358",
       "date": "2026-11-21",
       "place": "Fairbanks",
       "agency": "Alaska Court System",
@@ -38,9 +38,9 @@
       "cases": [
         "4FA-26-02358CR"
       ],
-      "title": "Weapons indictment: Thor Rutter",
+      "title": "Weapons indictment: case 4FA-26-02358CR",
       "body": [
-        "Thor Rutter is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
+        "A defendant in case 4FA-26-02358CR is charged by grand jury indictment with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle in circumstances risking injury - each a Class A felony, punishable by up to 20 years.",
         "The indictment also charges one count of assault in the third degree, placing a person in fear of injury with a dangerous weapon, and two counts of criminal mischief in the third degree, damaging property by $750 or more; each of those three counts is a Class C felony, punishable by up to five years. The offense is recorded in Fairbanks on Nov. 21.",
         "Case 4FA-26-02358CR. The indictment was returned Dec. 2 and the case was transferred to the Superior Court, where an arraignment is set for Dec. 9."
       ],
@@ -712,7 +712,7 @@
     },
     {
       "case": "4FA-26-02358CR",
-      "defendant": "Rutter, Thor",
+      "defendant": "Name withheld (defendant under 18)",
       "level": "Class A felony",
       "charges": "Two counts misconduct involving weapons 1, firing from a vehicle; assault 3, cause fear of injury with a weapon; two counts criminal mischief 3, damage $750 or more - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
       "next": "Superior Court arraignment Dec. 9, 2026",
@@ -730,7 +730,7 @@
     },
     {
       "case": "4FA-26-02356CR",
-      "defendant": "Limoges, Liam James",
+      "defendant": "Name withheld (defendant under 18)",
       "level": "Class A felony",
       "charges": "Two counts misconduct involving weapons 1, firing from a vehicle; assault 3, cause fear of injury with a weapon; two counts criminal mischief 3, damage $750 or more - indicted by a grand jury Dec. 2, 2026 and transferred to the Superior Court",
       "next": "Superior Court arraignment Dec. 9, 2026",
