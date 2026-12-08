@@ -1,10 +1,140 @@
 {
   "date": "2026-12-07",
-  "compiled": "05:05 AKST",
+  "compiled": "17:17 AKST",
   "window": "Nov. 1 - Dec. 7, 2026",
-  "summary": "A man has been convicted of criminally negligent homicide over a 2024 rollover near Nenana that killed his 19-year-old passenger, on a charge reduced from the manslaughter count a grand jury returned against him in February 2025; he was sentenced on Nov. 25 and the court record does not state the term of confinement. A jury acquitted a second Nenana defendant on Oct. 5 of felony assault with a weapon and first-degree burglary after a six-day trial at the Fairbanks courthouse, and he later pleaded guilty to a misdemeanor assault count. Fourteen Fairbanks cases were closed between Dec. 1 and Dec. 4, among them a guilty plea to failing to stop for an officer with three reckless endangerment counts dismissed. The charging document against a Fairbanks man arrested late on Dec. 5 lists seven counts - one count of felony assault with a weapon and six counts of assault when a child was present - and not the five reported here on Dec. 6. Troopers arrested a man after a foot chase near Airport Way early on Dec. 7 on charges of disorderly conduct, resisting arrest and assault, and arrested a 21-year-old on a drink-driving charge on University Avenue on Dec. 6; no court file has been opened on either. The court's weekly charges report covers Nov. 30 to Dec. 6 and lists 38 Fairbanks cases and three Nenana cases, with no section for Healy or Delta Junction; its own counts are given below.",
+  "summary": "A Delta Junction man has been charged with assault in the second degree, a Class B felony, over an incident on Dec. 6, along with one felony and one misdemeanor assault count; all three counts are recorded as domestic violence related and he was arraigned on Dec. 7. A Fairbanks grand jury has indicted two of the four people charged as adults over shootings from a vehicle on Nov. 21, and both indicted cases were set for arraignment in the Superior Court on Dec. 9. An assault charge has been filed over an inmate assault at the Fairbanks Correctional Center on Oct. 27 that troopers had referred to prosecutors. Earlier in the day the record carried a criminally negligent homicide conviction at Nenana entered on a plea on Nov. 25 over a 2024 rollover that killed a 19-year-old passenger, a jury acquittal of a second Nenana defendant on Oct. 5, and fourteen Fairbanks cases closed between Dec. 1 and Dec. 4. The filing counts below are the weekly charges report's own counts for its window of Nov. 30 to Dec. 6; the court has since opened files that the report does not cover, including the three Fairbanks cases and the Delta Junction case reported here.",
   "commentary": null,
   "entries": [
+    {
+      "id": "lee-assault-second-degree-delta-junction",
+      "date": "2026-12-06",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4DJ-26-00074CR"
+      ],
+      "title": "Felony assault with a weapon: Richard Lee",
+      "body": [
+        "Richard Lee is charged with assault in the second degree - causing physical injury with a dangerous instrument, intentionally - a Class B felony, punishable by up to 10 years. He also faces one count of assault in the third degree, placing another person in fear of injury with a weapon, a Class C felony punishable by up to five years, and one count of assault in the fourth degree, recklessly injuring someone, a Class A misdemeanor. All three counts are recorded as domestic violence related.",
+        "Delta Junction, Dec. 6, 2026. The charges were filed Dec. 7.",
+        "Case 4DJ-26-00074CR. He was arraigned Dec. 7 at the Fairbanks courthouse and counsel was appointed. Preliminary hearings are set for Dec. 17 and Dec. 24, 2026.",
+        "He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4DJ-26-00074CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "drive-by-shootings-teens-charged-as-adults-update-2026-12-07",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02356CR",
+        "4FA-26-02358CR",
+        "4FA-26-02397CR",
+        "4FA-26-02402CR"
+      ],
+      "title": "Grand jury indicts two in Nov. 21 Fairbanks shootings; case moves to Superior Court",
+      "body": [
+        "A Fairbanks grand jury has indicted two of the four people charged as adults over shootings from a vehicle in Fairbanks on Nov. 21. Both are under 18 and are not named here.",
+        "The Fairbanks Daily News-Miner reports the indictment as two felony counts of first-degree misconduct involving weapons, one felony count of third-degree assault and two felony counts of third-degree criminal mischief against each, with two misdemeanor counts of reckless endangerment also filed against each. The court file records seven counts in those classes: two Class A felonies, three Class C felonies and two Class A misdemeanors. First-degree misconduct involving weapons - firing a gun from a vehicle in circumstances risking injury or damage - is a Class A felony, punishable by up to 20 years.",
+        "The preliminary hearings set for Dec. 7 were vacated. Both indicted files were set for arraignment in the Superior Court on Dec. 9, 2026 before Judge Brent E. Bennett, with an omnibus hearing on Dec. 17. Two of the four files were reassigned to a different judge on Dec. 7.",
+        "The two other defendants charged as adults on the same date, cases 4FA-26-02397CR and 4FA-26-02402CR, have preliminary hearings set for Dec. 14 and Dec. 15, each with a further date of Dec. 24.",
+        "All four are charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02356CR, 02358CR, 02397CR, 02402CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "News-Miner public safety report, Dec. 7, 2026",
+          "url": "https://www.newsminer.com/news/public_safety_report/public-safety-report-dec-7-2026/article_7355c5fd-6b0e-4c45-8193-a673d1fbbcee.html"
+        }
+      ]
+    },
+    {
+      "id": "guzman-assault-charge-filed",
+      "date": "2026-10-27",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02408CR"
+      ],
+      "title": "Assault charge filed: Sharai Irene Guzman",
+      "body": [
+        "Sharai Irene Guzman is charged with assault in the fourth degree - recklessly injuring someone - a Class A misdemeanor. The count is not recorded as domestic violence related.",
+        "Troopers say the Fairbanks Correctional Center reported an inmate assault at about 9 p.m. on Oct. 27 and that their investigation identified Guzman, and that the case was referred to the District Attorney's Office.",
+        "Fairbanks, Oct. 27, 2026; Alaska State Troopers. The charge was filed Dec. 4, 2026.",
+        "Case 4FA-26-02408CR. The case proceeds by summons and no court date has been set."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Oct. 27",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02408CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "defrance-disorderly-conduct",
+      "date": "2026-12-07",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02409CR"
+      ],
+      "title": "Disorderly conduct charge: Rex Owen Defrance",
+      "body": [
+        "Rex Owen Defrance is charged with disorderly conduct - creating a hazardous condition - a Class B misdemeanor.",
+        "Fairbanks, Dec. 7, 2026. The charge was filed the same day.",
+        "Case 4FA-26-02409CR. He was arraigned Dec. 7 and counsel was appointed. A pre-trial conference is set for Jan. 21, 2027 and a trial week for Feb. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02409CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "severns-trespass-arrest-dec5",
+      "date": "2026-12-05",
+      "time": "01:27",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003688"
+      ],
+      "title": "Trespass arrest: Sarah Marie Chowak Severns",
+      "body": [
+        "Sarah Marie Chowak Severns, 24, was arrested on one charge of criminal trespass in the second degree - entering or remaining unlawfully on premises - recorded by police as a misdemeanor.",
+        "1900 block of Lathrop Street, Fairbanks, Dec. 5 at 1:27 a.m.; Fairbanks Police, case 26003688."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 5",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
     {
       "id": "bailey-negligent-homicide-conviction-nenana",
       "date": "2026-11-25",
@@ -448,7 +578,7 @@
         "The charging document against David Ray Donawho, 54, lists seven counts, not the five reported here on Dec. 6.",
         "He is charged with assault in the third degree - causing physical injury with a dangerous instrument - a Class C felony, punishable by up to five years, and with six counts of assault when a child is present, each a Class A misdemeanor. The felony count and five of the six misdemeanor counts are recorded as domestic violence related.",
         "1400 block of Hampstead Avenue, Fairbanks, Dec. 5 at 11:38 p.m.; Fairbanks Police, case 26003698. The police record lists two counts.",
-        "Case 4FA-26-02405CR. He was arraigned Dec. 6 and counsel was appointed. Preliminary hearings Dec. 16 and Dec. 24, 2026."
+        "Case 4FA-26-02405CR. He was arraigned Dec. 6 and counsel was appointed. Bail was set at $5,000 on Dec. 7. Preliminary hearings Dec. 16 and Dec. 24, 2026."
       ],
       "sources": [
         {
@@ -476,7 +606,7 @@
       "body": [
         "A man was arrested on charges of disorderly conduct, resisting arrest and assault in the fourth degree - recklessly injuring someone. Troopers did not release his name.",
         "Troopers say a trooper was near Airport Way and Sportsman Way in Fairbanks at about 11:58 p.m. on Dec. 6 when a pedestrian crossed the road against the traffic signal with other traffic present, that the man ran when a stop was attempted, and that after a short foot chase he was stopped and resisted arrest.",
-        "Airport Way at Sportsman Way, Fairbanks, Dec. 6; Alaska State Troopers, case AK26119658. No court file has been opened."
+        "Airport Way at Sportsman Way, Fairbanks, Dec. 6; Alaska State Troopers, case AK26119658."
       ],
       "sources": [
         {
@@ -494,18 +624,24 @@
       "category": "dui",
       "severity": "misdemeanor",
       "cases": [
-        "AK26119646"
+        "AK26119646",
+        "4FA-26-02407CR"
       ],
       "title": "DUI arrest: Jerome Burkett",
       "body": [
         "Jerome Burkett, 21, of Fairbanks, was arrested on one count of driving under the influence.",
         "Troopers say they received a report of an intoxicated man at the Speedway filling station on University Avenue at about 10:12 p.m. on Dec. 6, and that Burkett was found to be under the influence and was remanded to the Fairbanks Correctional Center.",
-        "University Avenue, Fairbanks, Dec. 6; Alaska State Troopers, case AK26119646. No court file has been opened."
+        "University Avenue, Fairbanks, Dec. 6; Alaska State Troopers, case AK26119646.",
+        "A court file was opened on Dec. 7, case 4FA-26-02407CR. No charging document has been filed on it, so no charge classification is recorded. Arraignment is set for Dec. 11, 2026."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 6",
-          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/6/2026+12:00:00+AM"
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02407CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -607,13 +743,49 @@
   },
   "open_cases": [
     {
+      "case": "4DJ-26-00074CR",
+      "defendant": "Lee, Richard",
+      "level": "Class B felony",
+      "charges": "Assault 2, injury with a weapon with intent, a Class B felony; assault 3, fear of injury with a weapon, a Class C felony; assault 4, recklessly injure, a Class A misdemeanor; all three domestic violence related",
+      "next": "Preliminary hearings Dec. 17 and Dec. 24, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-07"
+    },
+    {
+      "case": "4FA-26-02407CR",
+      "defendant": "Burkett III, Jerome Phillip",
+      "level": "Not recorded",
+      "charges": "Charging document pending or not filed",
+      "next": "Arraignment Dec. 11, 2026",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-07"
+    },
+    {
+      "case": "4FA-26-02408CR",
+      "defendant": "Guzman, Sharai Irene",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, recklessly injure, a Class A misdemeanor",
+      "next": "No date set; summons requested",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-04"
+    },
+    {
+      "case": "4FA-26-02409CR",
+      "defendant": "Defrance, Rex Owen",
+      "level": "Class B misdemeanor",
+      "charges": "Disorderly conduct, creating a hazardous condition, a Class B misdemeanor",
+      "next": "Pre-trial conference Jan. 21, 2027; trial week Feb. 1, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-07"
+    },
+    {
       "case": "4FA-26-02405CR",
       "defendant": "Donawho, David",
       "level": "Class C felony",
       "charges": "Assault 3, cause injury with a weapon, a Class C felony, domestic violence related; and six counts of assault when a child is present, each a Class A misdemeanor",
       "next": "Preliminary hearings Dec. 16 and Dec. 24, 2026",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-06"
+      "last_docket": "2026-12-07"
     },
     {
       "case": "4FA-26-02404CR",
