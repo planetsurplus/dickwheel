@@ -1,10 +1,40 @@
 {
   "date": "2026-12-09",
-  "compiled": "03:34 AKST",
-  "window": "Dec. 5-9, 2026",
-  "summary": "A Delta Junction man was acquitted after trial on all four counts in a child sexual abuse case, the Alaska Court System's weekly disposition report shows; the case closed on Nov. 6. An 18-year-old woman was arrested on an assault charge on South Cushman Street in Fairbanks on Dec. 8. A Fairbanks man charged with armed robbery on Dec. 2 is due at a preliminary hearing on Dec. 14. Two of the four cases arising from the Nov. 21 shootings from a vehicle are set for arraignment in Superior Court this afternoon. The weekly report of charges filed, covering Dec. 2 to Dec. 8, lists 36 cases across the four area courts and none that had not already been reported.",
+  "compiled": "05:02 AKST",
+  "window": "Dec. 2-9, 2026",
+  "summary": "Police records place the robbery behind an armed robbery charge against a Fairbanks man at the 1300 block of Cushman Street in Fairbanks on the morning of Dec. 2; he was arrested the following afternoon at Fort Wainwright and is due at a preliminary hearing on Dec. 14. A Delta Junction man was acquitted after trial on all four counts in a child sexual abuse case, the Alaska Court System's weekly disposition report shows; the case closed on Nov. 6. An 18-year-old woman was arrested on an assault charge on South Cushman Street in Fairbanks on Dec. 8. Two of the four cases arising from the Nov. 21 shootings from a vehicle are set for arraignment in Superior Court this afternoon. The weekly report of charges filed, covering Dec. 2 to Dec. 8, lists 36 cases across the four area courts and none that had not already been reported.",
   "commentary": null,
   "entries": [
+    {
+      "id": "armed-robbery-golden-dec2",
+      "date": "2026-12-02",
+      "time": "08:49",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02393CR",
+        "26003650"
+      ],
+      "title": "Armed robbery: Quintin Edward Golden",
+      "body": [
+        "Quintin Edward Golden, 21, is charged with robbery in the first degree - taking property by force while armed with a deadly weapon - a Class A felony, punishable by up to 20 years. He is also charged with assault in the third degree for causing fear of injury with a weapon, a Class C felony punishable by up to five years, and with theft in the third degree of property worth between $250 and $749, a Class A misdemeanor. None of the counts is recorded as domestic violence related.",
+        "Fairbanks Police record a robbery involving a firearm at the 1300 block of Cushman Street in Fairbanks at 8:49 a.m. on Dec. 2, under case 26003650. Police record arresting Golden the following afternoon, at the 1000 block of Gaffney Road at Fort Wainwright at 1:34 p.m. on Dec. 3, on counts police record as robbery in the first degree while armed with a deadly weapon and assault in the third degree. Both police records carry the same case number, and the court file gives Dec. 2 at Fairbanks as the date and place of the offense.",
+        "Neither police record states what was taken or whether anyone was hurt.",
+        "Case 4FA-26-02393CR was filed on Dec. 4 and he was arraigned the same afternoon. Preliminary hearings are set for Dec. 14 and Dec. 24, each at 3:15 p.m. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 2 and Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02393CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "rihel-acquitted-delta-junction",
       "date": "2026-11-06",
@@ -52,29 +82,6 @@
         {
           "label": "Fairbanks Police daily bulletin, Dec. 8",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        }
-      ]
-    },
-    {
-      "id": "armed-robbery-golden-dec2",
-      "date": "2026-12-02",
-      "place": "Fairbanks",
-      "agency": "Alaska Court System",
-      "category": "violent",
-      "severity": "felony",
-      "cases": [
-        "4FA-26-02393CR"
-      ],
-      "title": "Armed robbery: Quintin Edward Golden",
-      "body": [
-        "Quintin Edward Golden is charged with robbery in the first degree - taking property by force while armed with a deadly weapon - a Class A felony, punishable by up to 20 years. He is also charged with assault in the third degree, causing fear of injury with a weapon, a Class C felony punishable by up to five years, and with theft in the third degree of property worth between $250 and $749, a Class A misdemeanor.",
-        "The offense date on the court file is Dec. 2, 2026 and the offense location is Fairbanks. None of the counts is recorded as domestic violence related.",
-        "Case 4FA-26-02393CR was filed on Dec. 4 and he was arraigned the same afternoon. Preliminary hearings are set for Dec. 14 and Dec. 24, each at 3:15 p.m. He is charged, not convicted."
-      ],
-      "sources": [
-        {
-          "label": "Alaska CourtView, case 4FA-26-02393CR",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
