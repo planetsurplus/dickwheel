@@ -1,87 +1,36 @@
 {
   "date": "2026-12-09",
-  "compiled": "05:02 AKST",
+  "compiled": "17:16 AKST",
   "window": "Dec. 2-9, 2026",
-  "summary": "Police records place the robbery behind an armed robbery charge against a Fairbanks man at the 1300 block of Cushman Street in Fairbanks on the morning of Dec. 2; he was arrested the following afternoon at Fort Wainwright and is due at a preliminary hearing on Dec. 14. A Delta Junction man was acquitted after trial on all four counts in a child sexual abuse case, the Alaska Court System's weekly disposition report shows; the case closed on Nov. 6. An 18-year-old woman was arrested on an assault charge on South Cushman Street in Fairbanks on Dec. 8. Two of the four cases arising from the Nov. 21 shootings from a vehicle are set for arraignment in Superior Court this afternoon. The weekly report of charges filed, covering Dec. 2 to Dec. 8, lists 36 cases across the four area courts and none that had not already been reported.",
+  "summary": "A North Pole man was arrested and charged with two counts of sexual abuse of a minor in the second degree, both Class B felonies. Two of the four people charged as adults over the Nov. 21 shootings from a vehicle in Fairbanks were arraigned in Superior Court and the other two were indicted the same day. Nine criminal cases were opened at the four area courts on Dec. 9, among them felony assault and threatening charges over a North Pole incident; the weekly report of charges filed covers Dec. 2 to Dec. 8, its counts below are its own, and the Dec. 9 filings fall outside its window.",
   "commentary": null,
   "entries": [
     {
-      "id": "armed-robbery-golden-dec2",
-      "date": "2026-12-02",
-      "time": "08:49",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
+      "id": "sexual-abuse-minor-farrell-dec9",
+      "date": "2026-11-01",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
       "category": "violent",
       "severity": "felony",
       "cases": [
-        "4FA-26-02393CR",
-        "26003650"
+        "4FA-26-02415CR",
+        "AK26119678"
       ],
-      "title": "Armed robbery: Quintin Edward Golden",
+      "title": "Sexual abuse of a minor: John Jacob Farrell",
       "body": [
-        "Quintin Edward Golden, 21, is charged with robbery in the first degree - taking property by force while armed with a deadly weapon - a Class A felony, punishable by up to 20 years. He is also charged with assault in the third degree for causing fear of injury with a weapon, a Class C felony punishable by up to five years, and with theft in the third degree of property worth between $250 and $749, a Class A misdemeanor. None of the counts is recorded as domestic violence related.",
-        "Fairbanks Police record a robbery involving a firearm at the 1300 block of Cushman Street in Fairbanks at 8:49 a.m. on Dec. 2, under case 26003650. Police record arresting Golden the following afternoon, at the 1000 block of Gaffney Road at Fort Wainwright at 1:34 p.m. on Dec. 3, on counts police record as robbery in the first degree while armed with a deadly weapon and assault in the third degree. Both police records carry the same case number, and the court file gives Dec. 2 at Fairbanks as the date and place of the offense.",
-        "Neither police record states what was taken or whether anyone was hurt.",
-        "Case 4FA-26-02393CR was filed on Dec. 4 and he was arraigned the same afternoon. Preliminary hearings are set for Dec. 14 and Dec. 24, each at 3:15 p.m. He is charged, not convicted."
+        "John Jacob Farrell, 43, of North Pole, is charged with two counts of sexual abuse of a minor in the second degree, recorded by the court as sexual contact with a minor. Each count is a Class B felony and both are recorded domestic violence related. North Pole, offense date Nov. 1, 2026; Alaska State Troopers.",
+        "Alaska State Troopers say they received a report of sexual abuse of a minor in North Pole on Dec. 7 at 7:38 a.m., and that following an investigation they arrested Farrell and remanded him to the Fairbanks Correctional Center on two counts of sexual abuse of a minor in the second degree.",
+        "Alaska sets separate sentencing ranges for sexual felonies, so the ordinary maximum for a Class B felony does not apply and no maximum term is stated here.",
+        "Case 4FA-26-02415CR, filed Dec. 9. He was arraigned the same afternoon and preliminary hearings are set for Dec. 17 and Dec. 29."
       ],
       "sources": [
         {
-          "label": "Fairbanks Police daily bulletin, Dec. 2 and Dec. 3",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+          "label": "AST daily dispatch, Dec. 9",
+          "url": "https://dailydispatch.dps.alaska.gov/"
         },
         {
-          "label": "Alaska CourtView, case 4FA-26-02393CR",
+          "label": "Alaska CourtView, case 4FA-26-02415CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
-      "id": "rihel-acquitted-delta-junction",
-      "date": "2026-11-06",
-      "place": "Delta Junction",
-      "agency": "Alaska Court System",
-      "category": "court",
-      "severity": "felony",
-      "cases": [
-        "4DJ-24-00006CR"
-      ],
-      "title": "Acquitted on all counts: Andrew Rihel",
-      "body": [
-        "Andrew Rihel was acquitted after trial on all four counts in a Delta Junction child sexual abuse case, and the case was closed on Nov. 6, 2026. The counts were two of sexual abuse of a minor in the first degree and two of sexual abuse of a minor in the second degree, all carrying an offense date of Jan. 30, 2023.",
-        "The Alaska Court System's weekly report of criminal cases disposed records the disposition of each of the four counts as acquitted after trial, each dated Nov. 6, 2026. He stands acquitted of every count and is not convicted of any of them.",
-        "Case 4DJ-24-00006CR, filed at the Delta Junction court. Nothing about the complainant is recorded here."
-      ],
-      "sources": [
-        {
-          "label": "Alaska Court System, criminal cases disposed, stamp Dec. 7, 2026",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
-        },
-        {
-          "label": "Alaska CourtView",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
-      "id": "assault-arrest-losinski-dec8",
-      "date": "2026-12-08",
-      "time": "20:48",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "violent",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003729"
-      ],
-      "title": "Assault arrest: Natasha Michelle Losinski",
-      "body": [
-        "Natasha Michelle Losinski, 18, was arrested on a charge of assault in the fourth degree - recklessly causing physical injury to another person - recorded by police as a misdemeanor. 1500 block of South Cushman Street, Fairbanks, Dec. 8 at 8:48 p.m.; Fairbanks Police, case 26003729.",
-        "No court file had been opened in the case as of early Dec. 9. She is arrested and charged, not convicted."
-      ],
-      "sources": [
-        {
-          "label": "Fairbanks Police daily bulletin, Dec. 8",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     },
@@ -98,16 +47,139 @@
         "4FA-26-02397CR",
         "4FA-26-02402CR"
       ],
-      "title": "Two of four Nov. 21 shooting cases due in Superior Court today",
+      "title": "Nov. 21 shootings: two arraigned in Superior Court, two indicted",
       "body": [
-        "Two of the four cases arising from shootings from a vehicle in Fairbanks on Nov. 21 are set for arraignment in Superior Court at 1:30 p.m. on Wednesday, Dec. 9, in Courtroom 402 of the Fairbanks courthouse before Judge Brent E. Bennett. The two, 4FA-26-02356CR and 4FA-26-02358CR, stand on grand jury indictments returned Dec. 2.",
-        "The other two cases are not set for that hearing. 4FA-26-02397CR carries preliminary hearings on Dec. 14 and Dec. 24 and has no judge assigned; 4FA-26-02402CR carries preliminary hearings on Dec. 15 and Dec. 24.",
-        "All four defendants were under 18 at the time of the offense and are charged as adults. They are not named here. Three of the cases carry seven counts each and the fourth carries eight. The leading counts are misconduct involving weapons in the first degree - firing a gun from a vehicle - a Class A felony punishable by up to 20 years. Each case also carries assault in the third degree and criminal mischief in the third degree, both Class C felonies punishable by up to five years.",
-        "All four are charged, not convicted."
+        "Two of the four people charged as adults over shootings from a vehicle in Fairbanks on Nov. 21 were arraigned in Superior Court on Dec. 9 at 1:30 p.m. in Courtroom 402 of the Fairbanks courthouse, before Judge Brent E. Bennett. Both cases, 4FA-26-02356CR and 4FA-26-02358CR, now carry an omnibus hearing on Dec. 17 and a trial week opening Jan. 4, 2027.",
+        "The other two cases went before a grand jury the same day. The court record on each shows a grand jury return and a charging document filed in open court on Dec. 9, with a misdemeanor count added to it. Case 4FA-26-02397CR carries preliminary hearings on Dec. 14 and Dec. 24, and case 4FA-26-02402CR on Dec. 15 and Dec. 24.",
+        "The leading counts on all four cases are misconduct involving weapons in the first degree - firing a gun from a vehicle - a Class A felony punishable by up to 20 years. Three of the cases carry seven counts each and the fourth carries eight. Each also carries assault in the third degree and criminal mischief in the third degree, Class C felonies punishable by up to five years.",
+        "All four defendants were under 18 on the offense date and are not named here."
       ],
       "sources": [
         {
           "label": "Alaska CourtView, cases 4FA-26-02356CR, 02358CR, 02397CR, 02402CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "north-pole-assault-threat-baker-dec8",
+      "date": "2026-12-08",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02416CR"
+      ],
+      "title": "Felony assault and threatening charges: Charla Beth Baker",
+      "body": [
+        "Charla Beth Baker is charged with assault in the third degree for putting someone in fear of injury with a weapon, and with terroristic threatening in the second degree for a threat made to put someone in fear of serious physical injury. Both are Class C felonies, punishable by up to five years. She is also charged with criminal mischief in the fourth degree, damaging property worth between $250 and $749, a Class A misdemeanor. All three counts are recorded domestic violence related.",
+        "North Pole, offense date Dec. 8. Case 4FA-26-02416CR, filed Dec. 9. She was arraigned the same afternoon and preliminary hearings are set for Dec. 17 and Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02416CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-arrest-losinski-dec8",
+      "date": "2026-12-08",
+      "time": "20:48",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003729",
+        "4FA-26-02417CR"
+      ],
+      "title": "Assault arrest: Natasha Michelle Losinski",
+      "body": [
+        "Natasha Michelle Losinski, 18, was arrested on a charge of assault in the fourth degree - recklessly causing physical injury to another person - recorded by police as a misdemeanor. 1500 block of South Cushman Street, Fairbanks, Dec. 8 at 8:48 p.m.; Fairbanks Police, case 26003729.",
+        "A court file, 4FA-26-02417CR, was opened on Dec. 9 and closed the same day. The court record shows that no complaint or citation was filed and that no charge was entered."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 8",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02417CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "armed-robbery-golden-dec2",
+      "date": "2026-12-02",
+      "time": "08:49",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02393CR",
+        "26003650"
+      ],
+      "title": "Armed robbery: Quintin Edward Golden",
+      "body": [
+        "Quintin Edward Golden, 21, is charged with robbery in the first degree - taking property by force while armed with a deadly weapon - a Class A felony, punishable by up to 20 years. He is also charged with assault in the third degree for causing fear of injury with a weapon, a Class C felony punishable by up to five years, and with theft in the third degree of property worth between $250 and $749, a Class A misdemeanor. None of the counts is recorded as domestic violence related.",
+        "Fairbanks Police record a robbery involving a firearm at the 1300 block of Cushman Street in Fairbanks at 8:49 a.m. on Dec. 2, under case 26003650. Police record arresting Golden the following afternoon, at the 1000 block of Gaffney Road at Fort Wainwright at 1:34 p.m. on Dec. 3, on counts police record as robbery in the first degree while armed with a deadly weapon and assault in the third degree. The court file gives Dec. 2 at Fairbanks as the date and place of the offense.",
+        "Case 4FA-26-02393CR was filed on Dec. 4 and he was arraigned the same afternoon. Preliminary hearings are set for Dec. 14 and Dec. 24, each at 3:15 p.m."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 2 and Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02393CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "delta-junction-trespass-zigler-dec9",
+      "date": "2026-12-09",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4DJ-26-00075CR"
+      ],
+      "title": "Trespass charge: Jason David Zigler",
+      "body": [
+        "Jason David Zigler is charged with criminal trespass in the first degree for entering a dwelling, and with violating a condition of release in a felony case. Both are Class A misdemeanors. The trespass count is recorded domestic violence related.",
+        "Delta Junction, offense date Dec. 9. Case 4DJ-26-00075CR. He was arraigned on Dec. 9 and a rural calendar call is set for Jan. 19, 2027 at the Delta Junction courthouse."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4DJ-26-00075CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-protective-order-alvarado-dec4",
+      "date": "2026-12-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02419CR"
+      ],
+      "title": "Protective order violation charge: Darien James Alvarado",
+      "body": [
+        "Darien James Alvarado is charged with violating a domestic violence protective order, a Class A misdemeanor. The count is recorded domestic violence related.",
+        "Fairbanks, offense date Dec. 4. Case 4FA-26-02419CR, filed Dec. 9 with a warrant requested. No court date is set on the file."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02419CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -124,7 +196,7 @@
       ],
       "title": "Representation hearing held in Cedar Sarten murder case",
       "body": [
-        "A representation hearing in the case against Cedar Mae Sarten was held on Dec. 8 at 2:45 p.m. in Courtroom 401 of the Fairbanks courthouse before Judge Amy K. Welch. The court record of the hearing is confidential and its content is not public.",
+        "A representation hearing in the case against Cedar Mae Sarten was held on Dec. 8 at 2:45 p.m. in Courtroom 401 of the Fairbanks courthouse. The court record of the hearing is confidential.",
         "Two counts of murder remain on the file, one of murder in the first degree and one of murder in the second degree, both unclassified felonies. A further count of murder in the first degree was dismissed by the prosecution on June 8, 2026.",
         "Case 4FA-24-02118CR. Sentencing is set for Jan. 29, 2027 at 8:45 a.m. in Courtroom 402 before Judge Brent E. Bennett."
       ],
@@ -136,19 +208,112 @@
       ]
     },
     {
-      "id": "federal-marth-bail-review-dec10",
+      "id": "harassment-assault-report-north-pole-dec9",
+      "date": "2026-12-09",
+      "time": "13:39",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26120561"
+      ],
+      "title": "Harassment and assault reported at North Pole",
+      "body": [
+        "Alaska State Troopers say a person came to the trooper post in Fairbanks on Dec. 9 at 1:39 p.m. to report being assaulted and harassed in North Pole, and that the investigation is ongoing. No arrest has been made and no charge has been filed. Troopers case AK26120561."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 9",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "assault-report-cushman-dec8",
       "date": "2026-12-08",
+      "time": "11:15",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "26003723"
+      ],
+      "title": "Assault reported on South Cushman Street",
+      "body": [
+        "Fairbanks Police recorded an assault at the 1500 block of South Cushman Street in Fairbanks between 11:15 a.m. and 11:16 a.m. on Dec. 8, under case 26003723. Nobody is named and no arrest is recorded."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 8",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "fraud-report-johansen-dec7",
+      "date": "2026-12-07",
+      "time": "07:13",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "26003710"
+      ],
+      "title": "Fraud reported on Johansen Expressway",
+      "body": [
+        "Fairbanks Police recorded a fraud at the 500 block of Johansen Expressway in Fairbanks, on an offense window running from noon on Dec. 5 to 7:13 a.m. on Dec. 7, under case 26003710. Nobody is named and no arrest is recorded."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 7",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "rihel-acquitted-delta-junction",
+      "date": "2026-11-06",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4DJ-24-00006CR"
+      ],
+      "title": "Acquitted on all counts: Andrew Rihel",
+      "body": [
+        "Andrew Rihel was acquitted after trial on all four counts in a Delta Junction child sexual abuse case, and the case was closed on Nov. 6, 2026. The counts were two of sexual abuse of a minor in the first degree and two of sexual abuse of a minor in the second degree, all carrying an offense date of Jan. 30, 2023.",
+        "The disposition recorded against each of the four counts is acquitted after trial, each dated Nov. 6, 2026. He stands acquitted of every count and is not convicted of any of them.",
+        "Case 4DJ-24-00006CR, filed at the Delta Junction court."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed, stamp Dec. 7, 2026",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "federal-marth-bail-review-dec10",
+      "date": "2026-12-09",
       "place": "Fairbanks",
       "agency": "U.S. District Court",
       "category": "court",
-      "severity": "felony",
+      "severity": "other",
       "cases": [
         "4:26-cr-00011"
       ],
       "title": "Federal bail review hearing set in a Fairbanks case",
       "body": [
         "A bail review hearing is set for Dec. 10 at 10 a.m. in Courtroom 2 of the federal courthouse in Fairbanks, before Magistrate Judge Scott A. Oravec, in United States v. Marth, case 4:26-cr-00011, in the Fairbanks division of the U.S. District Court for the District of Alaska.",
-        "The court's public docket feed recorded four entries in the case on Dec. 8: a motion to appear and a motion for miscellaneous relief, each followed by an order. The feed gives the case caption and the type of each entry and does not state the offense charged."
+        "The court's free public records give the case caption and the type of each docket entry and do not state the offense charged."
       ],
       "sources": [
         {
@@ -186,13 +351,40 @@
   },
   "open_cases": [
     {
+      "case": "4FA-26-02419CR",
+      "defendant": "Alvarado, Darien James",
+      "level": "Class A misdemeanor",
+      "charges": "Violating a domestic violence protective order, AS 11.56.740(a)(1). Recorded domestic violence related. Offense date Dec. 4, 2026; warrant requested.",
+      "next": "No event set on the file",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02416CR",
+      "defendant": "Baker, Charla Beth",
+      "level": "Class C felony x2",
+      "charges": "Assault in the third degree, AS 11.41.220(a)(1)(A) - causing fear of injury with a weapon, and terroristic threatening in the second degree, AS 11.56.810(a)(1)(A), each a Class C felony punishable by up to five years. Criminal mischief in the fourth degree, AS 11.46.484(a)(1), a Class A misdemeanor. All three recorded domestic violence related. Offense location North Pole.",
+      "next": "Preliminary hearings Dec. 17 and Dec. 29, each at 3:15 p.m.",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02415CR",
+      "defendant": "Farrell, John Jacob",
+      "level": "Class B felony x2",
+      "charges": "Two counts of sexual abuse of a minor in the second degree, AS 11.41.436(a)(3), recorded by the court as contact. Each a Class B felony. Both recorded domestic violence related. Offense location North Pole; offense date Nov. 1, 2026. Alaska sets separate sentencing ranges for sexual felonies and no maximum term is stated here.",
+      "next": "Preliminary hearings Dec. 17 and Dec. 29, each at 3:15 p.m.",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-09"
+    },
+    {
       "case": "4FA-26-02412CR",
       "defendant": "Nelson, Ackeme Christoff",
       "level": "Class A misdemeanor",
       "charges": "Assault in the fourth degree, AS 11.41.230(a)(1) - recklessly causing physical injury. Recorded domestic violence related.",
       "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-08"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02411CR",
@@ -252,7 +444,7 @@
       "case": "4FA-26-02405CR",
       "defendant": "Donawho, David",
       "level": "Class C felony",
-      "charges": "Assault in the third degree, AS 11.41.220(a)(1)(B) - causing physical injury with a dangerous instrument. A Class C felony, punishable by up to five years. Recorded domestic violence related. Six counts of assault when a child is present, AS 11.41.240(a), each a Class A misdemeanor.",
+      "charges": "Assault in the third degree, AS 11.41.220(a)(1)(B) - causing physical injury with a dangerous instrument. A Class C felony, punishable by up to five years. Recorded domestic violence related. Six counts of assault when a child is present, AS 11.41.240(a), each a Class A misdemeanor. Bail $5,000.",
       "next": "Preliminary hearings Dec. 16 and Dec. 24, each at 3:15 p.m.",
       "judge": "Temple, Thomas I",
       "last_docket": "2026-12-08"
@@ -261,10 +453,10 @@
       "case": "4FA-26-02404CR",
       "defendant": "Griffin, Jeremy",
       "level": "Class A misdemeanor x3",
-      "charges": "Assault in the fourth degree and two counts of assault when a child is present. All three recorded domestic violence related.",
+      "charges": "Assault in the fourth degree and two counts of assault when a child is present. All three recorded domestic violence related. Bail $500.",
       "next": "Pre-trial conference Jan. 21, 2027; trial week Feb. 1, 2027",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-12-07"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02403CR",
@@ -279,10 +471,10 @@
       "case": "4FA-26-02402CR",
       "defendant": "Name withheld - under 18 on the offense date",
       "level": "Class A felony",
-      "charges": "Eight counts. Misconduct involving weapons in the first degree, AS 11.61.190(a)(2) - firing a gun from a vehicle. Class A felony, punishable by up to 20 years. Assault in the third degree and criminal mischief in the third degree, Class C felonies. Reckless endangerment, a Class A misdemeanor.",
+      "charges": "Eight counts. Misconduct involving weapons in the first degree, AS 11.61.190(a)(2) - firing a gun from a vehicle. Class A felony, punishable by up to 20 years. Assault in the third degree and criminal mischief in the third degree, Class C felonies. Reckless endangerment, a Class A misdemeanor. A grand jury return and a charging document filed in open court are recorded on Dec. 9.",
       "next": "Preliminary hearings Dec. 15 and Dec. 24, 2026",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-08"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02401CR",
@@ -324,10 +516,10 @@
       "case": "4FA-26-02397CR",
       "defendant": "Name withheld - under 18 on the offense date",
       "level": "Class A felony",
-      "charges": "Seven counts. Misconduct involving weapons in the first degree, AS 11.61.190(a)(2), a Class A felony punishable by up to 20 years, with a second weapons count recorded as a Class B felony carrying a conspiracy modifier. Assault in the third degree and criminal mischief in the third degree, both Class C felonies.",
+      "charges": "Seven counts. Misconduct involving weapons in the first degree, AS 11.61.190(a)(2), a Class A felony punishable by up to 20 years, with a second weapons count recorded as a Class B felony carrying a conspiracy modifier. Assault in the third degree and criminal mischief in the third degree, both Class C felonies. A grand jury return and a charging document filed in open court are recorded on Dec. 9.",
       "next": "Preliminary hearings Dec. 14 and Dec. 24, 2026",
       "judge": "Not assigned",
-      "last_docket": "2026-12-04"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02393CR",
@@ -336,7 +528,7 @@
       "charges": "Robbery in the first degree, AS 11.41.500(a)(1) - taking property by force while armed with a deadly weapon. A Class A felony, punishable by up to 20 years. Assault in the third degree, AS 11.41.220(a)(1)(A), a Class C felony. Theft in the third degree, AS 11.46.140(a)(1), a Class A misdemeanor.",
       "next": "Preliminary hearings Dec. 14 and Dec. 24, each at 3:15 p.m.",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-04"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02370CR",
@@ -360,19 +552,19 @@
       "case": "4FA-26-02358CR",
       "defendant": "Name withheld - under 18 on the offense date",
       "level": "Class A felony",
-      "charges": "Seven counts: two Class A felonies of misconduct involving weapons in the first degree, AS 11.61.190(a)(2), punishable by up to 20 years; three Class C felonies; two Class A misdemeanors of reckless endangerment.",
-      "next": "Superior Court arraignment Dec. 9 at 1:30 p.m., Courtroom 402; omnibus hearing Jan. 28, 2027; trial week Feb. 15, 2027",
+      "charges": "Seven counts: two Class A felonies of misconduct involving weapons in the first degree, AS 11.61.190(a)(2), punishable by up to 20 years; three Class C felonies; two Class A misdemeanors of reckless endangerment. Arraigned in Superior Court Dec. 9.",
+      "next": "Omnibus hearing Dec. 17, 2026 at 1:30 p.m., Courtroom 402; trial week Jan. 4, 2027",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-07"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02356CR",
       "defendant": "Name withheld - under 18 on the offense date",
       "level": "Class A felony",
-      "charges": "Seven counts: two Class A felonies of misconduct involving weapons in the first degree, AS 11.61.190(a)(2), punishable by up to 20 years; three Class C felonies; two Class A misdemeanors.",
-      "next": "Superior Court arraignment Dec. 9 at 1:30 p.m., Courtroom 402; omnibus hearing Dec. 17; trial week Jan. 4, 2027",
+      "charges": "Seven counts: two Class A felonies of misconduct involving weapons in the first degree, AS 11.61.190(a)(2), punishable by up to 20 years; three Class C felonies; two Class A misdemeanors. Arraigned in Superior Court Dec. 9.",
+      "next": "Omnibus hearing Dec. 17, 2026 at 1:30 p.m., Courtroom 402; trial week Jan. 4, 2027",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-04"
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4FA-26-02339CR",
@@ -396,7 +588,7 @@
       "case": "4FA-26-02308CR",
       "defendant": "Geuea, Donald Lawrence",
       "level": "Class B felony x2",
-      "charges": "Two counts of sexual abuse of a minor in the second degree, AS 11.41.436(a)(2). Each a Class B felony, punishable by up to 10 years.",
+      "charges": "Two counts of sexual abuse of a minor in the second degree, AS 11.41.436(a)(2). Each a Class B felony. Alaska sets separate sentencing ranges for sexual felonies and no maximum term is stated here.",
       "next": "",
       "judge": "Welch, Amy K",
       "last_docket": ""
@@ -496,9 +688,18 @@
       "defendant": "Sarten, Cedar Mae",
       "level": "Unclassified felony x2",
       "charges": "One count of murder in the first degree and one of murder in the second degree. A further count of murder in the first degree was dismissed by the prosecution on June 8, 2026.",
-      "next": "Representation hearing held Dec. 8, 2026; sentencing Jan. 29, 2027 at 8:45 a.m., Courtroom 402",
+      "next": "Sentencing Jan. 29, 2027 at 8:45 a.m., Courtroom 402",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-08"
+    },
+    {
+      "case": "4DJ-26-00075CR",
+      "defendant": "Zigler, Jason David",
+      "level": "Class A misdemeanor x2",
+      "charges": "Criminal trespass in the first degree, in a dwelling, AS 11.46.320(a)(2), recorded domestic violence related; violating a condition of release in a felony case, AS 11.56.757(a). Offense location Delta Junction.",
+      "next": "Rural calendar call Jan. 19, 2027 at 3 p.m. at the Delta Junction courthouse",
+      "judge": "Young, Yvette",
+      "last_docket": "2026-12-09"
     },
     {
       "case": "4DJ-26-00074CR",
