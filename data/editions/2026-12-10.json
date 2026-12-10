@@ -1,10 +1,66 @@
 {
   "date": "2026-12-10",
-  "compiled": "03:48 AKST",
+  "compiled": "05:05 AKST",
   "window": "Dec. 3-10, 2026",
-  "summary": "Three Fairbanks arrests reached the city police bulletin for Dec. 9 - one on a charge of resisting arrest and two on trespass charges - and court files have been opened behind two of them. Two Fairbanks cases were dismissed on Dec. 8. The Alaska Court System's weekly report of criminal cases filed now covers Dec. 3 to Dec. 9 and lists 39 cases at the four area courts; the counts below are the report's own, and one case number the report prints cannot be looked up in the court's own case database. Neither the trooper dispatch nor the city bulletin had posted anything for Dec. 10 at the hour of reading.",
+  "summary": "A Fairbanks man was arrested overnight on a felony charge of firing a gun at a dwelling at the 900 block of Cushman Street; the arrest stands on the city police bulletin and no court file has been opened behind it. Alaska State Troopers have released the account behind a North Pole domestic violence case charged on two Class C felony counts, saying a locked front door was struck repeatedly with an axe. Three Fairbanks arrests reached the city bulletin for Dec. 9 - one on a charge of resisting arrest and two on trespass charges - and court files have been opened behind two of them. Two Fairbanks cases were dismissed on Dec. 8. The Alaska Court System's weekly report of criminal cases filed covers Dec. 3 to Dec. 9 and lists 39 cases at the four area courts; the counts below are the report's own, and one case number the report prints cannot be looked up in the court's own case database.",
   "commentary": null,
   "entries": [
+    {
+      "id": "weapons-arrest-lynott-dec10",
+      "date": "2026-12-10",
+      "time": "02:01",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "26003602"
+      ],
+      "title": "Felony weapons arrest: Donavan Michael Lynott",
+      "body": [
+        "Donavan Michael Lynott, 22, was arrested on a charge of misconduct involving weapons in the second degree - firing a gun at a dwelling - recorded by police as a felony. 900 block of Cushman Street, Fairbanks, Dec. 10 at 2:01 a.m.; Fairbanks Police, case 26003602.",
+        "No court file has been opened behind the arrest, so no charge class is stated here beyond the police record's. He is arrested and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case-number search",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-felony-baker-dec8",
+      "date": "2026-12-08",
+      "time": "23:36",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02416CR",
+        "AK26120351"
+      ],
+      "title": "Felony assault and threatening charges: Charla Beth Baker",
+      "body": [
+        "Charla Beth Baker is charged with assault in the third degree - causing fear of injury by means of a dangerous weapon - and with terroristic threatening in the second degree - causing fear of serious physical injury - each a Class C felony punishable by up to five years. She is also charged with criminal mischief in the fourth degree for property damage of $250 to $749, a Class A misdemeanor. All three counts are recorded domestic violence related.",
+        "Troopers say they responded to a disturbance at a residence on Hollowell Road at about 11:36 p.m. on Dec. 8, and that their investigation indicated a locked front door had been struck repeatedly with an axe while threats to kill the occupant were made, and that the occupant left the residence. Troopers say they documented damage to the door, collected messages and witness statements, and arrested Baker after contacting her later.",
+        "The court record gives the offense location as North Pole and the offense date as Dec. 8. Case 4FA-26-02416CR, filed Dec. 9; troopers case AK26120351. She was arraigned Dec. 9 and preliminary hearings are set for Dec. 17 and Dec. 29, each at 3:15 p.m. She is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 10",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02416CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "resist-arrest-roberts-dec9",
       "date": "2026-12-09",
@@ -70,7 +126,6 @@
       "title": "Trespass arrest: Kasey Marshay Robinson",
       "body": [
         "Kasey Marshay Robinson, 36, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on premises - recorded by police as a misdemeanor. 1600 block of East Cowles Street, Fairbanks, Dec. 9 at 3:23 a.m.; Fairbanks Police, case 26003731.",
-        "Police recorded a trespass at the same block eighteen minutes earlier under the same case number.",
         "Case 4FA-26-02413CR, filed Dec. 9. Arraignment is set for Dec. 15 at 8:30 a.m. in Courtroom 102."
       ],
       "sources": [
@@ -194,8 +249,7 @@
       "title": "Federal supervision petition filed in a Fairbanks case",
       "body": [
         "A petition for action on a person under supervision was filed on Dec. 9 in United States v. Marth, case 4:26-cr-00011, in the Fairbanks division of the U.S. District Court for the District of Alaska. The court entered an order on a petition for a summons for a person under supervision later the same evening.",
-        "A bail review hearing in the case is set for Dec. 10 at 10 a.m. in Fairbanks.",
-        "The court's free public records give the case caption and the type of each docket entry and do not state the offense charged."
+        "A bail review hearing in the case is set for Dec. 10 at 10 a.m. in Fairbanks."
       ],
       "sources": [
         {
@@ -287,7 +341,7 @@
       "case": "4FA-26-02416CR",
       "defendant": "Baker, Charla Beth",
       "level": "Class C felony x2",
-      "charges": "Assault in the third degree, AS 11.41.220(a)(1)(A) - causing fear of injury with a weapon, and terroristic threatening in the second degree, AS 11.56.810(a)(1)(A), each a Class C felony punishable by up to five years. Criminal mischief in the fourth degree, AS 11.46.484(a)(1), a Class A misdemeanor. All three recorded domestic violence related. Offense location North Pole.",
+      "charges": "Assault in the third degree, AS 11.41.220(a)(1)(A) - causing fear of injury with a weapon, and terroristic threatening in the second degree, AS 11.56.810(a)(1)(A), each a Class C felony punishable by up to five years. Criminal mischief in the fourth degree, AS 11.46.484(a)(1), a Class A misdemeanor. All three recorded domestic violence related. Offense location North Pole; offense date Dec. 8, 2026. Arraigned Dec. 9.",
       "next": "Preliminary hearings Dec. 17 and Dec. 29, each at 3:15 p.m.",
       "judge": "Schwalm, Kirk F",
       "last_docket": "2026-12-09"
