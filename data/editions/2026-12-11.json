@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-11",
+  "compiled": "03:46 AKST",
+  "window": "Nov. 21 - Dec. 11, 2026",
+  "summary": "The fifth person indicted over the Nov. 21 drive-by shootings at occupied Fairbanks homes has been identified on the court record: Miles Anthony Keith, charged on ten counts including two Class A felonies for firing a gun from a vehicle and two Class B felony counts of soliciting that offense. He was arrested on a $250,000 warrant on Dec. 10 and arraigned the same day, and his case joins the four others on a Superior Court arraignment on Dec. 16. Two misdemeanor arrests reached the Fairbanks Police daily bulletin for Dec. 10 after it was first published, and neither has a court file. A bail review hearing in a Fairbanks federal criminal case is set for this morning. Neither the Alaska State Troopers nor Fairbanks Police had posted anything for Dec. 11 at the time of writing. The Alaska Court System's weekly report of criminal cases filed now covers Dec. 4 to Dec. 10 and lists 41 cases at the four area courts; the counts below are the report's own, and every case in it has already been reported here. In court today: a first bail review hearing on a felony drink-driving case and arraignments on two case numbers carrying the same drink-driving charge against the same man.",
+  "commentary": null,
+  "entries": [
+    {
+      "id": "drive-by-shootings-teens-charged-as-adults-update-2026-12-11",
+      "date": "2026-11-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02190CR"
+      ],
+      "title": "Fifth person charged over Fairbanks drive-by shootings: Miles Anthony Keith",
+      "body": [
+        "Miles Anthony Keith is charged on ten counts over the drive-by shootings at occupied homes in Fairbanks on Nov. 21, and was arrested on a $250,000 warrant on Dec. 10. He is the fifth and only adult defendant in the case; the other four were under 18 on the offense date, are being prosecuted as adults, and are not named here.",
+        "Gunfire struck vehicles and houses at Fairbanks-area homes on the night of Nov. 20-21. Troopers say about 63 spent cartridge cases were collected and that no one was reported hurt. Troopers say the investigation is continuing.",
+        "A Fairbanks grand jury returned an indictment on Dec. 9. According to the court record, Keith is charged with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle - each a Class A felony, punishable by up to 20 years; two counts of the same offense carrying a solicitation modifier, meaning asking or encouraging another person to commit it, each indicted as a Class B felony, punishable by up to 10 years; assault in the third degree for causing fear of injury by means of a dangerous weapon, and two counts of criminal mischief in the third degree for damaging property worth $750 or more, each a Class C felony punishable by up to five years; misconduct involving weapons in the third degree, which the court file describes as possession of a firearm by a person with a felony conviction, also a Class C felony, on an offense dated Dec. 3; and two counts of reckless endangerment, each a Class A misdemeanor. None of the counts is recorded domestic violence related.",
+        "The court issued an arrest warrant on Dec. 9 at bail of $250,000, cash or performance, with a direction that he not be released until the court approves a third-party custodian or conditions of release. The court record shows the warrant was served on Dec. 10 and that he was arraigned the same day, with a temporary order and conditions of release entered.",
+        "Case 4FA-26-02190CR, before Judge Brent E. Bennett. A Superior Court arraignment is set for Dec. 16, the same date as the four other defendants. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02190CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Alaska's News Source, Dec. 10",
+          "url": "https://www.alaskasnewssource.com/2026/12/10/five-people-indicted-two-fairbanks-shootings-department-law-says/"
+        }
+      ]
+    },
+    {
+      "id": "theft-arrest-mekiana-dec10",
+      "date": "2026-12-10",
+      "time": "16:49",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003756"
+      ],
+      "title": "Theft arrest: Jody Marie Mekiana",
+      "body": [
+        "Jody Marie Mekiana, 44, was arrested on a charge of theft in the third degree, property worth $250 to $749 - taking property in that value range - recorded by police as a misdemeanor. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police, case 26003756.",
+        "No court file has been opened behind the arrest, so no charge class is stated beyond the police record's own. She was arrested and is not charged or convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-arrest-mcgill-dec10",
+      "date": "2026-12-10",
+      "time": "09:36",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003751"
+      ],
+      "title": "Trespass arrest: Tracy Jon McGill",
+      "body": [
+        "Tracy Jon McGill, 60, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on premises - recorded by police as a misdemeanor. 1400 block of South Cushman Street, Fairbanks, Dec. 10 at 9:36 a.m.; Fairbanks Police, case 26003751.",
+        "No court file has been opened behind the arrest, so no charge class is stated beyond the police record's own. He was arrested and is not charged or convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "federal-wallace-bail-review-dec11",
+      "date": "2026-12-11",
+      "time": "10:30",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4:26-cr-00021"
+      ],
+      "title": "Bail review hearing in a Fairbanks federal criminal case",
+      "body": [
+        "A bail review hearing is set for 10:30 a.m. on Dec. 11 in United States v. Wallace, case 4:26-cr-00021, in the Fairbanks division of the U.S. District Court for the District of Alaska, before Magistrate Judge Scott A. Oravec. The court's calendar lists it as a remote proceeding.",
+        "The court entered an order on a motion to expedite and an order on a motion for a hearing in the case on the morning of Dec. 10, and reset hearings the same day.",
+        "The court's free public records give the case name and the type of each docket entry and do not state the offense charged, so no charge is stated here."
+      ],
+      "sources": [
+        {
+          "label": "U.S. District Court, District of Alaska, public calendar",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        }
+      ]
+    }
+  ],
+  "filings": {
+    "window": "Dec. 4-10, 2026",
+    "courts": [
+      {
+        "court": "Fairbanks (4FA)",
+        "count": 36
+      },
+      {
+        "court": "Nenana (4NE)",
+        "count": 3
+      },
+      {
+        "court": "Delta Junction (4DJ)",
+        "count": 2
+      },
+      {
+        "court": "Healy (4HE)",
+        "count": 0
+      }
+    ],
+    "new": []
+  },
+  "open_cases": [
+    {
+      "case": "4FA-26-02190CR",
+      "defendant": "Keith, Miles Anthony",
+      "level": "Class A felony",
+      "charges": "Ten indicted counts over the Nov. 21 drive-by shootings, including two Class A felony counts of firing a gun from a vehicle and two Class B felony counts of soliciting that offense.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02356CR",
+      "defendant": "Name withheld - under 18 on the offense date",
+      "level": "Class A felony",
+      "charges": "Seven counts over the Nov. 21 drive-by shootings, led by misconduct involving weapons in the first degree, and an attempted murder count added by the grand jury.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02358CR",
+      "defendant": "Name withheld - under 18 on the offense date",
+      "level": "Class A felony",
+      "charges": "Seven counts over the Nov. 21 drive-by shootings, led by misconduct involving weapons in the first degree, and an attempted murder count added by the grand jury.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02397CR",
+      "defendant": "Name withheld - under 18 on the offense date",
+      "level": "Class A felony",
+      "charges": "Seven counts over the Nov. 21 drive-by shootings, led by misconduct involving weapons in the first degree.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02402CR",
+      "defendant": "Name withheld - under 18 on the offense date",
+      "level": "Class A felony",
+      "charges": "Eight counts over the Nov. 21 drive-by shootings, led by misconduct involving weapons in the first degree, with an attempted murder count and an attempted evidence tampering count added by the grand jury.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02393CR",
+      "defendant": "Golden, Quintin Edward",
+      "level": "Class A felony",
+      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree.",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02421CR",
+      "defendant": "Lynott, Donavan Michael",
+      "level": "Class B felony",
+      "charges": "Misconduct involving weapons in the second degree, discharging a firearm at a building.",
+      "next": "Preliminary hearing Dec. 17, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02416CR",
+      "defendant": "Baker, Charla Beth",
+      "level": "Class C felony",
+      "charges": "Assault in the third degree and terroristic threatening in the second degree, both Class C felonies, and criminal mischief in the fourth degree. All three counts recorded domestic violence related.",
+      "next": "Preliminary hearing Dec. 17, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02415CR",
+      "defendant": "Farrell, John Jacob",
+      "level": "Class B felony",
+      "charges": "Two counts of sexual abuse of a minor in the second degree.",
+      "next": "Preliminary hearing Dec. 17, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02394CR",
+      "defendant": "Egland, Nicholas B",
+      "level": "Class C felony",
+      "charges": "Felony driving under the influence with two or more prior convictions.",
+      "next": "Bail review hearing Dec. 11, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4DJ-26-00074CR",
+      "defendant": "Lee, Richard",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree, injury with a weapon; assault in the third degree; assault in the fourth degree. All three counts recorded domestic violence related.",
+      "next": "Not set",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-07"
+    },
+    {
+      "case": "4FA-26-01890CR",
+      "defendant": "Claxton, Dante Nathaniel Larry",
+      "level": "Unclassified felony",
+      "charges": "Kidnapping, as indicted.",
+      "next": "Dec. 22, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-01"
+    },
+    {
+      "case": "4FA-26-01857CR",
+      "defendant": "Clarke, Brenden James",
+      "level": "Other",
+      "charges": "Fugitive from justice. A Governor's warrant of arrest was issued on Nov. 24.",
+      "next": "Not set",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-11-24"
+    },
+    {
+      "case": "4FA-26-01826CR",
+      "defendant": "Burks, Joshua Jon",
+      "level": "Felony",
+      "charges": "Charges arising from a Fairbanks narcotics investigation.",
+      "next": "Jan. 21, 2027",
+      "judge": "Welch, Amy K",
+      "last_docket": "2026-11-20"
+    },
+    {
+      "case": "4FA-26-01818CR",
+      "defendant": "Ostlund, William Bruce",
+      "level": "Felony",
+      "charges": "Charges arising from a Fairbanks narcotics investigation.",
+      "next": "Dec. 22, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4FA-26-01896CR",
+      "defendant": "Moff, Amanda Elizabeth",
+      "level": "Class C felony",
+      "charges": "Tampering, as indicted.",
+      "next": "Jan. 28, 2027",
+      "judge": "Not assigned",
+      "last_docket": "2026-11-05"
+    },
+    {
+      "case": "4FA-24-02118CR",
+      "defendant": "Sarten, Cedar Mae",
+      "level": "Felony",
+      "charges": "Convicted; awaiting sentencing.",
+      "next": "Sentencing Jan. 29, 2027",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Alaska State Troopers daily dispatch",
+      "url": "https://dailydispatch.dps.alaska.gov/"
+    },
+    {
+      "name": "Fairbanks Police daily bulletin",
+      "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+    },
+    {
+      "name": "Alaska CourtView",
+      "url": "https://records.courts.alaska.gov/eaccess/home.page"
+    },
+    {
+      "name": "Alaska Court System criminal charges filed (weekly)",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+    },
+    {
+      "name": "Alaska Court System criminal cases disposed",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, docket feed",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, public calendar",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+    },
+    {
+      "name": "Alaska Department of Law press releases",
+      "url": "https://law.alaska.gov/press/news.html"
+    },
+    {
+      "name": "U.S. Attorney, District of Alaska, press releases",
+      "url": "https://www.justice.gov/usao-ak/pr"
+    },
+    {
+      "name": "Fairbanks Daily News-Miner public safety report",
+      "url": "https://www.newsminer.com/news/public_safety_report/"
+    },
+    {
+      "name": "KTVF crime coverage",
+      "url": "https://www.webcenterfairbanks.com/news/crime/"
+    },
+    {
+      "name": "Alaska's News Source",
+      "url": "https://www.alaskasnewssource.com/2026/12/10/five-people-indicted-two-fairbanks-shootings-department-law-says/"
+    }
+  ],
+  "highlights": [
+    "Fifth person charged over Fairbanks drive-by shootings: Miles Anthony Keith",
+    "Theft arrest: Jody Marie Mekiana",
+    "Trespass arrest: Tracy Jon McGill",
+    "Bail review hearing in a Fairbanks federal criminal case"
+  ]
+}
