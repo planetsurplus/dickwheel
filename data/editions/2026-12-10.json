@@ -6,6 +6,44 @@
   "commentary": null,
   "entries": [
     {
+      "id": "drive-by-case-update-2026-12-10",
+      "date": "2026-12-09",
+      "place": "Fairbanks",
+      "agency": "Alaska Department of Law",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02356CR",
+        "4FA-26-02358CR"
+      ],
+      "title": "Grand jury adds attempted murder counts in Fairbanks drive-by shootings; fifth person indicted",
+      "body": [
+        "A Fairbanks grand jury on Wednesday, Dec. 9, indicted five people over the drive-by shootings at occupied homes on Nov. 21, the Alaska Department of Law announced, according to Alaska's News Source and The Alaska Story. Four of the five were under 18 on the offense date and are being prosecuted as adults. The fifth is 22.",
+        "Three of the four teenagers, including the 17-year-old driver and the 16-year-old first charged with him, now also face one count each of attempted murder in the first degree, which the Department of Law says carries 5 to 99 years. One of the 16-year-olds is also charged with attempting to tamper with physical evidence. The 22-year-old is charged with two counts of soliciting first-degree misconduct involving weapons and one count of third-degree misconduct involving weapons, according to the reports.",
+        "Gunfire struck vehicles and houses at Fairbanks-area homes on the night of Nov. 20-21. Troopers say about 63 spent cartridge cases were collected, and no one was reported hurt. The teenagers were already charged with two counts of misconduct involving weapons in the first degree - firing a gun from a vehicle - each a Class A felony punishable by up to 20 years; assault in the third degree and two counts of criminal mischief in the third degree, each a Class C felony punishable by up to five years; and two counts of reckless endangerment, each a Class A misdemeanor.",
+        "The four teenagers are held on $100,000 performance bonds each, and the 22-year-old on $250,000, according to the reports. The 17-year-old and the 16-year-old first charged were arraigned in Superior Court on Dec. 9 before Judge Brent E. Bennett; their cases carry an omnibus hearing on Dec. 17 at 1:30 p.m. and a trial week opening Jan. 4, 2027. Troopers say the investigation is continuing. All five are charged, not convicted.",
+        "The teens are not named here. This record does not name anyone under 18."
+      ],
+      "sources": [
+        {
+          "label": "Alaska's News Source, Dec. 10",
+          "url": "https://www.alaskasnewssource.com/2026/12/10/five-people-indicted-two-fairbanks-shootings-department-law-says/"
+        },
+        {
+          "label": "The Alaska Story, Dec. 10",
+          "url": "https://thealaskastory.com/five-indicted-in-fairbanks-drive-by-shootings-at-occupied-homes/"
+        },
+        {
+          "label": "Alaska CourtView, cases 4FA-26-02356CR and 4FA-26-02358CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Daily News-Miner, Dec. 1",
+          "url": "https://www.newsminer.com/news/local_news/2-minors-charged-as-adults-following-multiple-drive-by-shootings/article_f03dc4ce-ec12-40c3-8594-035f4165653d.html"
+        }
+      ]
+    },
+    {
       "id": "weapons-arrest-lynott-dec10",
       "date": "2026-12-10",
       "time": "02:01",
@@ -869,5 +907,11 @@
       "name": "KTVF crime coverage",
       "url": "https://www.webcenterfairbanks.com/news/crime/"
     }
+  ],
+  "highlights": [
+    "Grand jury adds attempted murder counts in Fairbanks drive-by shootings; fifth person indicted",
+    "Felony weapons arrest: Donavan Michael Lynott",
+    "Felony assault and threatening charges: Charla Beth Baker",
+    "Felony DUI charge: Ronald Alfred Demientieff II"
   ]
 }
