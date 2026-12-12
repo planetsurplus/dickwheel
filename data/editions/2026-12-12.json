@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-12",
+  "compiled": "03:32 AKST",
+  "window": "Dec. 10-12, 2026",
+  "summary": "Troopers charged a Fairbanks driver with three counts of assault in the third degree, reckless driving and driving under the influence after what they describe as a wrong-way drive down Badger Road that ended in a ditch. A Fairbanks domestic violence arrest and a Nenana collision summons reached the trooper dispatch late on Dec. 11, and two further arrests reached the Fairbanks police bulletin. The Alaska Court System's weekly charges report for Dec. 5 to Dec. 11 lists 38 cases filed at Fairbanks, one at Nenana and two at Delta Junction, and prints no section for Healy; those are the report's own counts for its window. The report also prints one Fairbanks case number that the court's own case database does not serve. The U.S. Attorney's press index for the District of Alaska could not be read for this edition and nothing is reported from it.",
+  "commentary": null,
+  "entries": [
+    {
+      "id": "assault-dui-ozenna-badger-road",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "AK26121418"
+      ],
+      "title": "Assault and DUI charges: Laura Ozenna",
+      "body": [
+        "Laura Ozenna was charged with three counts of assault in the third degree, reckless driving and driving under the influence. Assault in the third degree covers recklessly placing someone in fear of serious injury; the specific subsection charged is not yet available.",
+        "Troopers say they received multiple reports of a vehicle traveling in the opposing lane on Badger Road in Fairbanks on Dec. 11, and that the vehicle then drove into a ditch near Itta Drive. According to the Alaska State Troopers, the driver showed significant signs of alcohol impairment and gave a breath sample of .264 grams of alcohol per 210 liters of breath.",
+        "Troopers say the vehicle nearly collided with an occupied vehicle, placing three people in fear of imminent serious physical injury."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 12",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "dv-arrest-richmeier-university-ave",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26121406"
+      ],
+      "title": "Domestic violence arrest: Brandon Richmeier",
+      "body": [
+        "Brandon Richmeier, 25, of Fairbanks was arrested on charges of assault in the fourth degree, criminal mischief in the fifth degree and assault in the presence of a child, all recorded as domestic violence related. Assault in the fourth degree covers recklessly injuring someone.",
+        "Troopers say they responded to a residence in the area of University Avenue in Fairbanks at about 7:30 p.m. on Dec. 11. He was remanded to the Fairbanks Correctional Center."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 11",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "theft-arrest-mekiana-old-steese",
+      "date": "2026-12-10",
+      "time": "16:49",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02431CR",
+        "26003756"
+      ],
+      "title": "Theft arrest: Jody Marie Mekiana",
+      "body": [
+        "Jody Marie Mekiana, 44, is charged with theft in the third degree, property worth $250 to $749 - taking property in that value range - a Class A misdemeanor. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police.",
+        "According to Fairbanks Police, a shoplifting report was recorded at the same block shortly after 4 p.m. that afternoon. Case 4FA-26-02431CR, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska Court System, criminal charges filed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+        }
+      ]
+    },
+    {
+      "id": "threatening-arrest-mcgill-cushman",
+      "date": "2026-12-11",
+      "time": "13:20",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "26003761"
+      ],
+      "title": "Terroristic threatening arrest: Tracy Jon McGill",
+      "body": [
+        "Tracy Jon McGill, 60, was arrested on charges of harassment in the first degree, terroristic threatening in the second degree, criminal trespass in the second degree, criminal mischief in the fourth degree and violating conditions of release. Police recorded the terroristic threatening charge as a felony and the rest as misdemeanors.",
+        "1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 11",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-mcgill-dec10",
+      "date": "2026-12-10",
+      "time": "09:36",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02444CR",
+        "26003751"
+      ],
+      "title": "Trespass charge: Tracy Jon McGill",
+      "body": [
+        "Tracy Jon McGill, 60, is charged with criminal trespass in the second degree - being on premises unlawfully - a Class B misdemeanor. 1400 block of South Cushman Street, Fairbanks, Dec. 10 at 9:36 a.m.; Fairbanks Police. Case 4FA-26-02444CR, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska Court System, criminal charges filed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mischief-arrest-ciriaco-cushman",
+      "date": "2026-12-11",
+      "time": "13:20",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "26003761"
+      ],
+      "title": "Criminal mischief arrest: Miguel Ciriaco",
+      "body": [
+        "Miguel Ciriaco, 54, was arrested on charges of criminal mischief and criminal trespass in the second degree, both recorded by police as misdemeanors. 1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 11",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "collision-summons-cushingham-nenana",
+      "date": "2026-12-10",
+      "time": "20:01",
+      "place": "Nenana",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "AK26121178"
+      ],
+      "title": "Collision summonses: Francis Cushingham",
+      "body": [
+        "Francis Cushingham, 67, of Eagle River was issued misdemeanor summonses for operator action following a collision and for failing to report a collision with a big game animal.",
+        "Troopers say a passing motorist reported a moose struck at Mile 294 of the Parks Highway near Nenana at 8:01 p.m. on Dec. 10, and that they found the animal dead among vehicle parts. According to the Alaska State Troopers, they traced the collision to a damaged semi-truck, which had to be towed. The moose was salvaged by a charity."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 11",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "mischief3-castle-north-pole",
+      "date": "2026-10-26",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02429CR"
+      ],
+      "title": "Felony criminal mischief: Justin Joseph Castle",
+      "body": [
+        "Justin Joseph Castle is charged with criminal mischief in the third degree - damaging property worth $750 or more - a Class C felony, punishable by up to five years.",
+        "The court record places the offense in North Pole on Oct. 26. Case 4FA-26-02429CR, before Judge Thomas I. Temple."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal charges filed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+        }
+      ]
+    },
+    {
+      "id": "license-charge-phillips-jr",
+      "date": "2026-11-29",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02447CR"
+      ],
+      "title": "Driving on a revoked license: Stanley Phillips Jr.",
+      "body": [
+        "Stanley Phillips Jr. is charged with driving with a canceled, revoked or suspended license after a previous conviction, a Class A misdemeanor.",
+        "The court record places the offense in Fairbanks on Nov. 29. Case 4FA-26-02447CR, before Judge Matthew C. Christian."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal charges filed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+        }
+      ]
+    }
+  ],
+  "filings": {
+    "window": "Dec. 5-11, 2026",
+    "courts": [
+      {
+        "court": "Fairbanks (4FA)",
+        "count": 38
+      },
+      {
+        "court": "Nenana (4NE)",
+        "count": 1
+      },
+      {
+        "court": "Delta Junction (4DJ)",
+        "count": 2
+      },
+      {
+        "court": "Healy (4HE)",
+        "count": 0
+      }
+    ],
+    "new": [
+      {
+        "case": "4FA-26-02429CR",
+        "defendant": "Castle, Justin Joseph",
+        "charges": "Criminal mischief in the third degree, damage $750 or more - Class C felony",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02431CR",
+        "defendant": "Mekiana, Jody Marie",
+        "charges": "Theft in the third degree, $250 to $749 - Class A misdemeanor",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02444CR",
+        "defendant": "Mcgill, Tracy Jon",
+        "charges": "Criminal trespass in the second degree - Class B misdemeanor",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02447CR",
+        "defendant": "Phillips JR, Stanley",
+        "charges": "Driving with a canceled, revoked or suspended license after a previous conviction - Class A misdemeanor",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02420CR",
+        "defendant": "Roberts, Elijah W",
+        "charges": "Charging document pending or not filed; no degree of offense recorded",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02432CR",
+        "defendant": "Riley, Gordon Grover",
+        "charges": "Charging document pending or not filed; no degree of offense recorded",
+        "felony": false
+      }
+    ]
+  },
+  "open_cases": [
+    {
+      "case": "4FA-24-02118CR",
+      "defendant": "Sarten, Cedar Mae",
+      "level": "Unclassified felony",
+      "charges": "Murder in the first degree with intent to cause death; murder in the first degree by repeated physical injury to a child; murder in the second degree by extreme indifference",
+      "next": "Sentencing Jan. 29, 2027",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-08"
+    },
+    {
+      "case": "4FA-26-02190CR",
+      "defendant": "Not named",
+      "level": "Class A felony",
+      "charges": "Ten indicted counts over the Nov. 21 shootings from a vehicle, including two Class A felony weapons counts",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02356CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02358CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree",
+      "next": "Superior Court arraignment Dec. 16, 2026",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-01818CR",
+      "defendant": "Ostlund, William Bruce",
+      "level": "Class A felony",
+      "charges": "Three counts of misconduct involving a controlled substance in the second degree, manufacture or delivery of methamphetamine",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4FA-26-01890CR",
+      "defendant": "Claxton, Dante Nathaniel Larry",
+      "level": "Unclassified felony",
+      "charges": "Kidnapping with injury or sexual assault; assault in the fourth degree; interfering with a report of a domestic violence crime - all recorded domestic violence related",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "Peterson, Earl A"
+    },
+    {
+      "case": "4FA-26-01826CR",
+      "defendant": "Burks, Joshua Jon",
+      "level": "Class B felony",
+      "charges": "Two counts of misconduct involving a controlled substance in the third degree",
+      "next": "Omnibus hearing Jan. 21, 2027",
+      "judge": "Welch, Amy K",
+      "last_docket": "2026-11-20"
+    },
+    {
+      "case": "4FA-26-01896CR",
+      "defendant": "Moff, Amanda Elizabeth",
+      "level": "Class C felony",
+      "charges": "Tampering with physical evidence to prevent a proceeding",
+      "next": "Scheduled trial week Dec. 14, 2026; omnibus hearing Jan. 28, 2027",
+      "judge": "Not assigned",
+      "last_docket": "2026-11-05"
+    },
+    {
+      "case": "4FA-26-01857CR",
+      "defendant": "Clarke, Brenden James",
+      "level": "Fugitive from justice complaint",
+      "charges": "Fugitive from justice; a Governor's Warrant of Arrest is recorded on the file",
+      "next": "Fugitive from justice hearings Dec. 15 and Dec. 17, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-11-24"
+    },
+    {
+      "case": "4FA-26-02445CR",
+      "defendant": "Knezovich, Sean-Paul Hunter",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree, causing injury with a weapon; assault in the fourth degree - both recorded domestic violence related",
+      "next": "Preliminary hearing Dec. 21, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4FA-26-02430CR",
+      "defendant": "Land, Jr, Neal Wilson",
+      "level": "Class B felony",
+      "charges": "Robbery in the second degree, using force to compel delivery of property; terroristic threatening in the second degree",
+      "next": "None calendared; a warrant has issued",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4DJ-26-00074CR",
+      "defendant": "Lee, Richard",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree; assault in the third degree; assault in the fourth degree - all three recorded domestic violence related",
+      "next": "Dec. 17, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4DJ-26-00075CR",
+      "defendant": "Zigler, Jason David",
+      "level": "Class A misdemeanor",
+      "charges": "Criminal trespass in the first degree, in a dwelling, recorded domestic violence related; violating a condition of release for a felony",
+      "next": "Jan. 19, 2027",
+      "judge": "Young, Yvette",
+      "last_docket": "2026-12-09"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Alaska State Troopers daily dispatch",
+      "url": "https://dailydispatch.dps.alaska.gov/"
+    },
+    {
+      "name": "Fairbanks Police daily bulletin",
+      "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+    },
+    {
+      "name": "Alaska Court System, criminal charges filed",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+    },
+    {
+      "name": "Alaska Court System, criminal cases disposed",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+    },
+    {
+      "name": "Alaska CourtView",
+      "url": "https://records.courts.alaska.gov/eaccess/home.page"
+    },
+    {
+      "name": "Alaska Department of Law press releases",
+      "url": "https://law.alaska.gov/press/news.html"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, ECF docket feed",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+    },
+    {
+      "name": "U.S. Attorney, District of Alaska",
+      "url": "https://www.justice.gov/usao-ak/pr"
+    },
+    {
+      "name": "Fairbanks Daily News-Miner, Public Safety Report",
+      "url": "https://www.newsminer.com/news/public_safety_report/"
+    }
+  ]
+}
