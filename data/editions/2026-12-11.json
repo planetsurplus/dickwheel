@@ -1,10 +1,60 @@
 {
   "date": "2026-12-11",
-  "compiled": "03:46 AKST",
-  "window": "Nov. 21 - Dec. 11, 2026",
-  "summary": "The fifth person indicted over the Nov. 21 drive-by shootings at occupied Fairbanks homes has been identified on the court record: Miles Anthony Keith, charged on ten counts including two Class A felonies for firing a gun from a vehicle and two Class B felony counts of soliciting that offense. He was arrested on a $250,000 warrant on Dec. 10 and arraigned the same day, and his case joins the four others on a Superior Court arraignment on Dec. 16. Two misdemeanor arrests reached the Fairbanks Police daily bulletin for Dec. 10 after it was first published, and neither has a court file. A bail review hearing in a Fairbanks federal criminal case is set for this morning. Neither the Alaska State Troopers nor Fairbanks Police had posted anything for Dec. 11 at the time of writing. The Alaska Court System's weekly report of criminal cases filed now covers Dec. 4 to Dec. 10 and lists 41 cases at the four area courts; the counts below are the report's own, and every case in it has already been reported here. In court today: a first bail review hearing on a felony drink-driving case and arraignments on two case numbers carrying the same drink-driving charge against the same man.",
+  "compiled": "17:28 AKST",
+  "window": "Oct. 26 - Dec. 11, 2026",
+  "summary": "A North Pole man is charged on a Class B felony domestic violence assault count and was arraigned in Fairbanks on Dec. 11; troopers say he was remanded to jail on three assault charges, and the charging document carries two of them. A robbery charge was filed over a Dec. 9 Fairbanks offense and the court issued a $5,000 arrest warrant for it on Dec. 11. Both of the Fairbanks Police arrests reported here on Dec. 10 were charged in court on Dec. 11. A Fairbanks man arrested for criminal trespass early on Dec. 11 has a court file, as does a man arrested on the same charge on Dec. 9. The court dismissed one of two case numbers that carried the same drink-driving charge against the same man, recording it as a duplicate. In the federal court at Fairbanks, a bail review hearing was held and conditions of release were set, and a notice of intent to change plea was filed in a second case. The Alaska Court System's weekly report of criminal cases filed covers Dec. 4 to Dec. 10 and lists 41 cases at the four area courts; the counts below are the report's own, and nineteen further Fairbanks case numbers were opened on Dec. 10 and Dec. 11, after the report was run.",
   "commentary": null,
   "entries": [
+    {
+      "id": "dv-assault2-knezovich-dec11",
+      "date": "2026-12-08",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02445CR"
+      ],
+      "title": "Felony assault charge: Sean-Paul Knezovich",
+      "body": [
+        "Sean-Paul Knezovich, 38, of North Pole, is charged with assault in the second degree - causing injury with a weapon, intending to - a Class B felony, punishable by up to 10 years. He is also charged with assault in the fourth degree, recklessly injuring someone, a Class A misdemeanor. Both counts are recorded by the court as domestic violence related. The offense is dated Dec. 8 and the offense location is North Pole.",
+        "Troopers say he was remanded to the Fairbanks Correctional Center on Dec. 11 on charges of domestic violence assault in the second, third and fourth degree. The charging document filed in court carries the second-degree and fourth-degree counts; there is no third-degree count on it.",
+        "Case 4FA-26-02445CR, before Judge Earl A. Peterson. He was arraigned on Dec. 11, when a public defender was appointed and release conditions were entered, and a performance bond of $500 was posted the same day. Preliminary hearings are set for Dec. 21 and Dec. 31. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 11",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02445CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "robbery2-land-warrant-dec11",
+      "date": "2026-12-09",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02430CR"
+      ],
+      "title": "Robbery charge: Neal Wilson Land Jr",
+      "body": [
+        "Neal Wilson Land Jr is charged with robbery in the second degree - using force to compel someone to hand property over - a Class B felony, punishable by up to 10 years. He is also charged with terroristic threatening in the second degree, a threat made to put someone in fear of serious physical injury, a Class C felony punishable by up to five years. Neither count is recorded domestic violence related. The offense is dated Dec. 9 at Fairbanks.",
+        "The case was filed on Dec. 10 with a warrant requested, and on Dec. 11 the court issued an arrest warrant with bail set at a $5,000 performance bond, directing that he not be released until the court approves conditions of release. The warrant was issued to the Alaska State Troopers at Fairbanks.",
+        "Case 4FA-26-02430CR. No court date is set. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02430CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "drive-by-shootings-teens-charged-as-adults-update-2026-12-11",
       "date": "2026-11-21",
@@ -35,6 +85,104 @@
       ]
     },
     {
+      "id": "trespass-arrest-riley-dec11",
+      "date": "2026-12-11",
+      "time": "02:37",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003759",
+        "4FA-26-02432CR"
+      ],
+      "title": "Trespass arrest: Gordon Grover Riley",
+      "body": [
+        "Gordon Grover Riley, 69, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on another person's premises - recorded by police as a misdemeanor. 500 block of Tenth Avenue, Fairbanks, Dec. 11 at 2:37 a.m.; Fairbanks Police, case 26003759. Police record the underlying report as a criminal trespass at the same block at 2:09 a.m.",
+        "A court file was opened the same day: case 4FA-26-02432CR, before Judge Matthew C. Christian. No charging document has been filed in it yet, so the court record states no charge class. Arraignment is set for Dec. 18. He was arrested and is not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 11",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02432CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-arrest-agnus-kanuk-dec9",
+      "date": "2026-12-09",
+      "time": "12:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "25000555"
+      ],
+      "title": "Trespass arrest: Aidon Percival Dion Agnus-Kanuk",
+      "body": [
+        "Aidon Percival Dion Agnus-Kanuk, 22, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on another person's premises - recorded by police as a misdemeanor. 100 block of Lacey Street, Fairbanks, Dec. 9 at noon; Fairbanks Police, case 25000555.",
+        "No 2026 criminal case has been filed in that name in the Fairbanks court. He was arrested and is not charged or convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 9",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "criminal-mischief-castle-dec11",
+      "date": "2026-10-26",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02429CR"
+      ],
+      "title": "Felony criminal mischief charge: Justin Joseph Castle",
+      "body": [
+        "Justin Joseph Castle is charged with criminal mischief in the third degree - damaging another person's property to the value of $750 or more - a Class C felony, punishable by up to five years. The count is not recorded domestic violence related. The offense is dated Oct. 26 and the offense location is North Pole.",
+        "The case was filed on Dec. 10 with a summons requested, and the summons was issued on Dec. 11 to the Alaska State Troopers at Fairbanks.",
+        "Case 4FA-26-02429CR. No court date is set. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02429CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-minor-dec11",
+      "date": "2026-11-28",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [],
+      "title": "Drink-driving charge against a 14-year-old",
+      "body": [
+        "A 14-year-old has been charged in the Fairbanks court with driving under the influence with a blood alcohol content of .08 percent or more, a Class A misdemeanor, and with a second count of a minor operating a vehicle after consuming alcohol, which the court records as non-criminal. The offense is dated Nov. 28 at Fairbanks.",
+        "The case was filed on Dec. 11 and arraignment is set for Dec. 18. The defendant is a juvenile and is not named here. The charges are accusations and the defendant is not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
       "id": "theft-arrest-mekiana-dec10",
       "date": "2026-12-10",
       "time": "16:49",
@@ -43,12 +191,13 @@
       "category": "property",
       "severity": "misdemeanor",
       "cases": [
-        "26003756"
+        "26003756",
+        "4FA-26-02431CR"
       ],
       "title": "Theft arrest: Jody Marie Mekiana",
       "body": [
-        "Jody Marie Mekiana, 44, was arrested on a charge of theft in the third degree, property worth $250 to $749 - taking property in that value range - recorded by police as a misdemeanor. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police, case 26003756.",
-        "No court file has been opened behind the arrest, so no charge class is stated beyond the police record's own. She was arrested and is not charged or convicted."
+        "Jody Marie Mekiana, 44, is charged with theft in the third degree - taking property worth $250 to $749 - a Class A misdemeanor. The count is not recorded domestic violence related. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police, case 26003756. Police record the underlying report as a shoplifting at the same block at 4:07 p.m.",
+        "Case 4FA-26-02431CR, filed Dec. 11; arraignment Dec. 18. She is charged and not convicted."
       ],
       "sources": [
         {
@@ -56,7 +205,7 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, case 4FA-26-02431CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -70,12 +219,13 @@
       "category": "property",
       "severity": "misdemeanor",
       "cases": [
-        "26003751"
+        "26003751",
+        "4FA-26-02444CR"
       ],
       "title": "Trespass arrest: Tracy Jon McGill",
       "body": [
-        "Tracy Jon McGill, 60, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on premises - recorded by police as a misdemeanor. 1400 block of South Cushman Street, Fairbanks, Dec. 10 at 9:36 a.m.; Fairbanks Police, case 26003751.",
-        "No court file has been opened behind the arrest, so no charge class is stated beyond the police record's own. He was arrested and is not charged or convicted."
+        "Tracy Jon McGill, 60, is charged with criminal trespass in the second degree - entering or remaining unlawfully on another person's premises - a Class B misdemeanor. The count is not recorded domestic violence related. 1400 block of South Cushman Street, Fairbanks, Dec. 10 at 9:36 a.m.; Fairbanks Police, case 26003751.",
+        "Case 4FA-26-02444CR, filed Dec. 11; arraignment Dec. 18. He is charged and not convicted."
       ],
       "sources": [
         {
@@ -83,7 +233,101 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, case 4FA-26-02444CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "duplicate-case-dismissed-burkett-dec11",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02428CR",
+        "4FA-26-02407CR"
+      ],
+      "title": "Duplicate drink-driving case dismissed: Jerome Phillip Burkett III",
+      "body": [
+        "One of two Fairbanks case numbers carrying the same drink-driving charge against Jerome Phillip Burkett III has been dismissed as a duplicate. At an arraignment on Dec. 11 the court recorded case 4FA-26-02428CR as created in error or a duplicate case, dismissed the charges and closed the file.",
+        "The charge stands on the other case, 4FA-26-02407CR: driving under the influence, a Class A misdemeanor, on an offense dated Dec. 6 at Fairbanks. He was arraigned on that case the same morning, before Judge Matthew C. Christian, and the next court date is Feb. 11, 2027. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, cases 4FA-26-02428CR and 4FA-26-02407CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "bail-hearing-egland-dec11",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02394CR"
+      ],
+      "title": "Bail review hearing held: Nicholas B Egland",
+      "body": [
+        "A first bail review hearing was held on Dec. 11 for Nicholas B Egland, who is charged with felony driving under the influence with two or more prior convictions, a Class C felony punishable by up to five years. The hearing was at 9 a.m. before Judge Kirk F. Schwalm, and the court entered a temporary order and conditions of release.",
+        "Case 4FA-26-02394CR. Preliminary hearings are set for Dec. 15 and Dec. 24. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02394CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault3-peterson-bail-dec11",
+      "date": "2026-12-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02401CR"
+      ],
+      "title": "Felony assault charge: Jareth Peterson",
+      "body": [
+        "Jareth Jett Basjun Trinity Peterson, 21, of Fairbanks, is charged with assault in the third degree - causing injury with a weapon - a Class C felony punishable by up to five years. The count is recorded by the court as domestic violence related. The offense is dated Dec. 4 at Fairbanks.",
+        "The case was filed on Dec. 5 and he was arraigned the same day. On Dec. 11 he applied for a first bail review and the court granted a bail hearing, set for Dec. 15 at 10:45 a.m. before Judge Bethany Harbison.",
+        "Case 4FA-26-02401CR. Preliminary hearings are set for Dec. 15 and Dec. 24. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02401CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Daily News-Miner, public safety report, Dec. 11",
+          "url": "https://www.newsminer.com/news/public_safety_report/"
+        }
+      ]
+    },
+    {
+      "id": "license-charge-phillips-dec11",
+      "date": "2026-11-29",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02447CR"
+      ],
+      "title": "Driving with a revoked license: Stanley Phillips Jr",
+      "body": [
+        "Stanley Phillips Jr is charged with driving with a license canceled, revoked or suspended after a previous conviction, a Class A misdemeanor. The offense is dated Nov. 29 at Fairbanks.",
+        "Case 4FA-26-02447CR, filed Dec. 9; arraignment Dec. 15. He is charged and not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02447CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -99,17 +343,40 @@
       "cases": [
         "4:26-cr-00021"
       ],
-      "title": "Bail review hearing in a Fairbanks federal criminal case",
+      "title": "Bail review hearing held in a Fairbanks federal criminal case",
       "body": [
-        "A bail review hearing is set for 10:30 a.m. on Dec. 11 in United States v. Wallace, case 4:26-cr-00021, in the Fairbanks division of the U.S. District Court for the District of Alaska, before Magistrate Judge Scott A. Oravec. The court's calendar lists it as a remote proceeding.",
-        "The court entered an order on a motion to expedite and an order on a motion for a hearing in the case on the morning of Dec. 10, and reset hearings the same day.",
+        "A bail review hearing was held on the morning of Dec. 11 in case 4:26-cr-00021 in the Fairbanks division of the U.S. District Court for the District of Alaska, before Magistrate Judge Scott A. Oravec. The court's calendar had listed it for 10:30 a.m. as a remote proceeding.",
+        "The docket records an order setting conditions of release entered the same afternoon, along with the termination and resetting of hearing deadlines.",
         "The court's free public records give the case name and the type of each docket entry and do not state the offense charged, so no charge is stated here."
       ],
       "sources": [
         {
+          "label": "U.S. District Court, District of Alaska, docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        },
+        {
           "label": "U.S. District Court, District of Alaska, public calendar",
           "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
-        },
+        }
+      ]
+    },
+    {
+      "id": "federal-marth-plea-notice-dec11",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4:26-cr-00011"
+      ],
+      "title": "Notice of intent to change plea filed in a Fairbanks federal case",
+      "body": [
+        "A notice of intent to change plea was filed on Dec. 11 in case 4:26-cr-00011 in the Fairbanks division of the U.S. District Court for the District of Alaska. A bail review hearing in the same case was also recorded that day, with earlier motions and hearings terminated.",
+        "A notice of intent to change plea is a filing stating that a defendant intends to enter a different plea. No plea has been entered on the public docket.",
+        "The court's free public records give the case name and the type of each docket entry and do not state the offense charged, so no charge is stated here."
+      ],
+      "sources": [
         {
           "label": "U.S. District Court, District of Alaska, docket feed",
           "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
@@ -137,9 +404,76 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02429CR",
+        "defendant": "Castle, Justin Joseph",
+        "charges": "Criminal mischief in the third degree, damage of $750 or more.",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02430CR",
+        "defendant": "Land, Jr, Neal Wilson",
+        "charges": "Robbery in the second degree; terroristic threatening in the second degree.",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02431CR",
+        "defendant": "Mekiana, Jody Marie",
+        "charges": "Theft in the third degree, $250 to $749.",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02432CR",
+        "defendant": "Riley, Gordon Grover",
+        "charges": "No charging document filed.",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02444CR",
+        "defendant": "Mcgill, Tracy Jon",
+        "charges": "Criminal trespass in the second degree, upon premises.",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02445CR",
+        "defendant": "Knezovich, Sean-Paul Hunter",
+        "charges": "Assault in the second degree, injury with a weapon; assault in the fourth degree. Both counts recorded domestic violence related.",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02446CR",
+        "defendant": "Name withheld - juvenile",
+        "charges": "Driving under the influence, blood alcohol .08 percent or more; minor operating a vehicle after consuming alcohol.",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02447CR",
+        "defendant": "Phillips, Jr, Stanley",
+        "charges": "Driving with a license canceled, revoked or suspended after a previous conviction.",
+        "felony": false
+      }
+    ]
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02445CR",
+      "defendant": "Knezovich, Sean-Paul Hunter",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree, injury with a weapon, intent; assault in the fourth degree. Both counts recorded domestic violence related.",
+      "next": "Preliminary hearing Dec. 21, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4FA-26-02430CR",
+      "defendant": "Land, Jr, Neal Wilson",
+      "level": "Class B felony",
+      "charges": "Robbery in the second degree, use of force to compel delivery of property; terroristic threatening in the second degree. Arrest warrant issued Dec. 11 at $5,000.",
+      "next": "Not set",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-11"
+    },
     {
       "case": "4FA-26-02190CR",
       "defendant": "Keith, Miles Anthony",
@@ -201,7 +535,7 @@
       "charges": "Misconduct involving weapons in the second degree, discharging a firearm at a building.",
       "next": "Preliminary hearing Dec. 17, 2026",
       "judge": "Not assigned",
-      "last_docket": "2026-12-10"
+      "last_docket": "2026-12-11"
     },
     {
       "case": "4FA-26-02416CR",
@@ -222,13 +556,22 @@
       "last_docket": "2026-12-09"
     },
     {
+      "case": "4FA-26-02401CR",
+      "defendant": "Peterson, Jareth Jett Basjun Trinity",
+      "level": "Class C felony",
+      "charges": "Assault in the third degree, causing injury with a weapon, recorded domestic violence related.",
+      "next": "Bail hearing Dec. 15, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-11"
+    },
+    {
       "case": "4FA-26-02394CR",
       "defendant": "Egland, Nicholas B",
       "level": "Class C felony",
       "charges": "Felony driving under the influence with two or more prior convictions.",
-      "next": "Bail review hearing Dec. 11, 2026",
+      "next": "Preliminary hearing Dec. 15, 2026",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-10"
+      "last_docket": "2026-12-11"
     },
     {
       "case": "4DJ-26-00074CR",
@@ -345,9 +688,10 @@
     }
   ],
   "highlights": [
+    "Felony assault charge: Sean-Paul Knezovich",
+    "Robbery charge: Neal Wilson Land Jr",
     "Fifth person charged over Fairbanks drive-by shootings: Miles Anthony Keith",
-    "Theft arrest: Jody Marie Mekiana",
-    "Trespass arrest: Tracy Jon McGill",
-    "Bail review hearing in a Fairbanks federal criminal case"
+    "Duplicate drink-driving case dismissed: Jerome Phillip Burkett III",
+    "Drink-driving charge against a 14-year-old"
   ]
 }
