@@ -1,30 +1,63 @@
 {
   "date": "2026-12-12",
-  "compiled": "03:32 AKST",
-  "window": "Dec. 10-12, 2026",
-  "summary": "Troopers charged a Fairbanks driver with three counts of assault in the third degree, reckless driving and driving under the influence after what they describe as a wrong-way drive down Badger Road that ended in a ditch. A Fairbanks domestic violence arrest and a Nenana collision summons reached the trooper dispatch late on Dec. 11, and two further arrests reached the Fairbanks police bulletin. The Alaska Court System's weekly charges report for Dec. 5 to Dec. 11 lists 38 cases filed at Fairbanks, one at Nenana and two at Delta Junction, and prints no section for Healy; those are the report's own counts for its window. The report also prints one Fairbanks case number that the court's own case database does not serve. The U.S. Attorney's press index for the District of Alaska could not be read for this edition and nothing is reported from it.",
+  "compiled": "17:12 AKST",
+  "window": "Dec. 9-12, 2026",
+  "summary": "A Fairbanks woman was arrested early on Dec. 12 and charged the same day with a Class C felony count of assault in the third degree and with violating a domestic violence protective order. Charges were also filed over a reported wrong-way drive down Badger Road on Dec. 11: three Class C felony counts of assault in the third degree, reckless driving and driving under the influence, on a court record that places the offense at North Pole where the trooper release says Fairbanks. The Fairbanks court opened six criminal files on Dec. 12, all of them after the close of the Alaska Court System's weekly charges report; the report's own counts for its Dec. 5 to Dec. 11 window are 38 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy. The report also prints one Fairbanks case number that the court's own case database does not serve. The U.S. Attorney's press index for the District of Alaska could not be read for this edition and nothing is reported from it.",
   "commentary": null,
   "entries": [
     {
+      "id": "dv-assault3-cleveland-college-road",
+      "date": "2026-12-12",
+      "time": "06:27",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02452CR",
+        "26003767"
+      ],
+      "title": "Felony assault and protective order charges: Clara Cindy Cleveland",
+      "body": [
+        "Clara Cindy Cleveland, 32, is charged with assault in the third degree - placing another person in fear of serious injury with a dangerous instrument - a Class C felony, punishable by up to five years, and with violating a domestic violence protective order, a Class A misdemeanor. Both counts are recorded domestic violence related. 1000 block of College Road, Fairbanks, Dec. 12 at 6:27 a.m.; Fairbanks Police.",
+        "Case 4FA-26-02452CR. She was arraigned on Dec. 12 and preliminary hearings are set for Dec. 22 and Dec. 31."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 12",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
       "id": "assault-dui-ozenna-badger-road",
       "date": "2026-12-11",
-      "place": "Fairbanks",
+      "place": "North Pole",
       "agency": "Alaska State Troopers",
       "category": "dui",
-      "severity": "other",
+      "severity": "felony",
       "cases": [
+        "4FA-26-02450CR",
         "AK26121418"
       ],
-      "title": "Assault and DUI charges: Laura Ozenna",
+      "title": "Felony assault and DUI charges: Laura Ozenna",
       "body": [
-        "Laura Ozenna was charged with three counts of assault in the third degree, reckless driving and driving under the influence. Assault in the third degree covers recklessly placing someone in fear of serious injury; the specific subsection charged is not yet available.",
-        "Troopers say they received multiple reports of a vehicle traveling in the opposing lane on Badger Road in Fairbanks on Dec. 11, and that the vehicle then drove into a ditch near Itta Drive. According to the Alaska State Troopers, the driver showed significant signs of alcohol impairment and gave a breath sample of .264 grams of alcohol per 210 liters of breath.",
-        "Troopers say the vehicle nearly collided with an occupied vehicle, placing three people in fear of imminent serious physical injury."
+        "Laura Ozenna is charged with three counts of assault in the third degree - placing another person in fear of serious injury with a dangerous instrument - each a Class C felony, punishable by up to five years, together with reckless driving and driving under the influence with a breath alcohol level of .08 percent or more, a Class A misdemeanor.",
+        "Troopers say they received multiple reports of a vehicle traveling in the opposing lane on Badger Road on Dec. 11, and that the vehicle then drove into a ditch near Itta Drive. According to the Alaska State Troopers, the driver showed significant signs of alcohol impairment and gave a breath sample of .264 grams of alcohol per 210 liters of breath, and the vehicle nearly collided with an occupied vehicle, placing three people in fear of imminent serious physical injury.",
+        "The court record places the offense at North Pole; the trooper release gives the location as Fairbanks. Case 4FA-26-02450CR, before Judge Thomas I. Temple. She was arraigned on Dec. 12 and preliminary hearings are set for Dec. 22 and Dec. 31."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 12",
           "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -35,47 +68,25 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02449CR",
         "AK26121406"
       ],
-      "title": "Domestic violence arrest: Brandon Richmeier",
+      "title": "Domestic violence charges: Brandon Richmeier",
       "body": [
-        "Brandon Richmeier, 25, of Fairbanks was arrested on charges of assault in the fourth degree, criminal mischief in the fifth degree and assault in the presence of a child, all recorded as domestic violence related. Assault in the fourth degree covers recklessly injuring someone.",
-        "Troopers say they responded to a residence in the area of University Avenue in Fairbanks at about 7:30 p.m. on Dec. 11. He was remanded to the Fairbanks Correctional Center."
+        "Brandon Richmeier, 25, of Fairbanks is charged with assault in the fourth degree - recklessly injuring someone - a Class A misdemeanor; criminal mischief in the fifth degree - tampering with another person's property - a Class B misdemeanor; and two counts of assault when a child is present, each a Class A misdemeanor. All four counts are recorded domestic violence related.",
+        "Troopers say they responded to a residence in the area of University Avenue in Fairbanks at about 7:30 p.m. on Dec. 11, and that he was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02449CR, before Judge Matthew C. Christian. He was arraigned on Dec. 12 and a pre-trial conference is set for Feb. 11, 2027."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 11",
           "url": "https://dailydispatch.dps.alaska.gov/"
-        }
-      ]
-    },
-    {
-      "id": "theft-arrest-mekiana-old-steese",
-      "date": "2026-12-10",
-      "time": "16:49",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "property",
-      "severity": "misdemeanor",
-      "cases": [
-        "4FA-26-02431CR",
-        "26003756"
-      ],
-      "title": "Theft arrest: Jody Marie Mekiana",
-      "body": [
-        "Jody Marie Mekiana, 44, is charged with theft in the third degree, property worth $250 to $749 - taking property in that value range - a Class A misdemeanor. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police.",
-        "According to Fairbanks Police, a shoplifting report was recorded at the same block shortly after 4 p.m. that afternoon. Case 4FA-26-02431CR, before Judge Ben A. Seekins."
-      ],
-      "sources": [
-        {
-          "label": "FPD daily bulletin, Dec. 10",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska Court System, criminal charges filed",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -86,19 +97,24 @@
       "place": "Fairbanks",
       "agency": "Fairbanks Police",
       "category": "other",
-      "severity": "other",
+      "severity": "felony",
       "cases": [
+        "4FA-26-02451CR",
         "26003761"
       ],
-      "title": "Terroristic threatening arrest: Tracy Jon McGill",
+      "title": "Felony terroristic threatening charge: Tracy Jon McGill",
       "body": [
-        "Tracy Jon McGill, 60, was arrested on charges of harassment in the first degree, terroristic threatening in the second degree, criminal trespass in the second degree, criminal mischief in the fourth degree and violating conditions of release. Police recorded the terroristic threatening charge as a felony and the rest as misdemeanors.",
-        "1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police."
+        "Tracy Jon McGill, 60, is charged with terroristic threatening in the second degree - threatening to cause serious physical injury - a Class C felony, punishable by up to five years. He is also charged with criminal trespass in the second degree and violating conditions of release, both Class B misdemeanors, and with harassment in the first degree and criminal mischief in the fourth degree, both Class A misdemeanors. 1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02451CR. He was arraigned on Dec. 12 and preliminary hearings are set for Dec. 22 and Dec. 31. The court record places the offenses on Dec. 10."
       ],
       "sources": [
         {
           "label": "FPD daily bulletin, Dec. 11",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -138,16 +154,72 @@
       "category": "property",
       "severity": "other",
       "cases": [
+        "4FA-26-02448CR",
         "26003761"
       ],
       "title": "Criminal mischief arrest: Miguel Ciriaco",
       "body": [
-        "Miguel Ciriaco, 54, was arrested on charges of criminal mischief and criminal trespass in the second degree, both recorded by police as misdemeanors. 1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police."
+        "Miguel Ciriaco, 54, was arrested on charges of criminal mischief and criminal trespass in the second degree, both recorded by police as misdemeanors. 1400 block of South Cushman Street, Fairbanks, Dec. 11 at 1:20 p.m.; Fairbanks Police.",
+        "A court file, 4FA-26-02448CR, was opened on Dec. 12 before Judge Ben A. Seekins. It records no charge: its charge line reads that a charging document is pending or not filed. An arraignment is set for Dec. 18."
       ],
       "sources": [
         {
           "label": "FPD daily bulletin, Dec. 11",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault4-dhondt-north-pole",
+      "date": "2026-12-01",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02453CR"
+      ],
+      "title": "Domestic violence assault charge: Zachary Lee Dhondt",
+      "body": [
+        "Zachary Lee Dhondt is charged with assault in the fourth degree - recklessly injuring someone - a Class A misdemeanor, recorded domestic violence related.",
+        "The court record places the offense at North Pole on Dec. 1. Case 4FA-26-02453CR, before Judge Matthew C. Christian. He was arraigned on Dec. 12 and a pre-trial conference is set for Feb. 11, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-arrest-mekiana-old-steese",
+      "date": "2026-12-10",
+      "time": "16:49",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02431CR",
+        "26003756"
+      ],
+      "title": "Theft arrest: Jody Marie Mekiana",
+      "body": [
+        "Jody Marie Mekiana, 44, is charged with theft in the third degree, property worth $250 to $749 - taking property in that value range - a Class A misdemeanor. 900 block of the Old Steese Highway, Fairbanks, Dec. 10 at 4:49 p.m.; Fairbanks Police.",
+        "According to Fairbanks Police, a shoplifting report was recorded at the same block shortly after 4 p.m. that afternoon. Case 4FA-26-02431CR, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 10",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska Court System, criminal charges filed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
         }
       ]
     },
@@ -170,6 +242,51 @@
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 11",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "traffic-citation-cox-fairbanks",
+      "date": "2026-12-11",
+      "time": "02:44",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "drug",
+      "severity": "other",
+      "cases": [
+        "AK26121215"
+      ],
+      "title": "Traffic citation after drug seizure: Michael P. Cox",
+      "body": [
+        "Michael P. Cox was cited for failure to signal a turn and warned over equipment and registration violations. No criminal charge has been filed.",
+        "Troopers say they stopped his vehicle in Fairbanks at about 2:44 a.m. on Dec. 11 after observing a turn signal violation and an inoperative rear brake light, and that he surrendered a container holding a crystalline substance he believed to be methamphetamine. According to the Alaska State Troopers, a field test gave a presumptive positive result and the substance was sent to the Alaska State Crime Lab for confirmation. He was released pending the results of the investigation."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 12",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
+    {
+      "id": "head-on-collision-fairbanks-dec11",
+      "date": "2026-12-11",
+      "time": "13:31",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26121264"
+      ],
+      "title": "Head-on collision with injuries",
+      "body": [
+        "Troopers say they received a report of a head-on motor vehicle collision in Fairbanks at about 1:31 p.m. on Dec. 11, and that all parties involved were taken by medevac to Fairbanks Memorial Hospital with possible injury. According to the Alaska State Troopers, no crimes were articulated during the incident."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 12",
           "url": "https://dailydispatch.dps.alaska.gov/"
         }
       ]
@@ -275,6 +392,42 @@
         "defendant": "Riley, Gordon Grover",
         "charges": "Charging document pending or not filed; no degree of offense recorded",
         "felony": false
+      },
+      {
+        "case": "4FA-26-02448CR",
+        "defendant": "Ciriaco, Miguel",
+        "charges": "Filed Dec. 12, after the report's window; charging document pending or not filed",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02449CR",
+        "defendant": "Richmeier, Brandon Leroy Charles",
+        "charges": "Assault in the fourth degree; criminal mischief in the fifth degree; two counts of assault when a child is present - all domestic violence related, filed Dec. 12",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02450CR",
+        "defendant": "Ozenna, Laura Christina",
+        "charges": "Three counts of assault in the third degree - Class C felony; reckless driving; driving under the influence, filed Dec. 12",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02451CR",
+        "defendant": "Mcgill, Tracy Jon",
+        "charges": "Terroristic threatening in the second degree - Class C felony, with four misdemeanor counts, filed Dec. 12",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02452CR",
+        "defendant": "Cleveland, Clara Cindy",
+        "charges": "Assault in the third degree - Class C felony; violating a domestic violence protective order, filed Dec. 12",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02453CR",
+        "defendant": "Dhondt, Zachary Lee",
+        "charges": "Assault in the fourth degree, domestic violence related, filed Dec. 12",
+        "felony": false
       }
     ]
   },
@@ -376,6 +529,33 @@
       "next": "None calendared; a warrant has issued",
       "judge": "Not assigned",
       "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4FA-26-02450CR",
+      "defendant": "Ozenna, Laura Christina",
+      "level": "Class C felony",
+      "charges": "Three counts of assault in the third degree, placing another in fear of injury with a weapon; reckless driving; driving under the influence",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-12"
+    },
+    {
+      "case": "4FA-26-02451CR",
+      "defendant": "Mcgill, Tracy Jon",
+      "level": "Class C felony",
+      "charges": "Terroristic threatening in the second degree; criminal trespass in the second degree; violating conditions of release; harassment in the first degree; criminal mischief in the fourth degree",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-12"
+    },
+    {
+      "case": "4FA-26-02452CR",
+      "defendant": "Cleveland, Clara Cindy",
+      "level": "Class C felony",
+      "charges": "Assault in the third degree, placing another in fear of injury with a weapon; violating a domestic violence protective order - both recorded domestic violence related",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-12"
     },
     {
       "case": "4DJ-26-00074CR",
