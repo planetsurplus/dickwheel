@@ -1,10 +1,119 @@
 {
   "date": "2026-12-14",
-  "compiled": "03:33 AKST",
-  "window": "Dec. 12-14, 2026",
-  "summary": "A felony drug charge against a North Pole man was dismissed by the prosecutor on Dec. 13, the day the case was opened, leaving four misdemeanor counts. A Fairbanks man was arrested on a misdemeanor assault charge on College Road on Sunday evening. Neither the Alaska State Troopers' daily dispatch nor the Fairbanks Police daily bulletin had posted anything for Monday at the time this edition was compiled, shortly after 3 a.m. The Alaska Court System's weekly charges report now covers Dec. 7 to Dec. 13 and its own counts for that window are 42 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy; it adds no case this site has not already reported. The court's weekly dispositions report has not been updated since Dec. 7, and the U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "compiled": "05:05 AKST",
+  "window": "Dec. 8-14, 2026",
+  "summary": "The Alaska Court System's weekly dispositions report, updated early on Dec. 14, records 17 criminal cases closed in the Interior courts between Dec. 8 and Dec. 11. Two ended in conviction: a Fairbanks man pleaded guilty to a felony assault committed in July 2023, and another man was convicted of criminal trespass. Fourteen ended with every charge dismissed or with no charging document ever filed, and one driving charge was dismissed by the court on speedy-trial grounds. Earlier, a felony drug charge against a North Pole man was dismissed by the prosecutor on Dec. 13, the day the case was opened, leaving four misdemeanor counts, and a Fairbanks man was arrested on a misdemeanor assault charge on College Road on Sunday evening. Neither the Alaska State Troopers' daily dispatch nor the Fairbanks Police daily bulletin had posted anything for Monday by 5 a.m. The weekly charges report covers Dec. 7 to Dec. 13 and its own counts for that window are 42 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "felony-assault-conviction-john",
+      "date": "2026-12-09",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-23-01301CR"
+      ],
+      "title": "Felony assault conviction: Jason Tommy John",
+      "body": [
+        "Jason Tommy John has been convicted of assault in the third degree - placing another person in fear of injury with a weapon - a Class C felony, punishable by up to five years. He pleaded guilty at a hearing on Dec. 9 before Judge Kirk F. Schwalm, and was also convicted of misconduct involving weapons in the fourth degree, possessing a weapon while intoxicated, a Class A misdemeanor.",
+        "The offense date on the charges is July 5, 2023, in Fairbanks. The counts were brought by a grand jury indictment filed in the Superior Court on July 13, 2023.",
+        "Two further counts, a second charge of assault in the third degree and one of assault in the fourth degree, were dismissed by the prosecution. The judgment includes a two-year restriction on possessing, consuming or purchasing alcohol. The sentence imposed is held in the judgment and is not stated on the public record.",
+        "Case 4FA-23-01301CR. The case was closed on Dec. 10 and a scheduled trial week for Dec. 21 was vacated."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Alaska Court System, criminal cases disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "trespass-conviction-riley",
+      "date": "2026-12-10",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02367CR"
+      ],
+      "title": "Criminal trespass conviction: Gordon Grover Riley",
+      "body": [
+        "Gordon Grover Riley has been convicted of criminal trespass in the second degree - entering or remaining unlawfully on premises - a Class B misdemeanor, after entering a plea of no contest. The offense date is Nov. 29, in Fairbanks, and the charge was filed on Nov. 30.",
+        "He did not appear at an arraignment on Dec. 4 and the court issued a $100 appearance warrant. It was served on the morning of Dec. 10, the arraignment was held that afternoon and judgment was entered the same day, before Judge Matthew C. Christian.",
+        "Case 4FA-26-02367CR. A further hearing stands on the file for Jan. 28, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Alaska Court System, criminal cases disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "license-charge-dismissed-speedy-trial-wade",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01502CR"
+      ],
+      "title": "Driving charge dismissed on speedy-trial grounds: Ruth Evelyn Wade",
+      "body": [
+        "A charge against Ruth Evelyn Wade of driving with a license canceled, revoked or suspended for a criminal offense was dismissed by the court on Dec. 11 under Criminal Rule 45, the speedy-trial rule. The offense date was Aug. 5.",
+        "It was the only count on the file, and the dismissal was the court's own rather than the prosecutor's - the only dismissal of that kind among the Interior cases closed between Dec. 8 and Dec. 11.",
+        "Case 4FA-26-01502CR."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "interior-cases-closed-dec-8-to-11",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [],
+      "title": "Interior courts closed 17 criminal cases in four days, two of them with convictions",
+      "body": [
+        "The Alaska Court System's weekly dispositions report records 17 criminal cases closed in the Fourth Judicial District courts inside the Fairbanks area on disposal dates between Dec. 8 and Dec. 11. Sixteen were at the Fairbanks court and one at Nenana. No case was closed at Healy or Delta Junction in that period.",
+        "Two ended in conviction, both reported separately above. One driving charge was dismissed by the court on speedy-trial grounds.",
+        "In ten of the cases every count was dismissed, either by the prosecution or under a plea agreement in a different case. The charges in those ten included assault in the fourth degree, driving under the influence, driving with a revoked license, coercion, theft, violating conditions of release, violating a stalking or sexual assault protective order, and driving a commercial vehicle without a commercial license.",
+        "Three cases were closed with no charging document ever filed, on offenses dated Dec. 8 and Dec. 9, and one was closed as a duplicate of another case carrying the same drink-driving charge against the same man.",
+        "The report covers cases closed between Nov. 1 and Dec. 14 and was updated at 4 a.m. on Dec. 14."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "felony-drug-count-dismissed-baillargeon",
       "date": "2026-12-13",
@@ -245,6 +354,15 @@
       "next": "Arraignment Dec. 18, 2026",
       "judge": "Seekins, Ben A",
       "last_docket": null
+    },
+    {
+      "case": "4FA-26-02376CR",
+      "defendant": "Hunter, Angela Marie",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, placing another in fear of injury, and four counts of assault when a child is present. No disposition is recorded on any count and the case is carried as reopened",
+      "next": "Jan. 21, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-10"
     },
     {
       "case": "4FA-26-01890CR",
