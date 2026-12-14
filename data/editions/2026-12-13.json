@@ -1,10 +1,66 @@
 {
   "date": "2026-12-13",
-  "compiled": "03:47 AKST",
+  "compiled": "17:18 AKST",
   "window": "Dec. 10-13, 2026",
-  "summary": "A Fairbanks man already charged over a Dec. 11 incident on South Cushman Street is also charged with sexual assault in the third degree, a Class C felony. The count is one of seven on the file and appears in the Alaska Court System's weekly charges report, published on Saturday night; the court's online case database serves only five of the seven. Troopers also arrested two people in Fairbanks late on Saturday, one on charges of disorderly conduct and violating conditions of release and one on a trespass charge; no court file has been opened behind either. The weekly report's own counts for its Dec. 6 to Dec. 12 window are 39 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy. Neither the trooper dispatch nor the Fairbanks police bulletin had posted anything for Dec. 13 at the time of reading, and the court was closed. The U.S. Attorney's press index for the District of Alaska could not be read for this edition and nothing is reported from it; the court's weekly dispositions report has not been updated since Dec. 7.",
+  "summary": "A Fairbanks woman is charged with felony driving under the influence, a Class C felony, after a traffic stop early Sunday that troopers say produced a breath alcohol reading of 0.130. A North Pole man is charged on two files after troopers say he returned to a residence against his conditions of release and assaulted two troopers during the arrest. The Fairbanks court opened seven criminal files on Sunday, including files behind two Saturday night trooper arrests reported earlier in the day as having none. Two people were issued summonses for criminal trespass over a Dec. 8 report at a Fairbanks hotel. Troopers also responded to a North Pole residence early Sunday for a report of a death in which they say foul play is not suspected. The Alaska Court System's weekly charges report covers Dec. 6 to Dec. 12 and its own counts for that window are 39 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy; the seven files opened on Sunday fall outside its window. The court's weekly dispositions report has not been updated since Dec. 7, and the U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "felony-dui-custer",
+      "date": "2026-12-13",
+      "time": "01:01",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02457CR"
+      ],
+      "title": "Felony DUI arrest: Angeline Bessie Custer",
+      "body": [
+        "Angeline Bessie Custer is charged with driving under the influence with two or more prior convictions - a Class C felony, punishable by up to five years - and with driving while her license was revoked for a criminal offense, a Class A misdemeanor. Fairbanks, Dec. 13 at about 1:01 a.m.; Alaska State Troopers.",
+        "Troopers say they stopped a vehicle after seeing it commit a traffic violation while leaving a bar car park, that the driver showed signs of impairment and was driving on a revoked license without a required ignition interlock device, and that a later breath test gave a result of 0.130. They say the vehicle was seized for forfeiture and that she was also arrested on a warrant for failing to report to jail on an earlier conviction; that warrant is not among the counts on the court file.",
+        "Case 4FA-26-02457CR. Arraigned Dec. 13; preliminary hearings are set for Dec. 23 and Dec. 31."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 13",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-troopers-baillargeon",
+      "date": "2026-12-13",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02459CR",
+        "4FA-26-02460CR"
+      ],
+      "title": "Assault and drug charges: Francis Valma Baillargeon Jr",
+      "body": [
+        "Francis Valma Baillargeon Jr is charged on two files. One carries two counts of assault in the fourth degree - recklessly injuring someone - and one count of resisting arrest by force, all Class A misdemeanors, together with misconduct involving a controlled substance in the fourth degree on a prior conviction, a Class C felony punishable by up to five years. The other carries two counts of unlawful contact in breach of a court order, both Class A misdemeanors and both recorded domestic violence related. North Pole, Dec. 12 and Dec. 13; Alaska State Troopers.",
+        "Troopers say he returned to a residence on Harley Trail against his court-ordered conditions of release, and that when they tried to take him into custody he resisted and assaulted two troopers by biting, striking and kicking them. The release announcing the arrest names the controlled-substance offense as the third degree; the charging document records the fourth.",
+        "Cases 4FA-26-02459CR and 4FA-26-02460CR. Both were arraigned Dec. 13. One count of unlawful contact was dismissed by the prosecutor the same day. A pre-trial conference is set for Feb. 11, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 13",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "sexual-assault-charge-mcgill",
       "date": "2026-12-10",
@@ -17,9 +73,10 @@
       ],
       "title": "Sexual assault charge: Tracy Jon McGill",
       "body": [
-        "Tracy Jon McGill is charged with sexual assault in the third degree - sexual contact with another person without that person's consent - a Class C felony, punishable by up to five years. The count is one of seven on the file.",
-        "The other counts are terroristic threatening in the second degree - threatening serious physical injury - also a Class C felony punishable by up to five years; harassment in the first degree and criminal mischief in the fourth degree, both Class A misdemeanors; criminal trespass in the second degree and violating conditions of release, both Class B misdemeanors; and an attempted burglary in the second degree, which the report records as a Class A misdemeanor.",
-        "The court record places all seven counts in Fairbanks on Dec. 10. Case 4FA-26-02451CR. He was arraigned on Dec. 12 and preliminary hearings are set for Dec. 22 and Dec. 31. The sexual assault count and the attempted burglary count appear in the Alaska Court System's weekly charges report and are not served by the court's online case database, which lists five of the seven counts."
+        "Tracy Jon McGill is charged with sexual assault in the third degree - sexual contact with another person without that person's consent - a Class C felony, punishable by up to five years. The count is one of seven on the file. Fairbanks, Dec. 10; Fairbanks Police and the Alaska Court System.",
+        "The other counts are terroristic threatening in the second degree - threatening serious physical injury - also a Class C felony punishable by up to five years; harassment in the first degree and criminal mischief in the fourth degree, both Class A misdemeanors; criminal trespass in the second degree and violating conditions of release, both Class B misdemeanors; and an attempted burglary in the second degree, recorded as a Class A misdemeanor.",
+        "The Fairbanks police bulletin records an arrest in this name at the 1400 block of South Cushman Street on Dec. 11 at 1:20 p.m. on five of the charges; no sexual offense appears on the arrest record.",
+        "Case 4FA-26-02451CR. He was arraigned on Dec. 12 and preliminary hearings are set for Dec. 22 and Dec. 31."
       ],
       "sources": [
         {
@@ -29,6 +86,10 @@
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 11",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     },
@@ -39,19 +100,24 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "other",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
-        "AK26121502"
+        "4FA-26-02458CR"
       ],
-      "title": "Disorderly conduct arrest: Marcus Frank",
+      "title": "Disorderly conduct arrest: Marcus Hamel Jerry Frank",
       "body": [
-        "Marcus Frank, 28, of Fairbanks was arrested on charges of disorderly conduct and violating conditions of release. Area of Hess Avenue, Fairbanks, Dec. 12 at about 8:40 p.m.; Alaska State Troopers.",
-        "Troopers say they contacted him in the area of Hess Avenue and that he committed both offenses, and that he was remanded to the Fairbanks Correctional Center. No court file has been opened behind the arrest and no charge classification is available."
+        "Marcus Hamel Jerry Frank, 28, of Fairbanks is charged with disorderly conduct by loud noise and with violating conditions of release on a misdemeanor, both Class B misdemeanors. Area of Hess Avenue, Fairbanks, Dec. 12 at about 8:40 p.m.; Alaska State Troopers.",
+        "Troopers say they contacted him in the area of Hess Avenue and that he was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02458CR. Arraigned Dec. 13; a pre-trial conference is set for Jan. 28, 2027."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 12",
           "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -64,16 +130,67 @@
       "category": "other",
       "severity": "other",
       "cases": [
-        "AK26121509"
+        "4FA-26-02456CR"
       ],
       "title": "Trespass arrest: Tamara Noratuk",
       "body": [
         "Tamara Noratuk was arrested on a trespass charge at a hotel at 1255 TVSA Way, Fairbanks, on Dec. 12 at about 10:25 p.m.; Alaska State Troopers.",
-        "Troopers say they were called to remove someone from the hotel and that she was highly intoxicated and refusing to leave, and that she was remanded to the Fairbanks Correctional Center. No court file has been opened behind the arrest and no charge classification is available."
+        "Troopers say they were called to remove someone from the hotel, that she was intoxicated and refusing to leave, and that she was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02456CR was opened on Dec. 13. Its charge line records that a charging document is pending or not filed, so no charge and no charge class stands on the file."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 12",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-summonses-aspen-suites",
+      "date": "2026-12-08",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [],
+      "title": "Trespass summonses: Terry Sikvaygak and Linda Morry",
+      "body": [
+        "Terry Sikvaygak and Linda Morry were each issued a summons for criminal trespass in the second degree - entering or remaining unlawfully on premises - a Class B misdemeanor. Aspen Suites, Fairbanks, reported Dec. 8; Alaska State Troopers.",
+        "Troopers say both had been told on Dec. 6 and again on Dec. 7 that they were trespassed from the property, that they returned, and that both acknowledged having been told not to return. Troopers say the summonses were issued on the strength of those statements and the hotel staff's report.",
+        "No court file has been opened in either name."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 13",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "north-pole-death-investigation",
+      "date": "2026-12-13",
+      "time": "03:00",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [],
+      "title": "Death investigation at a North Pole residence",
+      "body": [
+        "Alaska State Troopers say they responded to Borda Street in North Pole at about 3 a.m. on Dec. 13 for a report of a deceased person, and that a man was found to have died in his residence.",
+        "Troopers say foul play is not suspected and that next of kin have been notified. No cause or manner of death is stated and no crime is recorded."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 13",
           "url": "https://dailydispatch.dps.alaska.gov/"
         }
       ]
@@ -101,9 +218,33 @@
     ],
     "new": [
       {
+        "case": "4FA-26-02457CR",
+        "defendant": "Custer, Angeline Bessie",
+        "charges": "Driving under the influence with two or more prior convictions - Class C felony; driving with a license revoked for a criminal offense - Class A misdemeanor",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02460CR",
+        "defendant": "Baillargeon Jr, Francis Valma",
+        "charges": "Misconduct involving a controlled substance in the fourth degree on a prior conviction - Class C felony; two counts of assault in the fourth degree; resisting arrest by force; one count of unlawful contact in breach of a court order, dismissed by the prosecutor",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02459CR",
+        "defendant": "Baillargeon Jr, Francis Valma",
+        "charges": "Two counts of unlawful contact in breach of a court order - Class A misdemeanors, both recorded domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02458CR",
+        "defendant": "Frank, Marcus Hamel Jerry",
+        "charges": "Disorderly conduct by loud noise; violating conditions of release on a misdemeanor - both Class B misdemeanors",
+        "felony": false
+      },
+      {
         "case": "4FA-26-02451CR",
         "defendant": "Mcgill, Tracy Jon",
-        "charges": "Sexual assault in the third degree - Class C felony; terroristic threatening in the second degree - Class C felony; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. Seven counts in all.",
+        "charges": "Sexual assault in the third degree - Class C felony; terroristic threatening in the second degree - Class C felony; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. Seven counts in all",
         "felony": true
       }
     ]
@@ -176,10 +317,55 @@
       "case": "4FA-26-02451CR",
       "defendant": "Mcgill, Tracy Jon",
       "level": "Class C felony",
-      "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree",
+      "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. All seven counts are now recorded in the court's case database",
       "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
       "judge": "Not assigned",
       "last_docket": "2026-12-12"
+    },
+    {
+      "case": "4FA-26-02457CR",
+      "defendant": "Custer, Angeline Bessie",
+      "level": "Class C felony",
+      "charges": "Driving under the influence with two or more prior convictions; driving with a license revoked for a criminal offense",
+      "next": "Preliminary hearings Dec. 23 and Dec. 31, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02460CR",
+      "defendant": "Baillargeon Jr, Francis Valma",
+      "level": "Class C felony",
+      "charges": "Misconduct involving a controlled substance in the fourth degree on a prior conviction; two counts of assault in the fourth degree; resisting arrest by force; one count of unlawful contact in breach of a court order, dismissed by the prosecutor",
+      "next": "Pre-trial conference Feb. 11, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02459CR",
+      "defendant": "Baillargeon Jr, Francis Valma",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of unlawful contact in breach of a court order - both recorded domestic violence related",
+      "next": "Pre-trial conference Feb. 11, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02458CR",
+      "defendant": "Frank, Marcus Hamel Jerry",
+      "level": "Class B misdemeanor",
+      "charges": "Disorderly conduct by loud noise; violating conditions of release on a misdemeanor",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02456CR",
+      "defendant": "Noratuk, Tamara",
+      "level": "Not recorded",
+      "charges": "No charge is recorded: the charge line reads that a charging document is pending or not filed",
+      "next": "None calendared",
+      "judge": "Seekins, Ben A",
+      "last_docket": null
     },
     {
       "case": "4FA-26-02452CR",
