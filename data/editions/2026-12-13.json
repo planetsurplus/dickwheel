@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "compiled": "17:18 AKST",
   "window": "Dec. 10-13, 2026",
-  "summary": "A Fairbanks woman is charged with felony driving under the influence, a Class C felony, after a traffic stop early Sunday that troopers say produced a breath alcohol reading of 0.130. A North Pole man is charged on two files after troopers say he returned to a residence against his conditions of release and assaulted two troopers during the arrest. The Fairbanks court opened seven criminal files on Sunday, including files behind two Saturday night trooper arrests reported earlier in the day as having none. Two people were issued summonses for criminal trespass over a Dec. 8 report at a Fairbanks hotel. Troopers also responded to a North Pole residence early Sunday for a report of a death in which they say foul play is not suspected. The Alaska Court System's weekly charges report covers Dec. 6 to Dec. 12 and its own counts for that window are 39 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy; the seven files opened on Sunday fall outside its window. The court's weekly dispositions report has not been updated since Dec. 7, and the U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "summary": "A Fairbanks woman is charged with felony driving under the influence, a Class C felony, after a traffic stop early Sunday that troopers say produced a breath alcohol reading of 0.130. A North Pole man is charged on two files after troopers say he returned to a residence against his conditions of release and assaulted two troopers during the arrest; the one felony count against him, a drug charge, was dismissed by the prosecutor on the day the file was opened. The Fairbanks court opened seven criminal files on Sunday, including files behind two Saturday night trooper arrests reported earlier in the day as having none. Two people were issued summonses for criminal trespass over a Dec. 8 report at a Fairbanks hotel. Troopers also responded to a North Pole residence early Sunday for a report of a death in which they say foul play is not suspected. The Alaska Court System's weekly charges report covers Dec. 6 to Dec. 12 and its own counts for that window are 39 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy; the seven files opened on Sunday fall outside its window. The court's weekly dispositions report has not been updated since Dec. 7, and the U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
     {
@@ -39,16 +39,16 @@
       "place": "North Pole",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "felony",
+      "severity": "misdemeanor",
       "cases": [
         "4FA-26-02459CR",
         "4FA-26-02460CR"
       ],
       "title": "Assault and drug charges: Francis Valma Baillargeon Jr",
       "body": [
-        "Francis Valma Baillargeon Jr is charged on two files. One carries two counts of assault in the fourth degree - recklessly injuring someone - and one count of resisting arrest by force, all Class A misdemeanors, together with misconduct involving a controlled substance in the fourth degree on a prior conviction, a Class C felony punishable by up to five years. The other carries two counts of unlawful contact in breach of a court order, both Class A misdemeanors and both recorded domestic violence related. North Pole, Dec. 12 and Dec. 13; Alaska State Troopers.",
-        "Troopers say he returned to a residence on Harley Trail against his court-ordered conditions of release, and that when they tried to take him into custody he resisted and assaulted two troopers by biting, striking and kicking them. The release announcing the arrest names the controlled-substance offense as the third degree; the charging document records the fourth.",
-        "Cases 4FA-26-02459CR and 4FA-26-02460CR. Both were arraigned Dec. 13. One count of unlawful contact was dismissed by the prosecutor the same day. A pre-trial conference is set for Feb. 11, 2027."
+        "Francis Valma Baillargeon Jr is charged on two files. One carries two counts of assault in the fourth degree - recklessly injuring someone - one count of resisting arrest by force, and one count of unlawful contact in breach of a court order, all Class A misdemeanors; a Class C felony count of misconduct involving a controlled substance in the fourth degree was dismissed by the prosecutor on the day the file was opened. The other carries two counts of unlawful contact in breach of a court order, both Class A misdemeanors and both recorded domestic violence related. North Pole, Dec. 12 and Dec. 13; Alaska State Troopers.",
+        "Troopers say he returned to a residence on Harley Trail against his court-ordered conditions of release, and that when they tried to take him into custody he resisted and assaulted two troopers by biting, striking and kicking them. The release announcing the arrest names the controlled-substance offense as the third degree; the charging document recorded the fourth, and that count was dismissed.",
+        "Cases 4FA-26-02459CR and 4FA-26-02460CR. Both were arraigned Dec. 13. A pre-trial conference is set for Feb. 11, 2027 and a trial week for Feb. 22, 2027."
       ],
       "sources": [
         {
@@ -226,8 +226,8 @@
       {
         "case": "4FA-26-02460CR",
         "defendant": "Baillargeon Jr, Francis Valma",
-        "charges": "Misconduct involving a controlled substance in the fourth degree on a prior conviction - Class C felony; two counts of assault in the fourth degree; resisting arrest by force; one count of unlawful contact in breach of a court order, dismissed by the prosecutor",
-        "felony": true
+        "charges": "Two counts of assault in the fourth degree; resisting arrest by force; unlawful contact in breach of a court order - all Class A misdemeanors. A Class C felony count of misconduct involving a controlled substance in the fourth degree was dismissed by the prosecutor on Dec. 13",
+        "felony": false
       },
       {
         "case": "4FA-26-02459CR",
@@ -317,7 +317,7 @@
       "case": "4FA-26-02451CR",
       "defendant": "Mcgill, Tracy Jon",
       "level": "Class C felony",
-      "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. All seven counts are now recorded in the court's case database",
+      "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. Seven counts in all",
       "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
       "judge": "Not assigned",
       "last_docket": "2026-12-12"
@@ -334,9 +334,9 @@
     {
       "case": "4FA-26-02460CR",
       "defendant": "Baillargeon Jr, Francis Valma",
-      "level": "Class C felony",
-      "charges": "Misconduct involving a controlled substance in the fourth degree on a prior conviction; two counts of assault in the fourth degree; resisting arrest by force; one count of unlawful contact in breach of a court order, dismissed by the prosecutor",
-      "next": "Pre-trial conference Feb. 11, 2027",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of assault in the fourth degree; resisting arrest by force; unlawful contact in breach of a court order, recorded domestic violence related. A Class C felony count of misconduct involving a controlled substance in the fourth degree was dismissed by the prosecutor on Dec. 13",
+      "next": "Pre-trial conference Feb. 11, 2027; trial week Feb. 22, 2027",
       "judge": "Christian, Matthew C",
       "last_docket": "2026-12-13"
     },
@@ -426,7 +426,7 @@
       "defendant": "Clarke, Brenden James",
       "level": "Fugitive from justice complaint",
       "charges": "Fugitive from justice; a Governor's Warrant of Arrest is recorded on the file",
-      "next": "None calendared; the Dec. 15 hearing is vacated and the Dec. 17 hearing is recorded as calendared in error",
+      "next": "None calendared",
       "judge": "Seekins, Ben A",
       "last_docket": "2026-11-24"
     },
