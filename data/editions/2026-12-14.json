@@ -1,10 +1,84 @@
 {
   "date": "2026-12-14",
-  "compiled": "05:05 AKST",
+  "compiled": "17:20 AKST",
   "window": "Dec. 8-14, 2026",
-  "summary": "The Alaska Court System's weekly dispositions report, updated early on Dec. 14, records 17 criminal cases closed in the Interior courts between Dec. 8 and Dec. 11. Two ended in conviction: a Fairbanks man pleaded guilty to a felony assault committed in July 2023, and another man was convicted of criminal trespass. Fourteen ended with every charge dismissed or with no charging document ever filed, and one driving charge was dismissed by the court on speedy-trial grounds. Earlier, a felony drug charge against a North Pole man was dismissed by the prosecutor on Dec. 13, the day the case was opened, leaving four misdemeanor counts, and a Fairbanks man was arrested on a misdemeanor assault charge on College Road on Sunday evening. Neither the Alaska State Troopers' daily dispatch nor the Fairbanks Police daily bulletin had posted anything for Monday by 5 a.m. The weekly charges report covers Dec. 7 to Dec. 13 and its own counts for that window are 42 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "summary": "A Fairbanks man arrested on College Road on Sunday evening was charged on Monday with misdemeanor assault, on a count the court records as domestic violence related. Five criminal cases were opened at the Fairbanks court during Monday, among them a felony drink-driving charge carrying a count of circumventing an ignition interlock, and a misdemeanor domestic violence assault charge over an offense at North Pole on Dec. 12. Earlier, the Alaska Court System's weekly dispositions report, updated early on Dec. 14, recorded 17 criminal cases closed in the Interior courts between Dec. 8 and Dec. 11: two ended in conviction, 14 ended with every charge dismissed or with no charging document ever filed, and one driving charge was dismissed by the court on speedy-trial grounds. A felony drug charge against a North Pole man was dismissed by the prosecutor on Dec. 13, the day that case was opened, leaving four misdemeanor counts. Alaska State Troopers reported two Fairbanks matters on Monday, neither of them a crime: a death investigation determined to be from natural causes and a two-vehicle collision in which no one was hurt. The weekly charges report covers Dec. 7 to Dec. 13 and its own counts for that window are 42 cases filed at Fairbanks, one at Nenana and two at Delta Junction, with no section printed for Healy; cases filed on Dec. 14 fall outside that window. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "assault-charge-college-road-sikvayugak",
+      "date": "2026-12-14",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02463CR",
+        "26003776"
+      ],
+      "title": "Assault charge: Terry Osisana Sikvayugak",
+      "body": [
+        "Terry Osisana Sikvayugak, 59, is charged with assault in the fourth degree - recklessly injuring another person - a Class A misdemeanor. The court record marks the count as domestic violence related. 100 block of College Road, Fairbanks, Dec. 13 at 7:59 p.m.; Fairbanks Police.",
+        "The charging document was filed on Dec. 14 and he was arraigned that afternoon, when the court appointed counsel and set conditions of release.",
+        "Case 4FA-26-02463CR, police case 26003776. A pre-trial conference is set for Jan. 28, 2027 and a trial week for Feb. 8, 2027, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 13",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "felony-dui-meschen",
+      "date": "2026-12-14",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02465CR"
+      ],
+      "title": "Felony drink-driving charge: Joseph Curtus Meschen",
+      "body": [
+        "Joseph Curtus Meschen is charged with driving under the influence with two or more prior convictions - a Class C felony, punishable by up to five years. He is also charged with tampering with or circumventing an ignition interlock device, a Class A misdemeanor, and with driving in violation of a license limitation, which is recorded as a non-criminal infraction.",
+        "The offense date on all three counts is Dec. 13, at Fairbanks. The charging document was filed on Dec. 14.",
+        "Case 4FA-26-02465CR. An arraignment set for Dec. 14 was reset, and preliminary hearings stand for Dec. 24 and Jan. 5, 2027, before Judge Thomas I. Temple."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charge-warner",
+      "date": "2026-12-14",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02464CR"
+      ],
+      "title": "Assault charge: Paula Agatha Warner",
+      "body": [
+        "Paula Agatha Warner is charged with assault in the fourth degree - recklessly injuring another person - a Class A misdemeanor. The court record marks the count as domestic violence related. The offense location is North Pole and the offense date Dec. 12.",
+        "The charging document was filed on Dec. 14 and she was arraigned that afternoon, when the court appointed counsel and set conditions of release.",
+        "Case 4FA-26-02464CR. A pre-trial conference is set for Feb. 11, 2027 and a trial week for Feb. 22, 2027, before Judge Matthew C. Christian."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "felony-assault-conviction-john",
       "date": "2026-12-09",
@@ -141,33 +215,6 @@
           "url": "https://dailydispatch.dps.alaska.gov/"
         }
       ]
-    },
-    {
-      "id": "assault-arrest-college-road",
-      "date": "2026-12-13",
-      "time": "19:59",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "violent",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003776"
-      ],
-      "title": "Assault arrest: Terry Osisana Sikvayugak",
-      "body": [
-        "Terry Osisana Sikvayugak, 59, was arrested on a charge of assault in the fourth degree - recklessly injuring someone - recorded by police as a misdemeanor. 100 block of College Road, Fairbanks, Dec. 13 at 7:59 p.m.; Fairbanks Police.",
-        "Police case 26003776. No court file has been opened on the charge."
-      ],
-      "sources": [
-        {
-          "label": "Fairbanks Police daily bulletin, Dec. 13",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        },
-        {
-          "label": "Alaska CourtView",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
     }
   ],
   "filings": {
@@ -190,7 +237,26 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02463CR",
+        "defendant": "Sikvayugak, Terry Osisana",
+        "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02464CR",
+        "defendant": "Warner, Paula Agatha",
+        "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02465CR",
+        "defendant": "Meschen, Joseph Curtus",
+        "charges": "Driving under the influence with two or more prior convictions; tampering with or circumventing an ignition interlock device; driving in violation of a license limitation",
+        "felony": true
+      }
+    ]
   },
   "open_cases": [
     {
@@ -273,6 +339,33 @@
       "next": "Preliminary hearings Dec. 23 and Dec. 31, 2026",
       "judge": "Temple, Thomas I",
       "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02465CR",
+      "defendant": "Meschen, Joseph Curtus",
+      "level": "Class C felony",
+      "charges": "Driving under the influence with two or more prior convictions; tampering with or circumventing an ignition interlock device; driving in violation of a license limitation, recorded as a non-criminal infraction",
+      "next": "Preliminary hearings Dec. 24, 2026 and Jan. 5, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02463CR",
+      "defendant": "Sikvayugak, Terry Osisana",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02464CR",
+      "defendant": "Warner, Paula Agatha",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole",
+      "next": "Pre-trial conference Feb. 11, 2027; trial week Feb. 22, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-14"
     },
     {
       "case": "4FA-26-02460CR",
