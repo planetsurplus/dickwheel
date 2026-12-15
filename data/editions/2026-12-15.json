@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "compiled": "03:57 AKST",
+  "compiled": "05:04 AKST",
   "window": "Dec. 8-14, 2026",
-  "summary": "Alaska State Troopers reported a domestic violence arrest in Fairbanks late on Dec. 14, classified as assault in the third degree, with the man remanded to the Fairbanks Correctional Center pending charges; no court case has been opened on it. Fairbanks Police reported one arrest for the same day, for criminal trespass. A Nenana man has been charged over a collision with a big game animal on Dec. 10 that was not reported to the state. Six felony cases, five of them over the Nov. 21 shootings from a vehicle and one over a Dec. 2 armed robbery, are set for a Superior Court arraignment in Fairbanks on Dec. 16. The Alaska Court System's weekly charges report now covers Dec. 8 to Dec. 14, and its own counts for that window are 45 cases filed at Fairbanks, two at Nenana and one at Delta Junction, with no section printed for Healy. That report now lists a second Nenana case filed on Dec. 13 that did not appear in the version covering Dec. 7 to Dec. 13, so the earlier counts published here for that window understated the Nenana total by one. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "summary": "Alaska State Troopers reported a domestic violence arrest in Fairbanks late on Dec. 14, recorded as assault in the third degree, with the man remanded to the Fairbanks Correctional Center pending charges; no court case has been opened on it. Troopers also reported a second domestic assault in Fairbanks the same night, on which no one was arrested: the District Attorney's Office authorized a non-arrest and charges were forwarded for review. Fairbanks Police reported one arrest for Dec. 14, for criminal trespass. A driver has been charged over a collision with a moose on the Parks Highway near Nenana on Dec. 10 that was not reported to law enforcement. Six felony cases, five of them over the Nov. 21 shootings from a vehicle and one over a Dec. 2 armed robbery, are set for a Superior Court arraignment in Fairbanks on Dec. 16. The Alaska Court System's weekly charges report now covers Dec. 8 to Dec. 14, and its own counts for that window are 45 cases filed at Fairbanks, two at Nenana and one at Delta Junction, with no section printed for Healy. That report now lists a second Nenana case filed on Dec. 13 that did not appear in the version covering Dec. 7 to Dec. 13, so the earlier counts published here for that window understated the Nenana total by one. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
     {
@@ -17,10 +17,9 @@
       ],
       "title": "Domestic violence arrest in Fairbanks",
       "body": [
-        "A man was arrested in Fairbanks on Dec. 14 after what Alaska State Troopers describe as a domestic violence incident. Troopers say they developed probable cause for multiple domestic violence-related offenses during the investigation, and that he was remanded to the Fairbanks Correctional Center pending charges.",
-        "The trooper release classifies the matter as assault in the third degree, which covers recklessly causing injury or placing another person in fear of injury. Assault in the third degree is a Class C felony, punishable under Alaska law by up to five years.",
-        "The release gives only the surname Sundgren, with no first name, age or location beyond the city. No charging document has been filed and no court case has been opened. He is arrested, not charged and not convicted.",
-        "Trooper case AK26122279."
+        "A man was arrested in Fairbanks on Dec. 14 on an offense troopers record as assault in the third degree, which covers recklessly causing injury or placing another person in fear of injury. Assault in the third degree is a Class C felony under Alaska law, punishable by up to five years.",
+        "Alaska State Troopers say they responded to a domestic violence incident, that they developed probable cause for multiple domestic violence-related offenses during the investigation, and that he was remanded to the Fairbanks Correctional Center pending charges.",
+        "The release gives only the surname Sundgren, with no first name, age or location beyond the city. No charging document has been filed and no court case has been opened, so no charge class comes from a court record. Trooper case AK26122279."
       ],
       "sources": [
         {
@@ -30,6 +29,30 @@
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "delayed-dv-report-fairbanks-dec14",
+      "date": "2026-12-14",
+      "time": "22:55",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26122310"
+      ],
+      "title": "Domestic assault reported in Fairbanks; no arrest made",
+      "body": [
+        "Alaska State Troopers say they responded to a residence in Fairbanks at about 10:55 p.m. on Dec. 14 for a report of a delayed domestic assault. No one was arrested.",
+        "Troopers say the parties gave conflicting accounts and there were no independent witnesses, that the District Attorney's Office was notified and authorized a non-arrest, and that charges were forwarded to that office.",
+        "No one has been named, arrested or charged, and no court case has been opened. Trooper case AK26122310."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 15",
+          "url": "https://dailydispatch.dps.alaska.gov/"
         }
       ]
     },
@@ -48,7 +71,7 @@
       "body": [
         "Samuel Martese-Tutton Harris, 43, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully on another person's premises. It is recorded by police as a misdemeanor.",
         "500 block of Second Avenue, Fairbanks, Dec. 14 at 8:52 a.m.; Fairbanks Police. Police case 26003777.",
-        "No court case has been opened on the arrest. He is arrested, not convicted."
+        "No court case has been opened on the arrest."
       ],
       "sources": [
         {
@@ -65,19 +88,23 @@
       "id": "accident-notice-charges-cushingham",
       "date": "2026-12-13",
       "place": "Nenana",
-      "agency": "Alaska Court System",
+      "agency": "Alaska State Troopers",
       "category": "other",
       "severity": "misdemeanor",
       "cases": [
         "4NE-26-00116CR"
       ],
-      "title": "Unreported collision charges: Francis Jerome Cushingham III",
+      "title": "Unreported moose collision charges: Francis Jerome Cushingham III",
       "body": [
-        "Francis Jerome Cushingham III is charged with failing to give immediate notice of an accident, a misdemeanor the court records without a class, and with failing to notify the state that a big game animal had been killed or injured by a vehicle, a Class A misdemeanor.",
-        "The offense location is Nenana and the offense date Dec. 10. The charging document was filed on Dec. 13.",
-        "Case 4NE-26-00116CR. The next hearing stands for Dec. 21, before Judge Raechyl D. Huisingh. He is charged, not convicted."
+        "Francis Jerome Cushingham III, 67, is charged with failing to give immediate notice of an accident, a misdemeanor the court records without a class, and with failing to notify the state that a big game animal had been killed or injured by a vehicle, a Class A misdemeanor.",
+        "Troopers say a moose was reported struck at Mile 294 of the Parks Highway at about 8:01 p.m. on Dec. 10, that they found a full-grown moose dead among vehicle parts, and that they located the vehicle involved, a semi-truck with severe damage. They say the driver hit the moose and failed to report it, and that he was issued a misdemeanor summons. The truck was towed and the moose was salvaged by a charity.",
+        "Offense location Nenana, Dec. 10; Alaska State Troopers. The charging document was filed on Dec. 13. Case 4NE-26-00116CR; next hearing Dec. 21 before Judge Raechyl D. Huisingh. Trooper case AK26121178."
       ],
       "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 11",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        },
         {
           "label": "Alaska Court System, criminal charges filed",
           "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
@@ -107,7 +134,7 @@
       "body": [
         "Six felony cases stand together on a Superior Court arraignment in Fairbanks on Dec. 16: the five brought over the shootings from a vehicle on Nov. 21, and the armed robbery case arising from a Dec. 2 incident. All six are before Judge Brent E. Bennett.",
         "The Nov. 21 cases carry counts of misconduct involving weapons in the first degree for firing a gun from a vehicle, a Class A felony punishable by up to 20 years, along with assault and criminal mischief counts. The robbery case carries an indicted count of robbery in the first degree while armed with a deadly weapon, also a Class A felony.",
-        "Four of the Nov. 21 defendants were under 18 on the offense date and are not named. Everyone charged in these cases is charged, not convicted."
+        "Four of the Nov. 21 defendants were under 18 on the offense date and are not named."
       ],
       "sources": [
         {
