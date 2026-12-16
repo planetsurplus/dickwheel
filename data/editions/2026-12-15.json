@@ -1,31 +1,128 @@
 {
   "date": "2026-12-15",
-  "compiled": "05:04 AKST",
+  "compiled": "17:19 AKST",
   "window": "Dec. 8-14, 2026",
-  "summary": "Alaska State Troopers reported a domestic violence arrest in Fairbanks late on Dec. 14, recorded as assault in the third degree, with the man remanded to the Fairbanks Correctional Center pending charges; no court case has been opened on it. Troopers also reported a second domestic assault in Fairbanks the same night, on which no one was arrested: the District Attorney's Office authorized a non-arrest and charges were forwarded for review. Fairbanks Police reported one arrest for Dec. 14, for criminal trespass. A driver has been charged over a collision with a moose on the Parks Highway near Nenana on Dec. 10 that was not reported to law enforcement. Six felony cases, five of them over the Nov. 21 shootings from a vehicle and one over a Dec. 2 armed robbery, are set for a Superior Court arraignment in Fairbanks on Dec. 16. The Alaska Court System's weekly charges report now covers Dec. 8 to Dec. 14, and its own counts for that window are 45 cases filed at Fairbanks, two at Nenana and one at Delta Junction, with no section printed for Healy. That report now lists a second Nenana case filed on Dec. 13 that did not appear in the version covering Dec. 7 to Dec. 13, so the earlier counts published here for that window understated the Nenana total by one. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "summary": "A man arrested in North Pole on Dec. 14 after what troopers describe as a domestic violence incident has been charged with two counts of assault in the fourth degree and one count of criminal mischief, all recorded as domestic violence related and all misdemeanors. A criminal trespass arrest made by Fairbanks Police on Dec. 14 has also been charged. Three further Fairbanks cases were filed: two over a Nov. 20 incident, one of which drew an arrest warrant on Dec. 15, and one over vehicle insurance and registration offenses at Ester. Troopers also reported a second domestic assault in Fairbanks on the night of Dec. 14 on which no one was arrested: the District Attorney's Office authorized a non-arrest and charges were forwarded for review. A driver has been charged over a collision with a moose on the Parks Highway near Nenana on Dec. 10 that was not reported to law enforcement. Six felony cases, five of them over the Nov. 21 shootings from a vehicle and one over a Dec. 2 armed robbery, are set for a Superior Court arraignment in Fairbanks on Dec. 16; three of them were moved on Dec. 15 from the afternoon session to 11 a.m. Fairbanks Police reported no events for Dec. 15. The Alaska Court System's weekly charges report covers Dec. 8 to Dec. 14, and its own counts for that window are 45 cases filed at Fairbanks, two at Nenana and one at Delta Junction, with no section printed for Healy; the Fairbanks court has since been found to have filed at least three more cases dated within that window than the report lists. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
   "commentary": null,
   "entries": [
     {
-      "id": "dv-arrest-fairbanks-dec14",
+      "id": "dv-charges-sundgren-dec15",
       "date": "2026-12-14",
-      "place": "Fairbanks",
+      "place": "North Pole",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "felony",
+      "severity": "misdemeanor",
       "cases": [
-        "AK26122279"
+        "4FA-26-02468CR"
       ],
-      "title": "Domestic violence arrest in Fairbanks",
+      "title": "Domestic violence assault charges: Clinton Ashcraft Sundgren",
       "body": [
-        "A man was arrested in Fairbanks on Dec. 14 on an offense troopers record as assault in the third degree, which covers recklessly causing injury or placing another person in fear of injury. Assault in the third degree is a Class C felony under Alaska law, punishable by up to five years.",
-        "Alaska State Troopers say they responded to a domestic violence incident, that they developed probable cause for multiple domestic violence-related offenses during the investigation, and that he was remanded to the Fairbanks Correctional Center pending charges.",
-        "The release gives only the surname Sundgren, with no first name, age or location beyond the city. No charging document has been filed and no court case has been opened, so no charge class comes from a court record. Trooper case AK26122279."
+        "Clinton Ashcraft Sundgren is charged with two counts of assault in the fourth degree - recklessly injuring another person - and one count of criminal mischief in the fifth degree, tampering with another person's property. All three counts are recorded by the court as domestic violence related. The assault counts are Class A misdemeanors and the criminal mischief count is a Class B misdemeanor.",
+        "North Pole, Dec. 14; Alaska State Troopers. Troopers say they responded to a domestic violence incident, that they developed probable cause during the investigation for multiple domestic violence-related offenses, and that he was arrested and remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02468CR. He was arraigned on Dec. 15, and a pre-trial conference is set for Jan. 28, 2027."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 14",
           "url": "https://dailydispatch.dps.alaska.gov/"
         },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-harris",
+      "date": "2026-12-14",
+      "time": "08:52",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02466CR"
+      ],
+      "title": "Criminal trespass charge: Samuel Martese-Tutton Harris",
+      "body": [
+        "Samuel Martese-Tutton Harris, 43, is charged with criminal trespass in the second degree - entering or remaining unlawfully on another person's premises - a Class B misdemeanor.",
+        "500 block of Second Avenue, Fairbanks, Dec. 14 at 8:52 a.m.; Fairbanks Police.",
+        "Case 4FA-26-02466CR; arraignment Dec. 16."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 14",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-charges-warrant-fields",
+      "date": "2026-11-20",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02469CR"
+      ],
+      "title": "Domestic violence assault charges and arrest warrant: Terrance Dean Fields",
+      "body": [
+        "Terrance Dean Fields is charged with assault in the fourth degree - recklessly injuring another person - and with interfering with a report of a domestic violence crime, both Class A misdemeanors and both recorded by the court as domestic violence related. He is also charged with theft in the fourth degree, property worth less than $250, a Class B misdemeanor.",
+        "Fairbanks, Nov. 20. The charging document was filed on Dec. 14.",
+        "Case 4FA-26-02469CR. The court issued an arrest warrant on Dec. 15 with bail set at $500, endorsed that he may not be released until seen by a judge. No hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-charge-ely",
+      "date": "2026-11-20",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02470CR"
+      ],
+      "title": "Assault charge: Nicholas Gerard Ely",
+      "body": [
+        "Nicholas Gerard Ely is charged with assault in the fourth degree - placing another person in fear of injury - a Class A misdemeanor. The count is not recorded as domestic violence related.",
+        "Fairbanks, Nov. 20. The charging document was filed on Dec. 14 with a summons requested.",
+        "Case 4FA-26-02470CR. No hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "insurance-charges-fricken",
+      "date": "2026-12-14",
+      "place": "Ester",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02467CR"
+      ],
+      "title": "Vehicle insurance and title charges: Lee Andrew Fricken",
+      "body": [
+        "Lee Andrew Fricken is charged with driving without motor vehicle liability insurance and with failing, as a new owner, to secure a transfer of registration or title. The court records both as misdemeanors without a class.",
+        "Ester, Dec. 14.",
+        "Case 4FA-26-02467CR. He was arraigned on Dec. 15, and a pre-trial conference is set for Jan. 28, 2027."
+      ],
+      "sources": [
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
@@ -57,34 +154,6 @@
       ]
     },
     {
-      "id": "trespass-arrest-harris",
-      "date": "2026-12-14",
-      "time": "08:52",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "property",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003777"
-      ],
-      "title": "Criminal trespass arrest: Samuel Martese-Tutton Harris",
-      "body": [
-        "Samuel Martese-Tutton Harris, 43, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully on another person's premises. It is recorded by police as a misdemeanor.",
-        "500 block of Second Avenue, Fairbanks, Dec. 14 at 8:52 a.m.; Fairbanks Police. Police case 26003777.",
-        "No court case has been opened on the arrest."
-      ],
-      "sources": [
-        {
-          "label": "Fairbanks Police daily bulletin, Dec. 14",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        },
-        {
-          "label": "Alaska CourtView",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
       "id": "accident-notice-charges-cushingham",
       "date": "2026-12-13",
       "place": "Nenana",
@@ -98,7 +167,7 @@
       "body": [
         "Francis Jerome Cushingham III, 67, is charged with failing to give immediate notice of an accident, a misdemeanor the court records without a class, and with failing to notify the state that a big game animal had been killed or injured by a vehicle, a Class A misdemeanor.",
         "Troopers say a moose was reported struck at Mile 294 of the Parks Highway at about 8:01 p.m. on Dec. 10, that they found a full-grown moose dead among vehicle parts, and that they located the vehicle involved, a semi-truck with severe damage. They say the driver hit the moose and failed to report it, and that he was issued a misdemeanor summons. The truck was towed and the moose was salvaged by a charity.",
-        "Offense location Nenana, Dec. 10; Alaska State Troopers. The charging document was filed on Dec. 13. Case 4NE-26-00116CR; next hearing Dec. 21 before Judge Raechyl D. Huisingh. Trooper case AK26121178."
+        "Offense location Nenana, Dec. 10; Alaska State Troopers. The charging document was filed on Dec. 13. Case 4NE-26-00116CR; next hearing Dec. 21 before Judge Raechyl D. Huisingh."
       ],
       "sources": [
         {
@@ -130,9 +199,10 @@
         "4FA-26-02190CR",
         "4FA-26-02402CR"
       ],
-      "title": "Six felony cases set for Superior Court arraignment on Dec. 16",
+      "title": "Six felony cases set for Superior Court arraignment on Dec. 16, three of them moved to the morning",
       "body": [
         "Six felony cases stand together on a Superior Court arraignment in Fairbanks on Dec. 16: the five brought over the shootings from a vehicle on Nov. 21, and the armed robbery case arising from a Dec. 2 incident. All six are before Judge Brent E. Bennett.",
+        "On Dec. 15 the court rescheduled the hearing on three of the five Nov. 21 cases, 4FA-26-02358CR, 4FA-26-02397CR and 4FA-26-02402CR, from 1:30 p.m. to 11 a.m. on the same day. The other three remain set for 1:30 p.m. No charge was added or amended on any of the six, no plea has been entered, and no bail was changed.",
         "The Nov. 21 cases carry counts of misconduct involving weapons in the first degree for firing a gun from a vehicle, a Class A felony punishable by up to 20 years, along with assault and criminal mischief counts. The robbery case carries an indicted count of robbery in the first degree while armed with a deadly weapon, also a Class A felony.",
         "Four of the Nov. 21 defendants were under 18 on the offense date and are not named."
       ],
@@ -166,6 +236,36 @@
     ],
     "new": [
       {
+        "case": "4FA-26-02466CR",
+        "defendant": "Harris, Samuel Martese-tutton",
+        "charges": "Criminal trespass in the second degree, entering or remaining unlawfully upon premises",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02467CR",
+        "defendant": "Fricken, Lee Andrew",
+        "charges": "No motor vehicle liability insurance; new owner failing to secure a transfer of registration or title",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02468CR",
+        "defendant": "Sundgren, Clinton Ashcraft",
+        "charges": "Two counts of assault in the fourth degree; criminal mischief in the fifth degree - all three recorded domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02469CR",
+        "defendant": "Fields, Terrance Dean",
+        "charges": "Assault in the fourth degree; interfering with a report of a domestic violence crime; theft in the fourth degree",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02470CR",
+        "defendant": "Ely, Nicholas Gerard",
+        "charges": "Assault in the fourth degree, placing another person in fear of injury",
+        "felony": false
+      },
+      {
         "case": "4NE-26-00116CR",
         "defendant": "Cushingham III, Francis Jerome",
         "charges": "Failing to give immediate notice of an accident; failing to notify the state that a big game animal was killed or injured by a vehicle",
@@ -188,16 +288,16 @@
       "defendant": "Keith, Miles Anthony",
       "level": "Class A felony",
       "charges": "Ten indicted counts over the Nov. 21 shootings from a vehicle, including two Class A felony weapons counts",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-10"
+      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-02356CR",
       "defendant": "Not named - juvenile on the offense date",
       "level": "Class A felony",
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-09"
     },
@@ -206,34 +306,34 @@
       "defendant": "Not named - juvenile on the offense date",
       "level": "Class A felony",
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-09"
+      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-02397CR",
       "defendant": "Not named - juvenile on the offense date",
       "level": "Class A felony",
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-10"
+      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-02402CR",
       "defendant": "Not named - juvenile on the offense date",
       "level": "Class A felony",
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; eight counts in all",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-09"
+      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-02393CR",
       "defendant": "Not named",
       "level": "Class A felony",
       "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree. Four indicted counts over a Dec. 2 robbery",
-      "next": "Superior Court arraignment Dec. 16, 2026",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-10"
     },
@@ -244,7 +344,7 @@
       "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. Seven counts in all",
       "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
       "judge": "Not assigned",
-      "last_docket": "2026-12-12"
+      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-02457CR",
@@ -262,6 +362,51 @@
       "charges": "Driving under the influence with two or more prior convictions; tampering with or circumventing an ignition interlock device; driving in violation of a license limitation, recorded as a non-criminal infraction",
       "next": "Preliminary hearings Dec. 24, 2026 and Jan. 5, 2027",
       "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02468CR",
+      "defendant": "Sundgren, Clinton Ashcraft",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of assault in the fourth degree, recklessly injuring another person; criminal mischief in the fifth degree. All three recorded domestic violence related. Offense location North Pole",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02466CR",
+      "defendant": "Harris, Samuel Martese-tutton",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree, entering or remaining unlawfully upon premises",
+      "next": "Arraignment Dec. 16, 2026",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02467CR",
+      "defendant": "Fricken, Lee Andrew",
+      "level": "Misdemeanor, not classified",
+      "charges": "No motor vehicle liability insurance; new owner failing to secure a transfer of registration or title. Offense location Ester",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02469CR",
+      "defendant": "Fields, Terrance Dean",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree; interfering with a report of a domestic violence crime - both recorded domestic violence related; theft in the fourth degree. A warrant has issued, bail $500",
+      "next": "None calendared; a warrant has issued",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02470CR",
+      "defendant": "Ely, Nicholas Gerard",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, placing another person in fear of injury. A summons has been requested",
+      "next": "None calendared",
+      "judge": "Christian, Matthew C",
       "last_docket": "2026-12-14"
     },
     {
