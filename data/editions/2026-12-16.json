@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-16",
+  "compiled": "03:38 AKST",
+  "window": "Dec. 9-15, 2026",
+  "summary": "Six felony cases, five of them over the shootings from a vehicle on Nov. 21 and one over a Dec. 2 armed robbery, are due for a Superior Court arraignment in Fairbanks today; three are set for 11 a.m. and three for 1:30 p.m. A fugitive from justice case that had been open in Fairbanks since October was dismissed by the prosecution on Dec. 15 and closed. Alaska State Troopers have reported a coordinated search near Tanana Lakes in Fairbanks on Dec. 12 in which no new investigative leads were found. The Alaska Court System's weekly charges report now covers Dec. 9 to Dec. 15, and its own counts for that window are 47 cases filed at Fairbanks, two at Nenana and one at Delta Junction, with no section printed for Healy; every case in it has already been reported here. Fairbanks Police reported no events for Dec. 15 or for Dec. 16, and troopers had reported nothing for Dec. 16, at the time of reading. The U.S. Attorney's press index for the District of Alaska could not be read for this edition.",
+  "commentary": null,
+  "entries": [
+    {
+      "id": "nov-21-shootings-arraignment-update-2026-12-16",
+      "date": "2026-12-16",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02356CR",
+        "4FA-26-02358CR",
+        "4FA-26-02393CR",
+        "4FA-26-02397CR",
+        "4FA-26-02190CR",
+        "4FA-26-02402CR"
+      ],
+      "title": "Six felony cases due for Superior Court arraignment in Fairbanks today",
+      "body": [
+        "Six felony cases are set for arraignment in Fairbanks Superior Court today before Judge Brent E. Bennett: the five brought over the shootings from a vehicle on Nov. 21, and the case brought over an armed robbery on Dec. 2. Three are set for 11 a.m. and three for 1:30 p.m., both in Courtroom 402.",
+        "The 11 a.m. cases are 4FA-26-02358CR, 4FA-26-02397CR and 4FA-26-02402CR, which the court moved out of the afternoon session on Dec. 15. The 1:30 p.m. cases are 4FA-26-02356CR, 4FA-26-02190CR and 4FA-26-02393CR.",
+        "The Nov. 21 cases are led by counts of misconduct involving weapons in the first degree - firing a gun from a vehicle - a Class A felony, punishable by up to 20 years, alongside assault and criminal mischief counts. The robbery case carries an indicted count of robbery in the first degree while armed with a deadly weapon, also a Class A felony punishable by up to 20 years.",
+        "No charge has been added or amended on any of the six since Dec. 15, no plea has been entered and no bail has been changed. Four of the Nov. 21 defendants were under 18 on the offense date and are not named. Each case also carries an omnibus hearing on Jan. 28, 2027 and a trial week beginning Feb. 16, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "fugitive-case-dismissed-clarke",
+      "date": "2026-12-15",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-26-01857CR"
+      ],
+      "title": "Fugitive from justice case dismissed: Brenden James Clarke",
+      "body": [
+        "A fugitive from justice case against Brenden James Clarke was dismissed by the prosecution on Dec. 15 and closed the same day. A fugitive from justice complaint is the proceeding an Alaska court uses to hold a person said to be wanted in another state while extradition is decided; it carries no charge class of its own.",
+        "Fairbanks; Alaska Court System. The file recorded a Governor's Warrant of Arrest and a fugitive from justice hearing, the most recent entry before the dismissal being dated Nov. 24. The court record states no reason for the dismissal and says nothing about the matter in the other state.",
+        "Case 4FA-26-01857CR, before Judge Ben A. Seekins. The case status is now closed and no hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "tanana-lakes-search-dec12",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26121685"
+      ],
+      "title": "Troopers report a coordinated search near Tanana Lakes",
+      "body": [
+        "Alaska State Troopers say a coordinated search was carried out in the area of Tanana Lakes in Fairbanks on Dec. 12, beginning at 10 a.m. and ending at 3:30 p.m., and that no new investigative leads were found.",
+        "Troopers describe it as an agency assist involving the trooper aircraft section, two volunteer search organizations and a Tanana Chiefs Conference village public safety officer, and record it as a missing and murdered Indigenous persons investigation. The release refers to a separate trooper incident number for the underlying matter.",
+        "No one is named in the release, no offense is described and no arrest is reported. Trooper case AK26121685, posted on Dec. 15."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 15",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    }
+  ],
+  "filings": {
+    "window": "Dec. 9-15, 2026",
+    "courts": [
+      {
+        "court": "Fairbanks (4FA)",
+        "count": 47
+      },
+      {
+        "court": "Nenana (4NE)",
+        "count": 2
+      },
+      {
+        "court": "Delta Junction (4DJ)",
+        "count": 1
+      },
+      {
+        "court": "Healy (4HE)",
+        "count": 0
+      }
+    ],
+    "new": []
+  },
+  "open_cases": [
+    {
+      "case": "4FA-24-02118CR",
+      "defendant": "Sarten, Cedar Mae",
+      "level": "Unclassified felony",
+      "charges": "Murder in the first degree with intent to cause death; murder in the first degree by repeated physical injury to a child; murder in the second degree by extreme indifference",
+      "next": "Sentencing Jan. 29, 2027",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-08"
+    },
+    {
+      "case": "4FA-26-02190CR",
+      "defendant": "Keith, Miles Anthony",
+      "level": "Class A felony",
+      "charges": "Ten indicted counts over the Nov. 21 shootings from a vehicle, including two Class A felony weapons counts",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02356CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4FA-26-02358CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02397CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02402CR",
+      "defendant": "Not named - juvenile on the offense date",
+      "level": "Class A felony",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; eight counts in all",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 11 a.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02393CR",
+      "defendant": "Golden, Quintin Edward",
+      "level": "Class A felony",
+      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree. Four indicted counts over a Dec. 2 robbery",
+      "next": "Superior Court arraignment Dec. 16, 2026 at 1:30 p.m.",
+      "judge": "Bennett, Brent E",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-02451CR",
+      "defendant": "Mcgill, Tracy Jon",
+      "level": "Class C felony",
+      "charges": "Sexual assault in the third degree; terroristic threatening in the second degree; harassment in the first degree; criminal mischief in the fourth degree; criminal trespass in the second degree; violating conditions of release; attempted burglary in the second degree. Seven counts in all",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02457CR",
+      "defendant": "Custer, Angeline Bessie",
+      "level": "Class C felony",
+      "charges": "Driving under the influence with two or more prior convictions; driving with a license revoked for a criminal offense",
+      "next": "Preliminary hearings Dec. 23 and Dec. 31, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02465CR",
+      "defendant": "Meschen, Joseph Curtus",
+      "level": "Class C felony",
+      "charges": "Driving under the influence with two or more prior convictions; tampering with or circumventing an ignition interlock device; driving in violation of a license limitation, recorded as a non-criminal infraction",
+      "next": "Preliminary hearings Dec. 24, 2026 and Jan. 5, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02468CR",
+      "defendant": "Sundgren, Clinton Ashcraft",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of assault in the fourth degree, recklessly injuring another person; criminal mischief in the fifth degree. All three recorded domestic violence related. Offense location North Pole",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02466CR",
+      "defendant": "Harris, Samuel Martese-tutton",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree, entering or remaining unlawfully upon premises",
+      "next": "Arraignment Dec. 16, 2026 at 1:30 p.m.",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02467CR",
+      "defendant": "Fricken, Lee Andrew",
+      "level": "Misdemeanor, not classified",
+      "charges": "No motor vehicle liability insurance; new owner failing to secure a transfer of registration or title. Offense location Ester",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02469CR",
+      "defendant": "Fields, Terrance Dean",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree; interfering with a report of a domestic violence crime - both recorded domestic violence related; theft in the fourth degree. A warrant has issued, bail $500",
+      "next": "None calendared; a warrant has issued",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02470CR",
+      "defendant": "Ely, Nicholas Gerard",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, placing another person in fear of injury. A summons has been requested",
+      "next": "None calendared",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02463CR",
+      "defendant": "Sikvayugak, Terry Osisana",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related",
+      "next": "Pre-trial conference Jan. 28, 2027; trial week Feb. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02464CR",
+      "defendant": "Warner, Paula Agatha",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole",
+      "next": "Pre-trial conference Feb. 11, 2027; trial week Feb. 22, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-14"
+    },
+    {
+      "case": "4FA-26-02460CR",
+      "defendant": "Baillargeon Jr, Francis Valma",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of assault in the fourth degree; resisting arrest by force; unlawful contact in breach of a court order, recorded domestic violence related. A Class C felony count of misconduct involving a controlled substance in the fourth degree was dismissed by the prosecutor on Dec. 13",
+      "next": "Pre-trial conference Feb. 11, 2027; trial week Feb. 22, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02459CR",
+      "defendant": "Baillargeon Jr, Francis Valma",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of unlawful contact in breach of a court order - both recorded domestic violence related",
+      "next": "Pre-trial conference Feb. 11, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02458CR",
+      "defendant": "Frank, Marcus Hamel Jerry",
+      "level": "Class B misdemeanor",
+      "charges": "Disorderly conduct by loud noise; violating conditions of release on a misdemeanor",
+      "next": "Pre-trial conference Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02456CR",
+      "defendant": "Noratuk, Tamara",
+      "level": "Not recorded",
+      "charges": "No charge is recorded: the charge line reads that a charging document is pending or not filed",
+      "next": "None calendared",
+      "judge": "Seekins, Ben A",
+      "last_docket": null
+    },
+    {
+      "case": "4FA-26-02452CR",
+      "defendant": "Cleveland, Clara Cindy",
+      "level": "Class C felony",
+      "charges": "Assault in the third degree, placing another in fear of injury with a weapon; violating a domestic violence protective order - both recorded domestic violence related",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02450CR",
+      "defendant": "Ozenna, Laura Christina",
+      "level": "Class C felony",
+      "charges": "Three counts of assault in the third degree, placing another in fear of injury with a weapon; reckless driving; driving under the influence",
+      "next": "Preliminary hearings Dec. 22 and Dec. 31, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-02445CR",
+      "defendant": "Knezovich, Sean-Paul Hunter",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree, causing injury with a weapon; assault in the fourth degree - both recorded domestic violence related",
+      "next": "Preliminary hearing Dec. 21, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4FA-26-02430CR",
+      "defendant": "Land, Jr, Neal Wilson",
+      "level": "Class B felony",
+      "charges": "Robbery in the second degree, using force to compel delivery of property; terroristic threatening in the second degree",
+      "next": "None calendared; a warrant has issued",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-11"
+    },
+    {
+      "case": "4FA-26-02448CR",
+      "defendant": "Ciriaco, Miguel",
+      "level": "Not recorded",
+      "charges": "No charge is recorded: the charge line reads that a charging document is pending or not filed",
+      "next": "Arraignment Dec. 18, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": null
+    },
+    {
+      "case": "4FA-26-02376CR",
+      "defendant": "Hunter, Angela Marie",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, placing another in fear of injury, and four counts of assault when a child is present. No disposition is recorded on any count and the case is carried as reopened",
+      "next": "Jan. 21, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4FA-26-01890CR",
+      "defendant": "Claxton, Dante Nathaniel Larry",
+      "level": "Unclassified felony",
+      "charges": "Kidnapping with injury or sexual assault; assault in the fourth degree; interfering with a report of a domestic violence crime - all recorded domestic violence related",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-01"
+    },
+    {
+      "case": "4FA-26-01857CR",
+      "defendant": "Clarke, Brenden James",
+      "level": "Fugitive from justice complaint",
+      "charges": "Fugitive from justice. Dismissed by the prosecution on Dec. 15, 2026 and closed",
+      "next": "None; the case is closed",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-15"
+    },
+    {
+      "case": "4FA-26-01826CR",
+      "defendant": "Burks, Joshua Jon",
+      "level": "Class B felony",
+      "charges": "Two counts of misconduct involving a controlled substance in the third degree",
+      "next": "Omnibus hearing Jan. 21, 2027",
+      "judge": "Welch, Amy K",
+      "last_docket": "2026-11-20"
+    },
+    {
+      "case": "4FA-26-01818CR",
+      "defendant": "Ostlund, William Bruce",
+      "level": "Class A felony",
+      "charges": "Three counts of misconduct involving a controlled substance in the second degree, manufacture or delivery of methamphetamine",
+      "next": "Calendar call Dec. 22, 2026",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-11-17"
+    },
+    {
+      "case": "4FA-26-01644CR",
+      "defendant": "Rudolph-Munro, Cody Steven",
+      "level": "Class C felony",
+      "charges": "Assault in the third degree, causing injury with a weapon, and five further counts, four of them recorded domestic violence related. The case is closed",
+      "next": "None; the case is closed",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-11-12"
+    },
+    {
+      "case": "4FA-26-01896CR",
+      "defendant": "Moff, Amanda Elizabeth",
+      "level": "Class C felony",
+      "charges": "Tampering with physical evidence to prevent a proceeding",
+      "next": "Omnibus hearing Jan. 28, 2027",
+      "judge": "Not assigned",
+      "last_docket": "2026-11-05"
+    },
+    {
+      "case": "4FA-26-00112CR",
+      "defendant": "Not served",
+      "level": "Unclassified felony",
+      "charges": "Murder in the first degree, dismissed on a finding that the defendant was incompetent. The case was closed in October. The court's case database did not serve this case number when it was searched for this edition",
+      "next": "None; the case is closed",
+      "judge": "Not recorded",
+      "last_docket": null
+    },
+    {
+      "case": "4DJ-26-00074CR",
+      "defendant": "Lee, Richard",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree; assault in the third degree; assault in the fourth degree - all three recorded domestic violence related",
+      "next": "Preliminary hearings Dec. 17 and Dec. 24, 2026",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-09"
+    },
+    {
+      "case": "4DJ-26-00075CR",
+      "defendant": "Zigler, Jason David",
+      "level": "Class A misdemeanor",
+      "charges": "Criminal trespass in the first degree, in a dwelling, recorded domestic violence related; violating a condition of release for a felony",
+      "next": "Jan. 19, 2027",
+      "judge": "Young, Yvette",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4NE-26-00115CR",
+      "defendant": "Not named - juvenile",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence. The court record places the offense at Healy",
+      "next": "Arraignment Dec. 28, 2026 at the Nenana courthouse",
+      "judge": "Huisingh, Raechyl D",
+      "last_docket": "2026-12-10"
+    },
+    {
+      "case": "4NE-26-00116CR",
+      "defendant": "Cushingham III, Francis Jerome",
+      "level": "Class A misdemeanor",
+      "charges": "Failing to give immediate notice of an accident; failing to notify the state that a big game animal was killed or injured by a vehicle. Offense location Nenana",
+      "next": "Dec. 21, 2026",
+      "judge": "Huisingh, Raechyl D",
+      "last_docket": "2026-12-13"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Alaska State Troopers daily dispatch",
+      "url": "https://dailydispatch.dps.alaska.gov/"
+    },
+    {
+      "name": "Fairbanks Police daily bulletin",
+      "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+    },
+    {
+      "name": "Alaska Court System, criminal charges filed",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+    },
+    {
+      "name": "Alaska Court System, criminal cases disposed",
+      "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+    },
+    {
+      "name": "Alaska CourtView",
+      "url": "https://records.courts.alaska.gov/eaccess/home.page"
+    },
+    {
+      "name": "Alaska Department of Law press releases",
+      "url": "https://law.alaska.gov/press/news.html"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, ECF docket feed",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, public calendar",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+    },
+    {
+      "name": "CourtListener RECAP archive",
+      "url": "https://www.courtlistener.com/"
+    },
+    {
+      "name": "U.S. Attorney, District of Alaska",
+      "url": "https://www.justice.gov/usao-ak/pr"
+    },
+    {
+      "name": "Fairbanks Daily News-Miner, Public Safety Report",
+      "url": "https://www.newsminer.com/news/public_safety_report/"
+    }
+  ]
+}
