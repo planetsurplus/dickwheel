@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "compiled": "03:35 AKST",
+  "compiled": "09:53 AKST",
   "window": "Dec. 14-17, 2026",
-  "summary": "Four of the six Superior Court arraignments called Dec. 16 in the Nov. 20-21 Fairbanks drive-by shootings are recorded as held; on two files the hearing row still shows no result. Fairbanks Police added two entries to their Dec. 16 log, including an early-morning assault arrest behind a court file that was opened and closed the same day with no charging document. The court's weekly charges report, covering Dec. 10-16, lists 49 cases filed in the four courts within about 100 miles of Fairbanks: 48 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction. The U.S. Attorney's press index could not be reached.",
+  "summary": "Four of the six Superior Court arraignments called Dec. 16 in the Nov. 20-21 Fairbanks drive-by shootings are recorded as held; on two files the hearing row still shows no result. Fairbanks Police added two entries to their Dec. 16 log, including an early-morning assault arrest behind a court file that was opened and closed the same day with no charging document. The court's weekly charges report, covering Dec. 10-16, lists 49 cases filed in the four courts within about 100 miles of Fairbanks: 48 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction. The U.S. Attorney's press index could not be reached. Troopers arrested two men inside the K&K Recycling yard early Thursday on felony theft charges, saying one was hauling copper wire and the other semi-truck catalytic converters.",
   "commentary": null,
   "entries": [
     {
@@ -28,6 +28,35 @@
         "Four of the six defendants were under 18 on the date of the offense and are not named here. The charges include two counts of misconduct involving weapons in the first degree, a Class A felony punishable by up to 20 years, along with assault and criminal mischief counts."
       ],
       "sources": [
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "kk-recycling-copper-converter-theft",
+      "date": "2026-12-17",
+      "time": "01:00",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "AK26123077"
+      ],
+      "title": "Two men arrested inside K&K Recycling yard; copper wire and semi-truck catalytic converters recovered, troopers say",
+      "body": [
+        "Troopers say their Criminal Suppression Unit went to K&K Recycling in Fairbanks around 1 a.m. Thursday, Dec. 17, after the business reported a series of thefts from its yard. A trooper flying a drone spotted several people inside the yard taking items, and troopers stopped two vehicles as they left. According to troopers, Jason Latessa, 49, was driving a Ford pickup carrying about 64 feet of heavy-gauge 350 kcmil copper wire taken from the yard, and Zachary Snavely, 33, was seen taking six large semi-truck catalytic converters. Troopers valued each load at well over $750. According to troopers, more people were in the yard than the two arrested.",
+        "Both men were taken to Fairbanks Correctional Center on charges of second-degree theft and first-degree criminal trespass. Second-degree theft means stealing property worth $750 to $25,000; it is a Class C felony, punishable by up to five years. First-degree criminal trespass means unlawfully entering land intending to commit a crime there; it is a Class A misdemeanor. These are the charges troopers listed. The court file had not been posted when this was written.",
+        "Court record, Latessa: prior misdemeanor convictions for DUI (2005, 2007 and 2017), first-degree criminal trespass (2017) and driving with a license revoked for DUI (2019). In 1999 he pleaded no contest to failure to stop for police, driving with a suspended license and reckless driving. A 2023 misdemeanor drug-records charge remains open with no outcome.",
+        "Court record, Snavely: convicted in January 2024, across three 2023 cases, of misdemeanor third-degree theft (property worth $250 to $749), second-degree criminal trespass and disorderly conduct."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
         {
           "label": "Alaska CourtView, read Dec. 17",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
