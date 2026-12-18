@@ -1,10 +1,178 @@
 {
   "date": "2026-12-17",
-  "compiled": "09:53 AKST",
+  "compiled": "17:12 AKST",
   "window": "Dec. 14-17, 2026",
-  "summary": "Four of the six Superior Court arraignments called Dec. 16 in the Nov. 20-21 Fairbanks drive-by shootings are recorded as held; on two files the hearing row still shows no result. Fairbanks Police added two entries to their Dec. 16 log, including an early-morning assault arrest behind a court file that was opened and closed the same day with no charging document. The court's weekly charges report, covering Dec. 10-16, lists 49 cases filed in the four courts within about 100 miles of Fairbanks: 48 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction. The U.S. Attorney's press index could not be reached. Troopers arrested two men inside the K&K Recycling yard early Thursday on felony theft charges, saying one was hauling copper wire and the other semi-truck catalytic converters.",
+  "summary": "A Fairbanks man charged with first-degree sexual assault, an unclassified felony, was arraigned Dec. 17 after a $250,000 warrant was served; no police or trooper release has been published about the case. Troopers arrested two men inside the K&K Recycling yard early Dec. 17 and both were charged with felony theft and arraigned the same day. Five criminal files were opened at the Fairbanks court on Dec. 17, and troopers posted four Interior items to a page that carried none that morning. All six Superior Court arraignments in the Nov. 20-21 drive-by shootings are now recorded held. The court's weekly charges report, covering Dec. 10-16, is unchanged and lists 49 cases filed in the four courts within about 100 miles of Fairbanks: 48 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction. The U.S. Attorney's press index could not be reached.",
   "commentary": null,
   "entries": [
+    {
+      "id": "sexual-assault-charge-jackson-arraigned-2026-12-17",
+      "date": "2026-12-17",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02477CR"
+      ],
+      "title": "Sexual assault charge: D Rochelle Jackson arraigned on a $250,000 warrant",
+      "body": [
+        "D Rochelle Jackson, 60, is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, punishable by up to 99 years. The offense is recorded in Fairbanks on Dec. 9.",
+        "The court issued a $250,000 performance warrant when the charge was filed on Dec. 16, directing that Jackson not be released until the court approved conditions. The court record shows the warrant was served and Jackson was arraigned in Fairbanks on Dec. 17, with release conditions and an attorney order entered the same day. The case was reassigned to Judge Amy K. Welch.",
+        "Case 4FA-26-02477CR; preliminary hearings Dec. 24 and Jan. 6, 2027. No police or trooper release has been published about this case, and the charge, the class and the dates here are from the court file alone."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "kk-recycling-copper-converter-theft",
+      "date": "2026-12-17",
+      "time": "01:00",
+      "place": "Fairbanks and North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02481CR",
+        "4FA-26-02482CR",
+        "AK26123077"
+      ],
+      "title": "Felony theft at a recycling yard: Jason Latessa and Zachary Snaveley charged",
+      "body": [
+        "Jason Thomas Latessa and Zachary Bryan Mccarty Snaveley are each charged with theft in the second degree - stealing property worth $750 to $25,000 - a Class C felony punishable by up to five years, and with criminal trespass in the first degree, a Class A misdemeanor. The offense date on both files is Dec. 17.",
+        "Troopers say their Criminal Suppression Unit went to K&K Recycling at about 1 a.m. on Dec. 17 to investigate a series of thefts from the yard, and that a trooper flying a drone found several people inside taking items. Troopers say they stopped two vehicles leaving the area, that Latessa was driving a pickup carrying about 64 feet of heavy-gauge copper wire taken from the yard, and that Snaveley had been seen taking six semi-truck catalytic converters. Troopers valued each load at well over $750 and said both men were remanded to Fairbanks Correctional Center.",
+        "Both men were arraigned on Dec. 17 and counsel was appointed from the bench. Cases 4FA-26-02481CR and 4FA-26-02482CR; preliminary hearings Dec. 24 and Jan. 6, 2027. The court file records the offense location as North Pole on one case and Fairbanks on the other. Both men are charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "warrant-arrest-holder-guthier-2026-12-17",
+      "date": "2026-12-17",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02048CR",
+        "AK26116558"
+      ],
+      "title": "Warrant arrest: Cristian Holder-Guthier",
+      "body": [
+        "Cristian Holder-Guthier, 32, of North Pole was arrested on Dec. 17 on an outstanding warrant in a felony criminal mischief case and remanded to Fairbanks Correctional Center. Troopers say they contacted him at his residence and a records check showed the active warrant.",
+        "He is charged in that case with two counts of criminal mischief in the third degree - damaging property worth $750 or more - a Class C felony punishable by up to five years, and one count of criminal mischief in the fourth degree for tampering with a traffic control device, a Class A misdemeanor. A Fairbanks grand jury indicted him on Oct. 23.",
+        "The court record shows the warrant was ordered after he did not appear at an arraignment on Nov. 25. A Superior Court omnibus hearing set for Dec. 10 and a trial week set for Jan. 4, 2027 are both marked vacated. Case 4FA-26-02048CR."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "criminal-mischief-trespass-ray-2026-12-17",
+      "date": "2026-12-17",
+      "time": "02:27",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02484CR",
+        "AK26123083"
+      ],
+      "title": "Criminal mischief and trespass charges: Randy Ray",
+      "body": [
+        "Randy Lee Ray is charged with criminal mischief in the fourth degree - damaging property worth $250 to $749 - and criminal trespass in the first degree - unlawfully entering a dwelling - both Class A misdemeanors. North Pole, Dec. 17 at about 2:27 a.m.; Alaska State Troopers.",
+        "Troopers say they went to a North Pole residence after a report that a man had forced his way into a home's enclosed entryway, and that Ray had traveled there after arranging online to meet someone. Troopers say he banged on the garage door, later kicked open the exterior entry door and caused damage, and entered the enclosed entryway without permission.",
+        "Troopers recorded the arrest as criminal mischief in the third degree; the court file charges the fourth degree. Case 4FA-26-02484CR; pre-trial conference Jan. 28, 2027, trial week beginning Feb. 8, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "drug-possession-arrest-demoski-2026-12-17",
+      "date": "2026-12-17",
+      "time": "00:03",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "drug",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02480CR",
+        "AK26126069"
+      ],
+      "title": "Drug possession charge: Brian Demoski",
+      "body": [
+        "Brian Jay Demoski, 51, is charged with misconduct involving a controlled substance in the fifth degree - possessing a controlled substance - a Class A misdemeanor. Chena Pump Road, Fairbanks, Dec. 17 at about 12:03 a.m.; Alaska State Troopers.",
+        "Troopers say a traffic stop found Demoski driving on a revoked Alaska license and in possession of a controlled substance, and that he was remanded to Fairbanks Correctional Center. Troopers listed a count of driving while license revoked alongside the drug count; no such count is on the court file, which charges the drug count alone.",
+        "Case 4FA-26-02480CR; arraignment Dec. 22. He was released under the bail schedule."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-juvenile-2026-12-17",
+      "date": "2026-12-16",
+      "time": "02:09",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02483CR",
+        "AK26122683"
+      ],
+      "title": "DUI charge against a 17-year-old driver",
+      "body": [
+        "A 17-year-old is charged with driving under the influence with a blood alcohol content of .08 percent or more, a Class A misdemeanor, and with operating a vehicle after consuming alcohol while under 21, which the statute records as non-criminal. Fairbanks, Dec. 16 at about 2:09 a.m.; Alaska State Troopers. The defendant is not named: the court record places the defendant under 18.",
+        "Troopers say they were conducting traffic enforcement near East Van Horn Road and South Cushman Street when a vehicle was seen driving through a red light, that a driving-under-the-influence investigation followed the stop, and that after breath testing the driver was released to a legal guardian.",
+        "Case 4FA-26-02483CR; arraignment Jan. 5, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 16",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/16/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "drive-by-shootings-update-2026-12-17",
       "date": "2026-12-17",
@@ -20,74 +188,15 @@
         "4FA-26-02402CR",
         "4FA-26-02190CR"
       ],
-      "title": "Nov. 21 drive-by shootings: four arraignments recorded held, two case files still show no result",
+      "title": "Nov. 21 drive-by shootings: all six Superior Court arraignments now recorded held",
       "body": [
-        "Four of the six Superior Court arraignments called on Dec. 16 in the Nov. 20-21 Fairbanks drive-by shootings are recorded in the court file as held. On three files the 11 a.m. hearing is marked held and a 1:30 p.m. hearing the same day is marked reset. On a fourth the 1:30 p.m. hearing is marked held.",
-        "On two of the six files the 1:30 p.m. arraignment row still carries no result a day later, and neither took a court entry on Dec. 17. A blank result in the court's event table is not a statement that the hearing did not take place.",
-        "No charge, plea, bail amount or custody status has changed on any of the six files since Dec. 16. Each still carries a Superior Court omnibus hearing on Jan. 28, 2027 and a trial week beginning Feb. 16, 2027, before Judge Brent E. Bennett, except one file whose next scheduled date is an appearance with counsel on Jan. 6, 2027.",
-        "Four of the six defendants were under 18 on the date of the offense and are not named here. The charges include two counts of misconduct involving weapons in the first degree, a Class A felony punishable by up to 20 years, along with assault and criminal mischief counts."
+        "All six Superior Court arraignments called on Dec. 16 in the Nov. 20-21 Fairbanks drive-by shootings are now recorded in the court files as held. Two files that showed no result against the 1:30 p.m. hearing a day earlier now read held.",
+        "No charge, plea, bail amount or custody status has changed on any of the six files. Each still carries a Superior Court omnibus hearing on Jan. 28, 2027 and a trial week beginning Feb. 16, 2027 before Judge Brent E. Bennett, except one file whose next scheduled date is an appearance with counsel on Jan. 6, 2027. On two files an omnibus hearing listed for Dec. 17 is marked reset and a preliminary hearing the same day is marked vacated.",
+        "Four of the six defendants were under 18 on the date of the offense and are not named here. The charges include two counts of misconduct involving weapons in the first degree, a Class A felony punishable by up to 20 years, along with assault and criminal mischief counts. All six are charged, not convicted."
       ],
       "sources": [
         {
           "label": "Alaska CourtView, read Dec. 17",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
-      "id": "kk-recycling-copper-converter-theft",
-      "date": "2026-12-17",
-      "time": "01:00",
-      "place": "Fairbanks",
-      "agency": "Alaska State Troopers",
-      "category": "property",
-      "severity": "felony",
-      "cases": [
-        "AK26123077"
-      ],
-      "title": "Two men arrested inside K&K Recycling yard; copper wire and semi-truck catalytic converters recovered, troopers say",
-      "body": [
-        "Troopers say their Criminal Suppression Unit went to K&K Recycling in Fairbanks around 1 a.m. Thursday, Dec. 17, after the business reported a series of thefts from its yard. A trooper flying a drone spotted several people inside the yard taking items, and troopers stopped two vehicles as they left. According to troopers, Jason Latessa, 49, was driving a Ford pickup carrying about 64 feet of heavy-gauge 350 kcmil copper wire taken from the yard, and Zachary Snavely, 33, was seen taking six large semi-truck catalytic converters. Troopers valued each load at well over $750. According to troopers, more people were in the yard than the two arrested.",
-        "Both men were taken to Fairbanks Correctional Center on charges of second-degree theft and first-degree criminal trespass. Second-degree theft means stealing property worth $750 to $25,000; it is a Class C felony, punishable by up to five years. First-degree criminal trespass means unlawfully entering land intending to commit a crime there; it is a Class A misdemeanor. These are the charges troopers listed. The court file had not been posted when this was written.",
-        "Court record, Latessa: prior misdemeanor convictions for DUI (2005, 2007 and 2017), first-degree criminal trespass (2017) and driving with a license revoked for DUI (2019). In 1999 he pleaded no contest to failure to stop for police, driving with a suspended license and reckless driving. A 2023 misdemeanor drug-records charge remains open with no outcome.",
-        "Court record, Snavely: convicted in January 2024, across three 2023 cases, of misdemeanor third-degree theft (property worth $250 to $749), second-degree criminal trespass and disorderly conduct."
-      ],
-      "sources": [
-        {
-          "label": "Alaska State Troopers daily dispatch, Dec. 17",
-          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
-        },
-        {
-          "label": "Alaska CourtView, read Dec. 17",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
-      "id": "assault-arrest-joseph-neakok",
-      "date": "2026-12-16",
-      "time": "01:28",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "violent",
-      "severity": "misdemeanor",
-      "cases": [
-        "4FA-26-02474CR",
-        "26003794"
-      ],
-      "title": "Assault arrest: Joseph Neakok",
-      "body": [
-        "Joseph Neakok, 30, was arrested on a charge of assault in the fourth degree for causing fear of imminent injury - recklessly placing another person in fear of immediate injury - and a charge of assault when a child is present. Both were recorded by police as misdemeanors.",
-        "According to Fairbanks Police, he was arrested at the 400 block of Harold Bentley Avenue, Fairbanks, on Dec. 16 at 1:28 a.m. Police case 26003794.",
-        "A court file opened the same day under case 4FA-26-02474CR records no charging document and was closed on the day it was opened. The charges above are as the police bulletin states them; the court record states no charge and no charge class."
-      ],
-      "sources": [
-        {
-          "label": "Fairbanks Police daily bulletin, Dec. 16",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        },
-        {
-          "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -113,6 +222,35 @@
       "sources": [
         {
           "label": "Alaska CourtView, read Dec. 17",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-arrest-joseph-neakok",
+      "date": "2026-12-16",
+      "time": "01:28",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02474CR",
+        "26003794"
+      ],
+      "title": "Assault arrest: Joseph Neakok",
+      "body": [
+        "Joseph Neakok, 30, was arrested on a charge of assault in the fourth degree for causing fear of imminent injury - recklessly placing another person in fear of immediate injury - and a charge of assault when a child is present. Both were recorded by police as misdemeanors.",
+        "According to Fairbanks Police, he was arrested at the 400 block of Harold Bentley Avenue, Fairbanks, on Dec. 16 at 1:28 a.m. Police case 26003794.",
+        "The charges above are as the police bulletin states them, and police recorded both as misdemeanors. No court charging document is on the public record for this arrest, and no court charge class is available."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 16",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -184,10 +322,10 @@
       "case": "4FA-26-02477CR",
       "defendant": "Jackson, D Rochelle",
       "level": "Unclassified felony",
-      "charges": "Sexual assault in the first degree. A warrant has issued, bail $250,000",
-      "next": "None calendared; a warrant has issued",
-      "judge": "Schwalm, Kirk F",
-      "last_docket": "2026-12-16"
+      "charges": "Sexual assault in the first degree. Warrant served; release conditions set at arraignment",
+      "next": "Preliminary hearing Dec. 24, 2026",
+      "judge": "Welch, Amy K",
+      "last_docket": "2026-12-17"
     },
     {
       "case": "4DJ-26-00074CR",
@@ -223,7 +361,7 @@
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all. No result is recorded against the Dec. 16 arraignment",
       "next": "Omnibus hearing Jan. 28, 2027; the Dec. 16 arraignment row carries no result",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-16"
     },
     {
       "case": "4FA-26-02358CR",
@@ -232,7 +370,7 @@
       "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all. Arraigned in the Superior Court Dec. 16",
       "next": "Omnibus hearing Jan. 28, 2027",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-16"
     },
     {
       "case": "4FA-26-02397CR",
@@ -566,6 +704,33 @@
       "next": "Dec. 21, 2026",
       "judge": "Huisingh, Raechyl D",
       "last_docket": "2026-12-13"
+    },
+    {
+      "case": "4FA-26-02481CR",
+      "defendant": "Latessa, Jason Thomas",
+      "level": "Class C felony",
+      "charges": "Theft in the second degree; criminal trespass in the first degree",
+      "next": "Preliminary hearing Dec. 24, 2026",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-17"
+    },
+    {
+      "case": "4FA-26-02482CR",
+      "defendant": "Snaveley, Zachary Bryan Mccarty",
+      "level": "Class C felony",
+      "charges": "Theft in the second degree; criminal trespass in the first degree",
+      "next": "Preliminary hearing Dec. 24, 2026",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-17"
+    },
+    {
+      "case": "4FA-26-02048CR",
+      "defendant": "Holder-Guthier, Cristian J",
+      "level": "Class C felony",
+      "charges": "Two counts of criminal mischief in the third degree; criminal mischief in the fourth degree, as indicted",
+      "next": "None calendared; arrested Dec. 17 on the warrant",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-10"
     }
   ],
   "sources": [
