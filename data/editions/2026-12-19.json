@@ -1,10 +1,33 @@
 {
   "date": "2026-12-19",
-  "compiled": "03:32 AKST",
+  "compiled": "05:00 AKST",
   "window": "Dec. 18-19, 2026",
-  "summary": "Troopers report a Fairbanks drink-driving arrest off Davis Road with a breath sample of .104, and three further arrests and reports posted late Friday night: a theft from a vehicle parked at the end of the Stampede Trail near Healy, a traffic summons on the Parks Highway at Healy, and a probation violation in Fairbanks. Fairbanks Police reported no events for Dec. 19 at the time of this report. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
+  "summary": "Troopers report two Fairbanks drink-driving arrests overnight: a vehicle found stuck in a ditch near the softball fields off Davis Road, with a breath sample of .104, and a collision on Birch Lane in which an unoccupied vehicle parked in a yard was struck. Three further arrests and reports were posted late Friday night: a theft from a vehicle parked at the end of the Stampede Trail near Healy, a traffic summons on the Parks Highway at Healy, and a probation violation in Fairbanks. Fairbanks Police reported no events for Dec. 19 at the time of this report. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "dui-arrest-lauryn-allen",
+      "date": "2026-12-18",
+      "time": "23:20",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "AK26123789"
+      ],
+      "title": "DUI arrest: Lauryn Allen",
+      "body": [
+        "Lauryn Allen was arrested on a charge of driving under the influence - operating a vehicle while impaired by alcohol. Birch Lane, Fairbanks, Dec. 18 at about 11:20 p.m.; Alaska State Troopers.",
+        "Troopers say they responded to a report of a motor vehicle collision and found that she had been driving under the influence of alcohol and had struck an unoccupied vehicle parked in a yard. Troopers say she was remanded to the Fairbanks Correctional Center."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 19",
+          "url": "https://dailydispatch.dps.alaska.gov/"
+        }
+      ]
+    },
     {
       "id": "dui-arrest-ezra-hunt",
       "date": "2026-12-18",
