@@ -1,29 +1,112 @@
 {
   "date": "2026-12-18",
-  "compiled": "03:40 AKST",
+  "compiled": "17:24 AKST",
   "window": "Dec. 17-18, 2026",
-  "summary": "Alaska State Troopers posted two domestic violence arrests in the Fairbanks area late on Dec. 17, both after 10:30 p.m. One of them is an arrest made on Dec. 14 and announced three days later; it matches a court case filed at Fairbanks on Dec. 14. Fairbanks Police reported no events for Dec. 17 and none for Dec. 18 as of early Friday. No new criminal cases had been filed at the Fairbanks court as of early Friday morning. The court's weekly charges report, covering Dec. 11-17, lists 44 cases filed in the four courts within about 100 miles of Fairbanks: 43 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction. The U.S. Attorney's press index could not be reached.",
+  "summary": "Two Fairbanks court files charging sexual assault in the first degree on a Dec. 9 offense have both now reached an arrest record: Fairbanks Police logged an arrest on each, on Dec. 17 and on Dec. 18, and the $250,000 warrant on the second was returned served Friday, with the arraignment held the same day. A five-count robbery and burglary indictment out of a June 28 Fairbanks offense was arraigned Friday as well, on a warrant served Dec. 17. Alaska State Troopers reported three Fairbanks arrests on Friday, among them a domestic violence criminal mischief arrest after a reported disturbance on Dartmouth Drive and a warrant arrest, and the domestic violence assault arrest troopers reported at North Pole on Dec. 17 has been charged as a Class A misdemeanor. Four new criminal cases were filed at the Fairbanks court on Friday. The court's weekly charges report, covering Dec. 11-17, lists 44 cases filed in the four courts within about 100 miles of Fairbanks: 43 at Fairbanks and one at Nenana, with no section printed for Healy or Delta Junction; the four cases filed Friday fall outside that window. The U.S. Attorney's press index could not be reached.",
   "commentary": null,
   "entries": [
     {
-      "id": "assault-arrest-horace-plack-road",
+      "id": "sexual-assault-assault-charges-jones",
+      "date": "2026-12-09",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02479CR"
+      ],
+      "title": "Sexual assault and assault charges: James Henry Jones",
+      "body": [
+        "James Henry Jones, 57, is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, for which the law allows a term of up to 99 years. He is also charged with assault in the first degree, causing serious injury with a dangerous instrument to a person who is unconscious, a Class A felony punishable by up to 20 years, and with assault in the second degree, injuring someone with a weapon, a Class B felony punishable by up to 10 years. The court records all three counts as domestic violence related.",
+        "The offense is recorded at Fairbanks on Dec. 9. Fairbanks Police say he was arrested on a charge of assault in the first degree on Dec. 18.",
+        "Case 4FA-26-02479CR. A $250,000 performance warrant issued Dec. 16 was returned served on Dec. 18 and his arraignment was held the same day, with release conditions set and counsel appointed. Preliminary hearings are set for Dec. 28 and Jan. 7, 2027. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02479CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "FPD daily bulletin, Dec. 18",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "sexual-assault-charge-jackson",
+      "date": "2026-12-09",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02477CR"
+      ],
+      "title": "Sexual assault charge: D Rochelle Jackson",
+      "body": [
+        "D Rochelle Jackson, 60, is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, for which the law allows a term of up to 99 years. The offense is recorded at Fairbanks on Dec. 9.",
+        "Fairbanks Police say she was arrested on that charge on Dec. 17.",
+        "Case 4FA-26-02477CR. A $250,000 performance warrant was returned served on Dec. 17 and her arraignment was held the same day, with release conditions set. Preliminary hearings are set for Dec. 24 and Jan. 6, 2027. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 17",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02477CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "robbery-burglary-indictment-peterson",
+      "date": "2026-06-28",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02188CR"
+      ],
+      "title": "Robbery and burglary indictment: Braxton Peterson",
+      "body": [
+        "Braxton J. Peterson, 40, is charged with robbery in the first degree - causing or attempting to cause serious injury while taking property - a Class A felony, punishable by up to 20 years. He is also charged with burglary in the first degree while armed with a firearm, a Class B felony punishable by up to 10 years, and with theft in the second degree, assault in the third degree for causing fear of injury with a weapon, and tampering with physical evidence, each a Class C felony punishable by up to five years. A Fairbanks grand jury returned all five counts on Dec. 10.",
+        "The offenses are recorded at Fairbanks on June 28. Case 4FA-26-02188CR.",
+        "A warrant issued on the day of the indictment was returned served on Dec. 17 and his arraignment was held Dec. 18. A Superior Court arraignment is set for Dec. 23 before Judge Thomas I. Temple, with a trial week from Feb. 15, 2027. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02188CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charge-horace-2026-12-18",
       "date": "2026-12-17",
       "place": "North Pole",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02486CR",
         "AK26123436"
       ],
-      "title": "Assault arrest: Alisha Horace",
+      "title": "Domestic violence assault charge: Alisha Horace",
       "body": [
-        "Alisha Horace was arrested on a charge of assault in the fourth degree - recklessly injuring another person, or placing another person in fear of injury. Plack Road, North Pole, Dec. 17; Alaska State Troopers, with officers of the North Pole Police Department. Troopers recorded the call as a domestic violence assault.",
-        "Troopers say they and North Pole officers responded to a disturbance on Plack Road and that an investigation involving the parties led to the arrest. Trooper case AK26123436. She is arrested, not convicted."
+        "Alisha Horace is charged with assault in the fourth degree - recklessly injuring another person - a Class A misdemeanor. The court records the count as domestic violence related. The offense is recorded at North Pole on Dec. 17.",
+        "Troopers say they and officers of the North Pole Police Department responded to a disturbance on Plack Road and that an investigation involving the parties led to her arrest. Trooper case AK26123436.",
+        "Case 4FA-26-02486CR. Her arraignment was held Dec. 18 and a pre-trial conference is set for Feb. 11, 2027. She is charged, not convicted."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 17",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02486CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -41,8 +124,8 @@
       "title": "Domestic violence assault charge: Paula Warner",
       "body": [
         "Paula Warner, 40, of North Pole is charged with assault in the fourth degree - recklessly injuring another person - a Class A misdemeanor. The court records the count as domestic violence related. The offense is recorded at North Pole on Dec. 12.",
-        "Troopers say they arrested her on Dec. 14 and that she was remanded to the Fairbanks Correctional Center. The release was published on Dec. 17. Trooper case AK26121598.",
-        "Case 4FA-26-02464CR. Her arraignment was held Dec. 14; a bail hearing is set for Dec. 18 at 10 a.m. and a pre-trial conference for Feb. 11, 2027. She is charged, not convicted."
+        "Troopers say they arrested her on Dec. 14 and that she was remanded to the Fairbanks Correctional Center. Trooper case AK26121598.",
+        "Case 4FA-26-02464CR. Her arraignment was held Dec. 14 and a bail hearing was held Dec. 18, at which conditions of release were set. A pre-trial conference is set for Feb. 11, 2027. She is charged, not convicted."
       ],
       "sources": [
         {
@@ -51,6 +134,203 @@
         },
         {
           "label": "Alaska CourtView, 4FA-26-02464CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-criminal-mischief-charge-mckee",
+      "date": "2026-12-18",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02487CR",
+        "AK26123486"
+      ],
+      "title": "Domestic violence criminal mischief charge: Lance McKee",
+      "body": [
+        "Lance Timothy Gilbert McKee is charged with criminal mischief in the fifth degree - damaging property worth less than $250 - a Class B misdemeanor. The court records the count as domestic violence related. The offense is recorded at Fairbanks on Dec. 18.",
+        "Troopers say they responded at about 5:30 a.m. to a reported domestic disturbance at a residence on Dartmouth Drive after neighbors reported loud yelling, and that he was arrested after an investigation and remanded to the Fairbanks Correctional Center. Trooper case AK26123486.",
+        "Case 4FA-26-02487CR. His arraignment was held Dec. 18 and a pre-trial conference is set for Feb. 11, 2027. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 18",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/18/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02487CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "conditions-of-release-trespass-charges-noratuk",
+      "date": "2026-12-13",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02456CR",
+        "AK26121570"
+      ],
+      "title": "Conditions of release and trespass charges: Tamara Noratuk",
+      "body": [
+        "Tamara Noratuk is charged with violating conditions of release on a misdemeanor case - breaking a condition the court set for her release - and with criminal trespass in the second degree, entering or remaining unlawfully on premises. The court records each as a Class B misdemeanor. The offenses are recorded at Fairbanks on Dec. 13 and Dec. 12.",
+        "Troopers say that on Dec. 13 at about 2:19 p.m. the trooper post in Fairbanks received a report from Best Western hotel staff of a subject removal, that an investigation found she had consumed alcohol against court-ordered conditions not to consume it, and that she was arrested and taken to the Fairbanks Correctional Center. Trooper case AK26121570.",
+        "Case 4FA-26-02456CR. An arraignment is set for Dec. 22. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 18",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/18/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02456CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "warrant-arrest-holder-gauthier",
+      "date": "2026-12-17",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02048CR",
+        "AK26116558"
+      ],
+      "title": "Warrant arrest: Cristian Holder-Gauthier",
+      "body": [
+        "Cristian Holder-Gauthier, 32, of North Pole was arrested on an outstanding warrant in a criminal mischief case. Troopers say they contacted him at his residence on Dec. 17, that a records check revealed the active warrant, and that he was remanded to the Fairbanks Correctional Center. Trooper case AK26116558.",
+        "He is charged in that case with two counts of criminal mischief in the third degree - damaging property worth $750 or more - each a Class C felony punishable by up to five years, and with criminal mischief in the fourth degree for tampering with a traffic control device, a Class A misdemeanor. The offenses are recorded at North Pole on Sept. 9. The court record spells the surname Holder-Guthier.",
+        "Case 4FA-26-02048CR. The warrant was returned served on Dec. 17, a performance bond was posted and an arraignment is set for Dec. 29. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 17",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/17/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02048CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "warrant-arrest-nicholas",
+      "date": "2026-12-18",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "AK26123561"
+      ],
+      "title": "Warrant arrest: Sida Nicholas",
+      "body": [
+        "Sida Nicholas, 21, was arrested on an outstanding arrest warrant. Troopers say they contacted her at a residence in Fairbanks on Dec. 18 and that she was taken to the Fairbanks Correctional Center. The release does not state what case the warrant was issued in. Trooper case AK26123561. She is arrested, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 18",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/18/2026+12:00:00+AM"
+        }
+      ]
+    },
+    {
+      "id": "assault-mischief-burglary-charges-ciriaco",
+      "date": "2026-12-11",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02448CR"
+      ],
+      "title": "Assault, criminal mischief and burglary charges: Miguel Ciriaco",
+      "body": [
+        "Miguel Ciriaco is charged with assault in the fourth degree for causing fear of injury, criminal mischief in the fourth degree for damaging property worth $250 to $749, and burglary in the second degree. The court file records each of the three counts as a Class A misdemeanor. The offenses are recorded at Fairbanks on Dec. 10 and Dec. 11.",
+        "Case 4FA-26-02448CR. His arraignment was continued on Dec. 18 and is now set for Dec. 29. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02448CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-pililaau",
+      "date": "2026-12-18",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02485CR"
+      ],
+      "title": "DUI charge: Mateo Pililaau",
+      "body": [
+        "Mateo Kamanaolana Pililaau is charged with driving under the influence, a Class A misdemeanor. The offense is recorded at North Pole on Dec. 18.",
+        "Case 4FA-26-02485CR. He was released on the bail schedule and an arraignment is set for Dec. 29. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02485CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-charge-dubois",
+      "date": "2026-12-17",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02267CR"
+      ],
+      "title": "Theft charge: Bronson Dubois",
+      "body": [
+        "Bronson Fabron Dubois, 29, is charged with theft in the third degree - taking property worth $250 to $749 - which Fairbanks Police record as a misdemeanor. Police logged his arrest on that charge on Dec. 17.",
+        "Case 4FA-26-02267CR, filed Nov. 10. A summons was returned served on Dec. 17 and an arraignment is set for Dec. 29. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 17",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02267CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-charge-bunker",
+      "date": "2026-12-07",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02488CR"
+      ],
+      "title": "Theft charge: Adam Bunker",
+      "body": [
+        "Adam Lee Bunker is charged with theft in the fourth degree - taking property worth less than $250 - a Class B misdemeanor. The offense is recorded at Fairbanks on Dec. 7.",
+        "Case 4FA-26-02488CR. A summons was issued Dec. 18 and nothing is yet set on the calendar. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02488CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -76,7 +356,32 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02485CR",
+        "defendant": "Pililaau, Mateo Kamanaolana",
+        "charges": "Driving under the influence",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02486CR",
+        "defendant": "Horace, Alisha Princess Misti",
+        "charges": "Assault in the fourth degree, recorded domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02487CR",
+        "defendant": "Mckee, Lance Timothy Gilbert",
+        "charges": "Criminal mischief in the fifth degree, recorded domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02488CR",
+        "defendant": "Bunker, Adam Lee",
+        "charges": "Theft in the fourth degree",
+        "felony": false
+      }
+    ]
   },
   "open_cases": [
     {
@@ -92,10 +397,10 @@
       "case": "4FA-26-02479CR",
       "defendant": "Jones, James Henry",
       "level": "Unclassified felony",
-      "charges": "Sexual assault in the first degree; assault in the first degree; assault in the second degree - all three recorded domestic violence related. A warrant has issued, bail $250,000",
-      "next": "None calendared; a warrant has issued",
+      "charges": "Sexual assault in the first degree; assault in the first degree; assault in the second degree - all three recorded domestic violence related. The $250,000 warrant was returned served Dec. 18, the arraignment was held and release conditions were set",
+      "next": "Preliminary hearing Dec. 28, 2026",
       "judge": "Welch, Amy K",
-      "last_docket": "2026-12-16"
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02477CR",
@@ -105,6 +410,15 @@
       "next": "Preliminary hearing Dec. 24, 2026",
       "judge": "Welch, Amy K",
       "last_docket": "2026-12-17"
+    },
+    {
+      "case": "4FA-26-02188CR",
+      "defendant": "Peterson, Braxton J",
+      "level": "Class A felony",
+      "charges": "Robbery in the first degree; burglary in the first degree armed with a firearm; theft in the second degree; assault in the third degree; tampering with physical evidence. Five counts as indicted Dec. 10; warrant returned served Dec. 17 and arraignment held Dec. 18",
+      "next": "Superior Court arraignment Dec. 23, 2026",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4DJ-26-00074CR",
@@ -122,7 +436,7 @@
       "charges": "Assault in the second degree, as indicted; assault in the fourth degree - both recorded domestic violence related",
       "next": "Preliminary hearing Dec. 21, 2026; Superior Court arraignment Jan. 6, 2027",
       "judge": "Bennett, Brent E",
-      "last_docket": "2026-12-16"
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02190CR",
@@ -137,8 +451,8 @@
       "case": "4FA-26-02356CR",
       "defendant": "Not named - juvenile on the offense date",
       "level": "Class A felony",
-      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all. No result is recorded against the Dec. 16 arraignment",
-      "next": "Omnibus hearing Jan. 28, 2027; the Dec. 16 arraignment row carries no result",
+      "charges": "Two counts of misconduct involving weapons in the first degree, firing from a vehicle; assault in the third degree; two counts of criminal mischief in the third degree; seven counts in all. The Dec. 16 arraignment is recorded held",
+      "next": "Omnibus hearing Jan. 28, 2027",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-16"
     },
@@ -173,8 +487,8 @@
       "case": "4FA-26-02393CR",
       "defendant": "Golden, Quintin Edward",
       "level": "Class A felony",
-      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree. Four indicted counts over a Dec. 2 robbery. No result is recorded against the Dec. 16 arraignment",
-      "next": "Omnibus hearing Jan. 28, 2027; the Dec. 16 arraignment row carries no result",
+      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree. Four indicted counts over a Dec. 2 robbery. The Dec. 16 arraignment is recorded held",
+      "next": "Omnibus hearing Jan. 28, 2027",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-16"
     },
@@ -245,8 +559,8 @@
       "case": "4FA-26-02478CR",
       "defendant": "Lucas, Logan Jeffery",
       "level": "Class A misdemeanor",
-      "charges": "Harassment in the first degree, offensive contact with bodily fluids. A summons has been requested",
-      "next": "None calendared; process issued Dec. 17",
+      "charges": "Harassment in the first degree, offensive contact with bodily fluids. A warrant has issued, bail $500",
+      "next": "None calendared; a warrant has issued",
       "judge": "Seekins, Ben A",
       "last_docket": "2026-12-17"
     },
@@ -308,10 +622,10 @@
       "case": "4FA-26-02464CR",
       "defendant": "Warner, Paula Agatha",
       "level": "Class A misdemeanor",
-      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole",
-      "next": "Bail hearing Dec. 18, 2026; pre-trial conference Feb. 11, 2027",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole. A bail hearing was held Dec. 18 and conditions of release were set",
+      "next": "Pre-trial conference Feb. 11, 2027",
       "judge": "Christian, Matthew C",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02460CR",
@@ -343,11 +657,11 @@
     {
       "case": "4FA-26-02456CR",
       "defendant": "Noratuk, Tamara",
-      "level": "Not recorded",
-      "charges": "No charge is recorded: the charge line reads that a charging document is pending or not filed",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree, entering or remaining unlawfully upon premises; violating conditions of release on a misdemeanor case, added by amended complaint Dec. 14",
       "next": "Arraignment Dec. 22, 2026",
       "judge": "Seekins, Ben A",
-      "last_docket": null
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02452CR",
@@ -379,11 +693,11 @@
     {
       "case": "4FA-26-02448CR",
       "defendant": "Ciriaco, Miguel",
-      "level": "Not recorded",
-      "charges": "No charge is recorded: the charge line reads that a charging document is pending or not filed",
-      "next": "Arraignment Dec. 18, 2026",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, causing fear of injury; criminal mischief in the fourth degree, damaging property worth $250 to $749; burglary in the second degree. The court file records each of the three as a Class A misdemeanor",
+      "next": "Arraignment Dec. 29, 2026",
       "judge": "Seekins, Ben A",
-      "last_docket": null
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02376CR",
@@ -491,7 +805,7 @@
       "charges": "Theft in the second degree; criminal trespass in the first degree",
       "next": "Preliminary hearing Dec. 24, 2026",
       "judge": "Not stated on the file",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02482CR",
@@ -500,16 +814,61 @@
       "charges": "Theft in the second degree; criminal trespass in the first degree",
       "next": "Preliminary hearing Dec. 24, 2026",
       "judge": "Not stated on the file",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-18"
     },
     {
       "case": "4FA-26-02048CR",
       "defendant": "Holder-Guthier, Cristian J",
       "level": "Class C felony",
-      "charges": "Two counts of criminal mischief in the third degree; criminal mischief in the fourth degree, as indicted",
-      "next": "None calendared; arrested Dec. 17 on the warrant",
+      "charges": "Two counts of criminal mischief in the third degree; criminal mischief in the fourth degree, as indicted. The warrant was returned served Dec. 17 and a performance bond was posted",
+      "next": "Arraignment Dec. 29, 2026",
       "judge": "Not stated on the file",
-      "last_docket": "2026-11-25"
+      "last_docket": "2026-12-18"
+    },
+    {
+      "case": "4FA-26-02486CR",
+      "defendant": "Horace, Alisha Princess Misti",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recklessly injuring another person, recorded domestic violence related. Offense location North Pole",
+      "next": "Pre-trial conference Feb. 11, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-18"
+    },
+    {
+      "case": "4FA-26-02487CR",
+      "defendant": "Mckee, Lance Timothy Gilbert",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal mischief in the fifth degree, damaging property worth less than $250, recorded domestic violence related",
+      "next": "Pre-trial conference Feb. 11, 2027",
+      "judge": "Christian, Matthew C",
+      "last_docket": "2026-12-18"
+    },
+    {
+      "case": "4FA-26-02485CR",
+      "defendant": "Pililaau, Mateo Kamanaolana",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence. Offense location North Pole; released on the bail schedule",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-18"
+    },
+    {
+      "case": "4FA-26-02488CR",
+      "defendant": "Bunker, Adam Lee",
+      "level": "Class B misdemeanor",
+      "charges": "Theft in the fourth degree, taking property worth less than $250. A summons issued Dec. 18",
+      "next": "None calendared",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-18"
+    },
+    {
+      "case": "4FA-26-02267CR",
+      "defendant": "Dubois, Bronson Fabron",
+      "level": "Misdemeanor, class not stated on the file",
+      "charges": "Theft in the third degree, taking property worth $250 to $749. The summons was returned served Dec. 17",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Not stated on the file",
+      "last_docket": "2026-12-17"
     }
   ],
   "sources": [
