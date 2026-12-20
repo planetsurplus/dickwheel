@@ -1,10 +1,96 @@
 {
   "date": "2026-12-19",
-  "compiled": "05:00 AKST",
+  "compiled": "17:16 AKST",
   "window": "Dec. 18-19, 2026",
-  "summary": "Troopers report two Fairbanks drink-driving arrests overnight: a vehicle found stuck in a ditch near the softball fields off Davis Road, with a breath sample of .104, and a collision on Birch Lane in which an unoccupied vehicle parked in a yard was struck. Three further arrests and reports were posted late Friday night: a theft from a vehicle parked at the end of the Stampede Trail near Healy, a traffic summons on the Parks Highway at Healy, and a probation violation in Fairbanks. Fairbanks Police reported no events for Dec. 19 at the time of this report. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
+  "summary": "A Fairbanks man is charged with felony evidence tampering and a misdemeanor weapons count after an arrest at the 900 block of Cushman Street late on Dec. 18, and was arraigned on Dec. 19. Fairbanks Police also report a trespass arrest on Gaffney Road and an arrest for driving with a revoked license, both on the evening of Dec. 18; the court case opened behind the second was closed the same day with no charge filed. Court cases were opened on Dec. 19 behind both of the drink-driving arrests troopers reported overnight, neither charged yet and both set for arraignment on Dec. 29. Fairbanks Police reported no events for Dec. 19. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "evidence-tampering-jirdon",
+      "date": "2026-12-18",
+      "time": "23:29",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02495CR",
+        "4FA-26-02496CR",
+        "26003830"
+      ],
+      "title": "Felony evidence tampering: Eddie Jerome Jirdon Jr.",
+      "body": [
+        "Eddie Jerome Jirdon Jr., 33, is charged with tampering with physical evidence - destroying, altering or suppressing evidence - a Class C felony, punishable by up to five years, and with misconduct involving weapons in the fourth degree - possessing a firearm while intoxicated - a Class A misdemeanor. 900 block of Cushman Street, Fairbanks, Dec. 18 at 11:29 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02495CR. He was arraigned on Dec. 19, the Public Defender Agency was appointed from the bench and release conditions were set. Preliminary hearings are set for Dec. 29 and Jan. 8.",
+        "Fairbanks Police recorded three charges at the arrest, including unlawful discharge of a firearm. The state case charges the two counts above and carries no count of unlawful discharge. A second case, 4FA-26-02496CR, was opened against him by the Fairbanks city prosecutor, and no charging document has been filed on it. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 18",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02495CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-arrest-kavairlook",
+      "date": "2026-12-18",
+      "time": "18:46",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02490CR",
+        "26003826"
+      ],
+      "title": "Criminal trespass arrest: Demitrius Adam Kavairlook",
+      "body": [
+        "Demitrius Adam Kavairlook, 27, was arrested on a charge of criminal trespass in the second degree - entering or remaining on premises unlawfully - recorded by police as a misdemeanor. 500 block of Gaffney Road, Fairbanks, Dec. 18 at 6:46 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02490CR was opened on Dec. 19. No charging document has been filed and an arraignment is set for Dec. 29. He is arrested, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 18",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02490CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "license-revoked-arrest-takak",
+      "date": "2026-12-18",
+      "time": "19:47",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02489CR",
+        "26003827"
+      ],
+      "title": "Driving with a revoked license: Samantha Lynn Takak",
+      "body": [
+        "Samantha Lynn Takak, 20, was arrested on a charge of driving with a canceled, suspended, revoked or limited license - driving after the state has withdrawn driving privileges - recorded by police as a misdemeanor. 100 block of College Road at Illinois Street, Fairbanks, Dec. 18 at 7:47 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02489CR was opened on Dec. 19 and closed the same day, the court record stating that no complaint or citation was filed. The arraignment set for Dec. 29 was vacated. No charge was filed against her on that case."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 18",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02489CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "dui-arrest-lauryn-allen",
       "date": "2026-12-18",
@@ -14,12 +100,14 @@
       "category": "dui",
       "severity": "other",
       "cases": [
-        "AK26123789"
+        "AK26123789",
+        "4FA-26-02493CR"
       ],
       "title": "DUI arrest: Lauryn Allen",
       "body": [
         "Lauryn Allen was arrested on a charge of driving under the influence - operating a vehicle while impaired by alcohol. Birch Lane, Fairbanks, Dec. 18 at about 11:20 p.m.; Alaska State Troopers.",
-        "Troopers say they responded to a report of a motor vehicle collision and found that she had been driving under the influence of alcohol and had struck an unoccupied vehicle parked in a yard. Troopers say she was remanded to the Fairbanks Correctional Center."
+        "Troopers say they responded to a report of a motor vehicle collision and found that she had been driving under the influence of alcohol and had struck an unoccupied vehicle parked in a yard. Troopers say she was remanded to the Fairbanks Correctional Center.",
+        "A court case, 4FA-26-02493CR, was opened on Dec. 19. No charging document has been filed and an arraignment is set for Dec. 29 at the Fairbanks courthouse. She is arrested, not convicted."
       ],
       "sources": [
         {
@@ -37,12 +125,14 @@
       "category": "dui",
       "severity": "other",
       "cases": [
-        "AK26123784"
+        "AK26123784",
+        "4FA-26-02492CR"
       ],
       "title": "DUI arrest: Ezra Hunt",
       "body": [
         "Ezra Hunt was arrested on a charge of driving under the influence - operating a vehicle while impaired by alcohol. Troopers say they found his vehicle stuck in a ditch near the softball fields off Davis Road in Fairbanks on Dec. 18 at about 10:39 p.m., and that he showed signs of impairment during field sobriety tests and later gave an evidentiary breath sample of .104.",
-        "Troopers say he was also charged with violating the conditions of his release for possessing and consuming alcohol and driving against court-ordered conditions. Alaska State Troopers made the arrest."
+        "Troopers say he was also charged with violating the conditions of his release for possessing and consuming alcohol and driving against court-ordered conditions. Alaska State Troopers made the arrest.",
+        "A court case, 4FA-26-02492CR, was opened on Dec. 19. No charging document has been filed and an arraignment is set for Dec. 29 at the Fairbanks courthouse. He is arrested, not convicted."
       ],
       "sources": [
         {
