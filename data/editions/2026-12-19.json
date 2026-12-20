@@ -1,10 +1,32 @@
 {
   "date": "2026-12-19",
-  "compiled": "17:16 AKST",
+  "compiled": "03:31 AKST Dec. 20",
   "window": "Dec. 18-19, 2026",
-  "summary": "A Fairbanks man is charged with felony evidence tampering and a misdemeanor weapons count after an arrest at the 900 block of Cushman Street late on Dec. 18, and was arraigned on Dec. 19. Fairbanks Police also report a trespass arrest on Gaffney Road and an arrest for driving with a revoked license, both on the evening of Dec. 18; the court case opened behind the second was closed the same day with no charge filed. Court cases were opened on Dec. 19 behind both of the drink-driving arrests troopers reported overnight, neither charged yet and both set for arraignment on Dec. 29. Fairbanks Police reported no events for Dec. 19. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
+  "summary": "A Fairbanks man is charged with felony evidence tampering and a misdemeanor weapons count after an arrest at the 900 block of Cushman Street late on Dec. 18, and was arraigned on Dec. 19. Fairbanks Police also report a trespass arrest on Gaffney Road and an arrest for driving with a revoked license, both on the evening of Dec. 18; the court case opened behind the second was closed the same day with no charge filed. Court cases were opened on Dec. 19 behind both of the drink-driving arrests troopers reported overnight, neither charged yet and both set for arraignment on Dec. 29. Fairbanks Police have since logged one arrest for Dec. 19, on a disorderly conduct charge at the 600 block of Cushman Street. The court's weekly charges report for Dec. 12-18 lists 42 filings in the coverage area, 41 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
   "commentary": null,
   "entries": [
+    {
+      "id": "disorderly-conduct-arrest-gibbons",
+      "date": "2026-12-19",
+      "time": "09:02",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "26003832"
+      ],
+      "title": "Disorderly conduct arrest: Lyle Gibbons",
+      "body": [
+        "Lyle Gibbons, 36, was arrested on a charge of disorderly conduct — making loud noise in a public or private place — recorded by police as a misdemeanor. 600 block of Cushman Street, Fairbanks, Dec. 19 at 9:02 a.m.; Fairbanks Police. Case 26003832."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 19",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
     {
       "id": "evidence-tampering-jirdon",
       "date": "2026-12-18",
