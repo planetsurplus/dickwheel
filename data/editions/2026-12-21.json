@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "compiled": "03:35 AKST",
+  "compiled": "05:06 AKST",
   "window": "Dec. 15–21, 2026",
-  "summary": "Alaska State Troopers have reported a domestic violence assault arrest made in Fairbanks on Dec. 15, five days after it happened. The court file opened behind that arrest does not yet carry a charging document. No new criminal case was filed at any of the four courthouses in the coverage area over the weekend, and the four Fairbanks cases charged on Dec. 20 remain set for arraignment on Dec. 29. Fairbanks Police reported no events for Dec. 20 or for Dec. 21 as of early Monday morning. The court's weekly charges report for Dec. 14-20 lists 43 filings in the coverage area, all at Fairbanks, and prints no Nenana, Healy or Delta Junction section at all. Troopers also reported two collisions, one on Dec. 14 at Chena Pump Road in which a driver was treated for minor injuries, and one on the night of Dec. 20 at University Avenue and College Road that produced a citation for an improper lane change; neither release states a criminal offense.",
+  "summary": "The Alaska Court System's dispositions report, refreshed early on Dec. 21, records 24 criminal cases in the Fairbanks area closed between Dec. 15 and Dec. 20. Thirteen were dismissed outright by the prosecution, three ended in guilty pleas, one ended in a split verdict after a trial at Delta Junction, and two closed without a charging document ever being filed, among them the file opened behind the Dec. 15 domestic violence assault arrest reported by troopers. Fairbanks Police have since reported one arrest for Dec. 20, on a misdemeanor criminal trespass charge. No new criminal case was filed at any of the four courthouses in the coverage area over the weekend, and the four Fairbanks cases charged on Dec. 20 remain set for arraignment on Dec. 29. The court's weekly charges report for Dec. 14-20 lists 43 filings in the coverage area, all at Fairbanks, and prints no Nenana, Healy or Delta Junction section at all. Troopers reported two collisions, one on Dec. 14 at Chena Pump Road in which a driver was treated for minor injuries, and one on the night of Dec. 20 at University Avenue and College Road that produced a citation for an improper lane change; neither release states a criminal offense.",
   "commentary": null,
   "entries": [
     {
@@ -20,7 +20,7 @@
       "body": [
         "Serena Willey was arrested on a charge of assault in the fourth degree, which covers recklessly injuring another person. Troopers record the charge as domestic violence related. Fairbanks, Dec. 15; Alaska State Troopers.",
         "Troopers say they responded to a report of a domestic disturbance and that the investigation determined a woman assaulted an adult male during an argument by striking him several times in the face, causing pain. They say probable cause was established on statements taken during the investigation and the woman's own admission, and that she was remanded to the Fairbanks Correctional Center.",
-        "Case 4FA-26-02475CR, before Judge Matthew C. Christian. The court record lists the case with an offense date of Dec. 15 and an offense location of Fairbanks, and no charging document has been filed in it. Troopers posted the release announcing the arrest on the evening of Dec. 20."
+        "Case 4FA-26-02475CR, before Judge Matthew C. Christian, carried an offense date of Dec. 15 and an offense location of Fairbanks. The court's dispositions report records that case closed on Dec. 16, with no charging document filed against its single count. Troopers posted the release announcing the arrest on the evening of Dec. 20."
       ],
       "sources": [
         {
@@ -30,6 +30,135 @@
         {
           "label": "Alaska Court System, criminal charges filed, Dec. 14-20",
           "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+        },
+        {
+          "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "trespass-arrest-dena-fields",
+      "date": "2026-12-20",
+      "time": "19:54",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003846"
+      ],
+      "title": "Criminal trespass arrest: Dena Lynn Fields",
+      "body": [
+        "Dena Lynn Fields, 53, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully upon premises, recorded by police as a misdemeanor. 500 block of Second Avenue, Fairbanks, Dec. 20 at 7:54 p.m.; Fairbanks Police.",
+        "Police case 26003846. No court case had been opened against the arrest as of early Dec. 21."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 20",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "trial-verdict-pavel-budnik",
+      "date": "2026-12-15",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4DJ-26-00056CR"
+      ],
+      "title": "Trial verdict at Delta Junction: Pavel Ivanovich Budnik acquitted on one count, convicted on two",
+      "body": [
+        "Pavel Ivanovich Budnik was acquitted after trial of terroristic threatening in the second degree, which covers a threat placing another person in fear of serious physical injury. The court recorded guilty verdicts after trial on a count of assault in the fourth degree, causing another person to fear injury, and on a count of violating conditions of release in a misdemeanor case. Delta Junction, offense date Sept. 20; the case closed Dec. 15.",
+        "Case 4DJ-26-00056CR. The court's dispositions report records no sentence."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "guilty-pleas-dec16-17",
+      "date": "2026-12-17",
+      "place": "Fairbanks and Nenana",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-24-00524CR",
+        "4FA-26-00081CR",
+        "4NE-26-00069CR"
+      ],
+      "title": "Three guilty pleas recorded in Fairbanks-area courts",
+      "body": [
+        "The court recorded guilty convictions after guilty plea in three cases closed between Dec. 16 and Dec. 17. Terry Osisana Sikvayugak pleaded guilty to disorderly conduct for challenging another person to fight, on a Fairbanks case with an offense date in March 2024 (case 4FA-24-00524CR). Shauna Mae Penn pleaded guilty to attempted hindering prosecution in the first degree, offense date in January 2026 (case 4FA-26-00081CR). Feodor Abramovich Kraskov pleaded guilty at Nenana to disorderly conduct for creating a hazardous condition, offense date in July 2026; a count of criminal mischief in the fourth degree in the same case was dismissed by the prosecution (case 4NE-26-00069CR).",
+        "The court's dispositions report records no sentences."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "felony-dui-dismissed-antonio-sisto",
+      "date": "2026-12-18",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-01616CR"
+      ],
+      "title": "Felony drink-driving charge dismissed: Antonio Lee Sisto Jr",
+      "body": [
+        "A charge of felony driving under the influence with two or more prior convictions against Antonio Lee Sisto Jr was dismissed by the prosecution. Fairbanks, offense date in August 2026; the case closed Dec. 18.",
+        "Case 4FA-26-01616CR."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "charges-dismissed-dec15-18",
+      "date": "2026-12-18",
+      "place": "Fairbanks, Nenana and Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4DJ-26-00069CR",
+        "4NE-26-00099CR",
+        "4FA-26-02388CR",
+        "4FA-26-00342CR",
+        "4FA-26-01484CR",
+        "4FA-26-01979CR",
+        "4FA-26-02228CR",
+        "4FA-25-01691CR",
+        "4FA-26-00867CR",
+        "4FA-26-01059CR",
+        "4FA-26-01844CR",
+        "4FA-26-01990CR"
+      ],
+      "title": "Charges dismissed in twelve more Fairbanks-area cases",
+      "body": [
+        "The prosecution dismissed all charges in twelve further cases closed in the coverage area between Dec. 15 and Dec. 18. At Delta Junction, counts of driving under the influence, refusing a chemical test and driving with a license revoked for a criminal offense against Chad James De Long (case 4DJ-26-00069CR). At Nenana, a count of assault in the fourth degree and two counts of assault when a child is present against Sho Morimoto (case 4NE-26-00099CR).",
+        "At Fairbanks: criminal trespass in the second degree and violating conditions of release against John H Born (4FA-26-02388CR); four counts of theft in the second degree of a firearm against Amanda Grace Reed (4FA-26-00342CR), and assault in the third degree causing fear of injury with a weapon together with leaving the scene of an accident against the same defendant (4FA-26-01484CR); assault in the fourth degree and assault when a child is present against Annette Katherine Ward (4FA-26-01979CR) and against Danny Wayne Adams (4FA-26-02228CR); leaving an accident without providing information against Anelise Gonsalves (4FA-25-01691CR); assault in the fourth degree against Lawrence Edward Pannick (4FA-26-00867CR); leaving the scene of an accident with unattended vehicle damage against Kent John Durick (4FA-26-01059CR); assault in the fourth degree, interfering with a report of a domestic violence crime and assault when a child is present against Julia Sophie Pasitnak (4FA-26-01844CR); and failing to stop for a school bus against James Arthur Nunley (4FA-26-01990CR).",
+        "A dismissal by the prosecution ends the case without a finding of guilt."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
         }
       ]
     }
@@ -389,15 +518,6 @@
       "next": "Calendar call Dec. 22, 2026",
       "judge": "Peterson, Earl A",
       "last_docket": "2026-12-01"
-    },
-    {
-      "case": "4FA-26-01857CR",
-      "defendant": "Clarke, Brenden James",
-      "level": "Fugitive from justice complaint",
-      "charges": "Fugitive from justice. Dismissed by the prosecution on Dec. 15, 2026 and closed",
-      "next": "None; the case is closed",
-      "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-15"
     },
     {
       "case": "4FA-26-01826CR",
