@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "compiled": "03:31 AKST",
+  "compiled": "17:18 AKST",
   "window": "Dec. 18–20, 2026",
-  "summary": "Alaska State Troopers report a drink-driving arrest in Fairbanks late on Dec. 19, after a traffic stop near the Mitchell Expressway and Airport Way, with a breath sample of .151. Fairbanks Police have since logged a disorderly conduct arrest for Dec. 19, having earlier reported no events for that date, and reported no events for Dec. 20 at the time of this report. A theft arrest Fairbanks Police logged for Dec. 18 is reported here for the first time. No new criminal case had been opened at the Fairbanks, Nenana, Healy or Delta Junction courts since Dec. 19, and the two cases opened behind Friday night's drink-driving arrests are still awaiting a charging document, with arraignment set for Dec. 29. The court's weekly charges report for Dec. 13-19 lists 44 filings in the coverage area, 43 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all. The U.S. Attorney's press index could not be read for this edition.",
+  "summary": "Four people have been charged in the Fairbanks court over arrests made on Dec. 19, and all four are arraigned on Dec. 29: two drink-driving cases, one of them also charging a refusal to take a chemical test; two counts of falsely reporting an emergency; and a disorderly conduct case that also charges violating a condition of release. Alaska State Troopers report a theft from a vehicle in Fairbanks on Dec. 19, with no arrest. Two cases opened behind Friday night's drink-driving arrests are still awaiting a charging document, with arraignment set for Dec. 29. The court's weekly charges report for Dec. 13-19 lists 44 filings in the coverage area, 43 at Fairbanks and one at Nenana, and prints no Healy or Delta Junction section at all; it does not include the Fairbanks case filed on Dec. 19 that is reported here, which falls inside its window.",
   "commentary": null,
   "entries": [
     {
@@ -12,14 +12,118 @@
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "dui",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
-        "AK26124031"
+        "4FA-26-02500CR"
       ],
       "title": "DUI arrest: Kaija Okkonen",
       "body": [
-        "Kaija Okkonen was arrested on a charge of driving under the influence — driving while impaired by alcohol.",
-        "Troopers say they stopped her vehicle near the intersection of the Mitchell Expressway and Airport Way in Fairbanks at about 10:48 p.m. on Dec. 19 for multiple traffic violations, that she showed signs of impairment during field sobriety tests, and that she later provided a breath sample of .151 grams of alcohol per 210 liters of breath. She was remanded to the Fairbanks Correctional Center."
+        "Kaija Okkonen is charged with driving under the influence — driving with a breath or blood alcohol level of .08 or more — a Class A misdemeanor.",
+        "Troopers say they stopped her vehicle near the intersection of the Mitchell Expressway and Airport Way in Fairbanks at about 10:48 p.m. on Dec. 19 for multiple traffic violations, that she showed signs of impairment during field sobriety tests, and that she later provided a breath sample of .151 grams of alcohol per 210 liters of breath. She was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02500CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 20",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/20/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-chalmer-myers",
+      "date": "2026-12-19",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02501CR"
+      ],
+      "title": "DUI charge: Chalmer Jacob Myers",
+      "body": [
+        "Chalmer Jacob Myers is charged with driving under the influence of alcohol or a controlled substance, and with refusing to submit to a chemical test after a drink-driving arrest. Both counts are Class A misdemeanors.",
+        "The offense is dated Dec. 19 at Fairbanks. Case 4FA-26-02501CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "false-report-arrest-tamila-hite",
+      "date": "2026-12-19",
+      "time": "16:06",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02502CR"
+      ],
+      "title": "False report arrest: Tamila Renee Hite",
+      "body": [
+        "Tamila Renee Hite, 49, is charged with two counts of giving false information or making a false report — falsely reporting a fire or other emergency — each a Class A misdemeanor.",
+        "3200 block of Adams Drive, Fairbanks, Dec. 19 at 4:06 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02502CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 19",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "disorderly-conduct-arrest-gibbons",
+      "date": "2026-12-19",
+      "time": "09:02",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02503CR"
+      ],
+      "title": "Disorderly conduct arrest: Lyle Gibbons",
+      "body": [
+        "Lyle Gibbons, 36, is charged with disorderly conduct — making unreasonably loud noise — and with violating a condition a court set for his release in a misdemeanor case. Both counts are Class B misdemeanors.",
+        "600 block of Cushman Street, Fairbanks, Dec. 19 at 9:02 a.m.; Fairbanks Police.",
+        "Case 4FA-26-02503CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 19",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-from-vehicle-fairbanks-dec19",
+      "date": "2026-12-19",
+      "time": "11:57",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "other",
+      "cases": [],
+      "title": "Theft from a vehicle reported in Fairbanks",
+      "body": [
+        "A front license plate, a pair of keys and a pack of cigarettes were reported stolen from a vehicle in Fairbanks. The report was made at about 11:57 a.m. on Dec. 19.",
+        "Alaska State Troopers say the investigation is pending further leads. No arrest has been reported and no one has been charged."
       ],
       "sources": [
         {
@@ -29,35 +133,13 @@
       ]
     },
     {
-      "id": "disorderly-conduct-arrest-gibbons",
-      "date": "2026-12-19",
-      "time": "09:02",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police Department",
-      "category": "other",
-      "severity": "other",
-      "cases": [
-        "26003832"
-      ],
-      "title": "Disorderly conduct arrest: Lyle Gibbons",
-      "body": [
-        "Lyle Gibbons, 36, was arrested on a charge of disorderly conduct — making loud noise in a public or private place — recorded by police as a misdemeanor. 600 block of Cushman Street, Fairbanks, Dec. 19 at 9:02 a.m.; Fairbanks Police. Case 26003832."
-      ],
-      "sources": [
-        {
-          "label": "Fairbanks Police daily bulletin, Dec. 19",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        }
-      ]
-    },
-    {
       "id": "theft-arrest-peterson-lacey-dec18",
       "date": "2026-12-18",
       "time": "12:00",
       "place": "Fairbanks",
-      "agency": "Fairbanks Police Department",
+      "agency": "Fairbanks Police",
       "category": "property",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
         "26002252"
       ],
