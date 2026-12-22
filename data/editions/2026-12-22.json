@@ -1,12 +1,55 @@
 {
   "date": "2026-12-22",
-  "compiled": "03:28 AKST",
+  "compiled": "07:12 AKST",
   "window": "Dec. 21–22, 2026",
-  "summary": "Two of the three men indicted in federal court at Fairbanks on Dec. 18 are set for arraignment on Dec. 23; the indictments themselves remain unreadable without payment and no charge is reported. Alaska State Troopers reported two Fairbanks domestic violence matters from Dec. 21, one ending in an arrest on two counts of assault in the fourth degree and one in which charges were forwarded without an arrest. A criminal trespass arrest made on the morning of Dec. 21 reached the Fairbanks Police bulletin and matches a court case opened the same day in which no charging document has been filed. The Alaska Court System's weekly charges report, refreshed late on Dec. 21, lists 42 filings in the coverage area for Dec. 15–21 — 41 at Fairbanks and one at Nenana — and prints no Healy or Delta Junction section at all; those counts are the report's own for its window. Troopers and Fairbanks Police had each reported nothing for Dec. 22 at the time of reading.",
+  "summary": "A Fort Wainwright soldier has been indicted in federal court over the Dec. 2 armed robbery of a Fairbanks marijuana store. Two other defendants indicted the same day are due in federal court in Fairbanks on Dec. 23. Alaska State Troopers reported two Fairbanks domestic violence matters from Dec. 21, one of them ending in an arrest. Fairbanks Police arrested a man on a criminal trespass charge the same morning. The Alaska Court System's weekly report lists 42 criminal filings in the coverage area for Dec. 15-21: 41 at Fairbanks and one at Nenana.",
   "commentary": null,
   "entries": [
     {
-      "id": "federal-indictments-writs-fairbanks-dec21-update-2026-12-22",
+      "id": "armed-robbery-golden-federal-indictment-2026-12-22",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "FBI, Army CID and Fairbanks Police",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00026",
+        "4FA-26-02393CR"
+      ],
+      "title": "Fort Wainwright soldier indicted in armed robbery of Fairbanks marijuana store: Quintin Golden",
+      "body": [
+        "Quintin Golden, 22, a soldier at Fort Wainwright, is charged in federal court with robbing a Fairbanks marijuana store at gunpoint. A federal grand jury indicted him Dec. 18 on two counts: interference with commerce by robbery, and brandishing a firearm during a crime of violence.",
+        "Prosecutors say Golden walked into Grass Station 49 on South Cushman Street on Dec. 2, pointed a gun at an employee and left with store products. Fairbanks Police logged the robbery at 8:49 a.m. The News-Miner reports that the robber wore black clothing, a gray face mask and Army-issue cold-weather gloves, took about $500 worth of THC vape cartridges and ran toward Gaffney Road.",
+        "According to the News-Miner's account of the investigation, security video from the store and a nearby business led police to a vehicle registered to Golden. Nobody was home when officers went to his residence, so they contacted his chain of command, who told them he was already being discharged over alleged THC use. Army investigators detained him Dec. 3. Police searched his Fairbanks apartment that afternoon and reported finding clothing that matched the video and a Beretta 9 mm pistol.",
+        "The U.S. Attorney's Office says the robbery count carries up to 40 years in prison. The firearm count carries at least seven years and up to life, served after any robbery sentence.",
+        "Golden also faces a state case over the same robbery. A Fairbanks grand jury indicted him Dec. 10 on robbery in the first degree, a Class A felony punishable by up to 20 years, along with assault in the third degree and theft in the second degree, both Class C felonies punishable by up to five years. A misdemeanor theft count was added. The News-Miner reports he pleaded not guilty at his Superior Court arraignment, held Dec. 16.",
+        "On Dec. 21 the federal court ordered him brought over from state custody. No federal hearing was on the calendar as of Dec. 22. In the state case, 4FA-26-02393CR, the next hearing is Jan. 28 and trial is set for the week of Feb. 16."
+      ],
+      "sources": [
+        {
+          "label": "U.S. Attorney's Office, District of Alaska, Dec. 21",
+          "url": "https://www.justice.gov/usao-ak/pr/fort-wainwright-service-member-charged-robbery-and-brandishing-firearm"
+        },
+        {
+          "label": "Fairbanks Daily News-Miner, Dec. 22",
+          "url": "https://www.newsminer.com/news/military/fort-wainwright-soldier-faces-federal-charges-over-pot-store-robbery/article_bbea90b0-5cdb-4f1a-bbb6-4d4728ee42d0.html"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02393CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        },
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 2 and Dec. 3",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        }
+      ]
+    },
+    {
+      "id": "federal-arraignments-sanchez-ostlund-2026-12-22",
       "date": "2026-12-22",
       "place": "Fairbanks",
       "agency": "U.S. District Court, District of Alaska",
@@ -14,14 +57,12 @@
       "severity": "felony",
       "cases": [
         "4:26-cr-00025",
-        "4:26-cr-00026",
         "4:26-cr-00027"
       ],
-      "title": "Federal arraignments set for two of the three men indicted at Fairbanks",
+      "title": "Two more federal defendants due in Fairbanks court Wednesday",
       "body": [
-        "Two of the three men indicted in the Fairbanks division of U.S. District Court on Dec. 18 are set to be arraigned on Dec. 23. The court's public calendar lists Sanchez, case 4:26-cr-00025, at 10 a.m., and Ostlund, case 4:26-cr-00027, at 10:45 a.m., each for an arraignment and a detention hearing before U.S. Magistrate Judge Scott A. Oravec in Fairbanks Courtroom 1. No hearing is listed for the third case, 4:26-cr-00026, against Golden.",
-        "The court ordered all three defendants produced from state custody on writs of habeas corpus ad prosequendum on Dec. 21. A writ of habeas corpus ad prosequendum is the order by which a federal court has a person held by another authority brought before it to be prosecuted.",
-        "What the three are charged with is still not public. The indictment on each docket is available only for purchase from the federal records system and no free copy has been filed, so no charge is reported here."
+        "Two other defendants indicted by the federal grand jury on Dec. 18 are due in court in Fairbanks on Wednesday, Dec. 23. Sanchez, case 4:26-cr-00025, is set for 10 a.m. and Ostlund, case 4:26-cr-00027, for 10:45 a.m. Each has an arraignment, where the charges are presented, and a detention hearing, where a judge decides on custody. Both are before U.S. Magistrate Judge Scott A. Oravec.",
+        "Both were ordered brought from state custody on Dec. 21. Prosecutors have not announced the charges in either case."
       ],
       "sources": [
         {
@@ -31,10 +72,6 @@
         {
           "label": "U.S. District Court, District of Alaska, ECF docket feed",
           "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
-        },
-        {
-          "label": "CourtListener RECAP Archive, docket 4:26-cr-00027",
-          "url": "https://www.courtlistener.com/?q=%224%3A26-cr-00027%22&type=r&court=akd"
         }
       ]
     },
@@ -239,11 +276,20 @@
       "last_docket": "2026-12-16"
     },
     {
+      "case": "4:26-cr-00026",
+      "defendant": "Golden, Quintin",
+      "level": "Federal felony",
+      "charges": "Interference with commerce by robbery; brandishing a firearm during and in relation to a crime of violence. Indicted Dec. 18 over a Dec. 2 robbery",
+      "next": "No federal hearing calendared",
+      "judge": "Not stated",
+      "last_docket": "2026-12-21"
+    },
+    {
       "case": "4FA-26-02393CR",
       "defendant": "Golden, Quintin Edward",
       "level": "Class A felony",
-      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree; theft in the third degree. Four indicted counts over a Dec. 2 robbery. The Dec. 16 arraignment is recorded held",
-      "next": "Omnibus hearing Jan. 28, 2027",
+      "charges": "Robbery in the first degree, armed with a deadly weapon; assault in the third degree; theft in the second degree - three indicted counts over a Dec. 2 robbery - and theft in the third degree, a misdemeanor added by information",
+      "next": "Omnibus hearing Jan. 28, 2027; trial week of Feb. 16, 2027",
       "judge": "Bennett, Brent E",
       "last_docket": "2026-12-16"
     },
@@ -655,6 +701,10 @@
       "url": "https://www.newsminer.com/news/public_safety_report/"
     },
     {
+      "name": "Fairbanks Daily News-Miner",
+      "url": "https://www.newsminer.com/"
+    },
+    {
       "name": "U.S. District Court, District of Alaska, ECF docket feed",
       "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
     },
@@ -662,5 +712,12 @@
       "name": "CourtListener RECAP Archive",
       "url": "https://www.courtlistener.com/"
     }
+  ],
+  "highlights": [
+    "Fort Wainwright soldier indicted in armed robbery of Fairbanks marijuana store: Quintin Golden",
+    "Two more federal defendants due in Fairbanks court Wednesday",
+    "Domestic violence assault arrest: Gilbert Maycumber",
+    "Criminal trespass arrest: Michael Eli Morry",
+    "Charges forwarded after Birch Lane disturbance"
   ]
 }
