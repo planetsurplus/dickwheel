@@ -1,10 +1,172 @@
 {
   "date": "2026-12-21",
-  "compiled": "05:06 AKST",
+  "compiled": "17:15 AKST",
   "window": "Dec. 15–21, 2026",
-  "summary": "The Alaska Court System's dispositions report, refreshed early on Dec. 21, records 24 criminal cases in the Fairbanks area closed between Dec. 15 and Dec. 20. Thirteen were dismissed outright by the prosecution, three ended in guilty pleas, one ended in a split verdict after a trial at Delta Junction, and two closed without a charging document ever being filed, among them the file opened behind the Dec. 15 domestic violence assault arrest reported by troopers. Fairbanks Police have since reported one arrest for Dec. 20, on a misdemeanor criminal trespass charge. No new criminal case was filed at any of the four courthouses in the coverage area over the weekend, and the four Fairbanks cases charged on Dec. 20 remain set for arraignment on Dec. 29. The court's weekly charges report for Dec. 14-20 lists 43 filings in the coverage area, all at Fairbanks, and prints no Nenana, Healy or Delta Junction section at all. Troopers reported two collisions, one on Dec. 14 at Chena Pump Road in which a driver was treated for minor injuries, and one on the night of Dec. 20 at University Avenue and College Road that produced a citation for an improper lane change; neither release states a criminal offense.",
+  "summary": "The federal court's public docket feed shows three indictments returned in the Fairbanks division of U.S. District Court on Dec. 18, and on Dec. 21 the court ordered all three defendants produced from state custody on writs of habeas corpus ad prosequendum. The indictments are not publicly readable, so no charge is reported here. Six criminal cases were opened at the Fairbanks courthouse on Dec. 21, four of them with no charging document yet filed, including one opened behind a criminal trespass arrest made on Dec. 20. A case was also opened at the Nenana court on a Healy traffic stop of Dec. 18, and a drink-driving case opened on Dec. 19 was charged on two counts. The Alaska Court System's dispositions report, refreshed early on Dec. 21, records 24 criminal cases in the Fairbanks area closed between Dec. 15 and Dec. 20: thirteen dismissed outright by the prosecution, three ended in guilty pleas, one in a split verdict after a trial at Delta Junction, and two closed without a charging document ever being filed. The court's weekly charges report for Dec. 14-20 lists 43 filings in the coverage area, all at Fairbanks, and prints no Nenana, Healy or Delta Junction section at all. Troopers reported two collisions, one on Dec. 14 at Chena Pump Road in which a driver was treated for minor injuries, and one on the night of Dec. 20 at University Avenue and College Road that produced a citation for an improper lane change; neither release states a criminal offense.",
   "commentary": null,
   "entries": [
+    {
+      "id": "federal-indictments-writs-fairbanks-dec21",
+      "date": "2026-12-21",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court, District of Alaska",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00025",
+        "4:26-cr-00026",
+        "4:26-cr-00027"
+      ],
+      "title": "Three federal indictments at Fairbanks, and writs issued to produce the defendants from state custody",
+      "body": [
+        "Three criminal cases were opened in the Fairbanks division of the U.S. District Court for the District of Alaska on Dec. 18, each on an indictment returned that day: United States v. Sanchez, case 4:26-cr-00025; United States v. Golden, case 4:26-cr-00026; and United States v. Ostlund, case 4:26-cr-00027.",
+        "On Dec. 21 the court docketed a notice that the defendant was in state custody in two of the three cases, and in all three a motion for a writ of habeas corpus ad prosequendum, the order granting it and the writ itself. That writ is the order by which a federal court has a person held by another authority brought before it for prosecution. Hearings were set or reset in two of the cases the same afternoon. None has yet appeared on the court's public calendar for Fairbanks.",
+        "The indictments in all three cases are available only for purchase through the federal records system and no free copy has been filed. What each defendant is charged with is therefore not reported here.",
+        "Two other Fairbanks-division criminal cases moved on Dec. 21. In United States v. Pitka, case 4:26-cr-00022, the court docketed a notice of arrest and a warrant returned executed on the morning of Dec. 21. In United States v. Nance, case 4:25-cr-00013, indicted in August 2025, the court docketed a revised final presentence investigation report."
+      ],
+      "sources": [
+        {
+          "label": "U.S. District Court, District of Alaska, ECF public docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        },
+        {
+          "label": "CourtListener RECAP, District of Alaska dockets",
+          "url": "https://www.courtlistener.com/"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, public calendar",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-dena-fields",
+      "date": "2026-12-20",
+      "time": "19:54",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02504CR",
+        "26003846"
+      ],
+      "title": "Criminal trespass arrest: Dena Lynn Fields",
+      "body": [
+        "Dena Lynn Fields, 53, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully upon premises, recorded by police as a misdemeanor. 500 block of Second Avenue, Fairbanks, Dec. 20 at 7:54 p.m.; Fairbanks Police. Police case 26003846.",
+        "Case 4FA-26-02504CR was opened in the Fairbanks court on Dec. 21, before Judge Ben A. Seekins, with an offense date of Dec. 20 and an offense location of Fairbanks. Its single count is recorded as charging document pending or not filed, so no charge has yet been filed by the state and no charge class is given. Arraignment is set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 20",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02504CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charges-ezra-hunt",
+      "date": "2026-12-18",
+      "time": "22:39",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02492CR"
+      ],
+      "title": "Drink-driving charges: Ezra Bryan Hunt",
+      "body": [
+        "Ezra Bryan Hunt is charged with driving with a breath or blood alcohol level of .08 percent or more, a Class A misdemeanor, and with violating conditions of release in a misdemeanor case, a Class B misdemeanor. Fairbanks, Dec. 18 at about 10:39 p.m.; Alaska State Troopers.",
+        "Troopers say they contacted him after locating his vehicle stuck in a ditch near the softball fields off Davis Road, that he showed signs of impairment during field sobriety tests, and that he provided an evidentiary breath sample of .104. They say he was also charged with violating his conditions of release for possessing and consuming alcohol and operating a motor vehicle against a court order.",
+        "Case 4FA-26-02492CR, before Judge Matthew C. Christian. The case was opened on Dec. 19 and the charges were filed on Dec. 21. Arraignment is set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 19",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02492CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "restricted-license-charge-jaydon-bjorklund",
+      "date": "2026-12-18",
+      "time": "19:48",
+      "place": "Healy",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4NE-26-00117CR"
+      ],
+      "title": "Driving in violation of a restricted license: Jaydon Bjorklund",
+      "body": [
+        "Jaydon Bjorklund, 19, of Salcha is charged with driving in violation of a restricted license, a misdemeanor the court record does not classify. Mile 249 of the Parks Highway, Healy, Dec. 18 at about 7:48 p.m.; Alaska State Troopers.",
+        "Troopers say they stopped the vehicle for a moving violation, that the investigation determined the driver was driving in violation of a license restriction, and that he was issued a misdemeanor summons returnable in the Nenana court.",
+        "Case 4NE-26-00117CR, before Judge Raechyl D. Huisingh, filed Dec. 19. Arraignment is set for Dec. 28 at the Nenana courthouse."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 18",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, case 4NE-26-00117CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "drug-possession-charge-grafton-francis",
+      "date": "2026-09-16",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "drug",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02507CR"
+      ],
+      "title": "Drug possession charge: Grafton John Francis",
+      "body": [
+        "Grafton John Francis is charged with misconduct involving a controlled substance in the fifth degree, which covers possessing any amount of a scheduled substance, a Class A misdemeanor. Fairbanks, Sept. 16.",
+        "Case 4FA-26-02507CR, before Judge Matthew C. Christian, filed Dec. 18. No hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02507CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "plates-charge-romaine-brinkley",
+      "date": "2026-12-08",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02509CR"
+      ],
+      "title": "Improper use of registration or plates: Romaine Kpell Brinkley",
+      "body": [
+        "Romaine Kpell Brinkley is charged with improper use of registration, title or plates, a misdemeanor the court record does not classify. Fairbanks, Dec. 8.",
+        "Case 4FA-26-02509CR, before Judge Ben A. Seekins, filed Dec. 17. Arraignment is set for Dec. 22, with a pre-trial conference on Feb. 18, 2027 and a trial week beginning Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02509CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "dv-assault-arrest-serena-willey",
       "date": "2026-12-15",
@@ -34,29 +196,6 @@
         {
           "label": "Alaska Court System, criminal cases disposed, Nov. 1 to Dec. 21",
           "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
-        }
-      ]
-    },
-    {
-      "id": "trespass-arrest-dena-fields",
-      "date": "2026-12-20",
-      "time": "19:54",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police Department",
-      "category": "property",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003846"
-      ],
-      "title": "Criminal trespass arrest: Dena Lynn Fields",
-      "body": [
-        "Dena Lynn Fields, 53, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully upon premises, recorded by police as a misdemeanor. 500 block of Second Avenue, Fairbanks, Dec. 20 at 7:54 p.m.; Fairbanks Police.",
-        "Police case 26003846. No court case had been opened against the arrest as of early Dec. 21."
-      ],
-      "sources": [
-        {
-          "label": "FPD daily bulletin, Dec. 20",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     },
@@ -700,6 +839,14 @@
     {
       "name": "Fairbanks Daily News-Miner public safety report",
       "url": "https://www.newsminer.com/news/public_safety_report/"
+    },
+    {
+      "name": "U.S. District Court, District of Alaska, ECF docket feed",
+      "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+    },
+    {
+      "name": "CourtListener RECAP Archive",
+      "url": "https://www.courtlistener.com/"
     }
   ]
 }
