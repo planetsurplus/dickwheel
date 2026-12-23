@@ -1,10 +1,41 @@
 {
   "date": "2026-12-22",
-  "compiled": "07:12 AKST",
-  "window": "Dec. 21–22, 2026",
-  "summary": "A Fort Wainwright soldier has been indicted in federal court over the Dec. 2 armed robbery of a Fairbanks marijuana store. Two other defendants indicted the same day are due in federal court in Fairbanks on Dec. 23. Alaska State Troopers reported two Fairbanks domestic violence matters from Dec. 21, one of them ending in an arrest. Fairbanks Police arrested a man on a criminal trespass charge the same morning. The Alaska Court System's weekly report lists 42 criminal filings in the coverage area for Dec. 15-21: 41 at Fairbanks and one at Nenana.",
+  "compiled": "17:18 AKST",
+  "window": "Dec. 19–22, 2026",
+  "summary": "A former Department of Defense civilian employee of Child and Youth Services on Fort Wainwright has been charged in federal court with receipt of child sexual abuse material and is due in court in Fairbanks on Dec. 23, alongside two other federal defendants indicted on Dec. 18. Prosecutors dismissed all three Class A felony methamphetamine counts in a Fairbanks Superior Court case, and the trial in a North Pole kidnapping case was put back to February. Five new criminal cases were filed at the Fairbanks courthouse, among them a felony theft charge and a two-count domestic violence assault charge. The Alaska Court System's weekly report lists 42 criminal filings in the coverage area for Dec. 15-21: 41 at Fairbanks and one at Nenana.",
   "commentary": null,
   "entries": [
+    {
+      "id": "csam-charge-christopher-pitka",
+      "date": "2026-12-22",
+      "place": "Fort Wainwright",
+      "agency": "FBI and Army Criminal Investigation Division",
+      "category": "other",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00022"
+      ],
+      "title": "Federal child sexual abuse material charge: Christopher Pitka",
+      "body": [
+        "Christopher Pitka, 32, of Fairbanks, a former Department of Defense civilian employee of Child and Youth Services on Fort Wainwright, is charged in federal court with one count of receipt of child pornography — knowingly receiving child sexual abuse material. A conviction carries a mandatory minimum of five years in prison. The U.S. Attorney's Office for the District of Alaska announced the charge on Dec. 22 and says he was arrested last week in Anchorage.",
+        "Prosecutors say court documents allege the material was received between Sept. 1 and Nov. 1, 2026. The FBI Anchorage Field Office's Child Exploitation and Human Trafficking Task Force and the Army Criminal Investigation Division are investigating, with assistance from the Air Force Office of Special Investigations, and the FBI has asked anyone with information to contact its Anchorage office at (907) 276-4441 or tips.fbi.gov.",
+        "The federal case in Fairbanks is 4:26-cr-00022. An arraignment and a detention hearing are set for 1:30 p.m. on Dec. 23 before U.S. Magistrate Judge Scott A. Oravec. He is charged, and an indictment is an allegation."
+      ],
+      "sources": [
+        {
+          "label": "U.S. Attorney, District of Alaska, Dec. 22",
+          "url": "https://www.justice.gov/usao-ak/pr/former-child-and-youth-services-civilian-employee-fort-wainwright-arrested-receipt-child"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, public calendar",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        }
+      ]
+    },
     {
       "id": "armed-robbery-golden-federal-indictment-2026-12-22",
       "date": "2026-12-22",
@@ -76,25 +107,168 @@
       ]
     },
     {
-      "id": "dv-assault-arrest-gilbert-maycumber",
+      "id": "drug-case-dismissed-william-ostlund",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-01818CR"
+      ],
+      "title": "Prosecutors dismiss three methamphetamine felony counts: William Bruce Ostlund",
+      "body": [
+        "All three counts against William Bruce Ostlund in case 4FA-26-01818CR were dismissed by the prosecution on Dec. 22 and the case is closed. He had been indicted on Sept. 24 on three counts of misconduct involving a controlled substance in the second degree — manufacturing or delivering methamphetamine — each a Class A felony, punishable by up to 20 years.",
+        "The counts carried offense dates of April 21, June 24 and July 8, 2026, all in Fairbanks. A calendar call was held on Dec. 22 before Judge Earl A. Peterson and the trial week of Jan. 11, 2027 was vacated. The court record does not state a reason for the dismissal."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-01818CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "kidnapping-case-claxton-update-2026-12-22",
+      "date": "2026-12-22",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-01890CR"
+      ],
+      "title": "Kidnapping case trial put back to February: Dante Claxton",
+      "body": [
+        "The trial week of Jan. 11, 2027 in the kidnapping case against Dante Nathaniel Larry Claxton has been reset. A calendar call was held on Dec. 22 before Judge Earl A. Peterson, and an omnibus hearing is now set for Feb. 4, 2027 with a trial week beginning Feb. 22, 2027.",
+        "Claxton is charged on a grand jury indictment with kidnapping with injury or sexual assault — an unclassified felony, punishable by up to 99 years — and with assault in the fourth degree and interfering with a report of a domestic violence crime, both Class A misdemeanors. All three counts are recorded domestic violence related. The offense date is Sept. 22, 2026 at North Pole. No plea, bail or custody change is recorded."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-01890CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charged-gilbert-maycumber",
       "date": "2026-12-21",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02514CR",
         "AK26124494"
       ],
-      "title": "Domestic violence assault arrest: Gilbert Maycumber",
+      "title": "Domestic violence assault charge: Gilbert Michael Maycumber",
       "body": [
-        "Gilbert Maycumber was arrested on two counts of assault in the fourth degree — recklessly injuring someone or placing them in fear of injury. Forest Hollow Drive, Fairbanks, Dec. 21; Alaska State Troopers.",
-        "Troopers say they responded to a report of a domestic disturbance at a residence and determined that Maycumber assaulted a household member during an alcohol-related dispute, causing minor injury. The release states that no children were present. He was remanded to the Fairbanks Correctional Center.",
-        "No court case had been opened in that name as of early Dec. 22."
+        "Gilbert Michael Maycumber is charged with two counts of assault in the fourth degree — one for recklessly injuring someone and one for causing fear of injury — both Class A misdemeanors, and both recorded by the court as domestic violence related. Forest Hollow Drive, Fairbanks, Dec. 21; Alaska State Troopers.",
+        "Troopers say they responded to a report of a domestic disturbance at a residence and determined that he assaulted a household member during an alcohol-related dispute, causing minor injury. The release states that no children were present. He was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02514CR, before Judge Ben A. Seekins. He was arraigned on Dec. 22 and released on conditions. A pre-trial conference is set for Feb. 18, 2027."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 21",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02514CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "felony-theft-charge-joseph-kelly-jr",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02513CR"
+      ],
+      "title": "Felony theft charge: Joseph Kelly Jr",
+      "body": [
+        "Joseph Kelly Jr is charged with theft in the second degree — taking property worth $750 to $24,999 — a Class C felony, punishable by up to five years. The offense is dated Dec. 20 in Fairbanks.",
+        "Case 4FA-26-02513CR, before Judge Kirk F. Schwalm. He was arraigned on Dec. 22, an attorney was appointed and release conditions were set. A preliminary hearing is set for Dec. 31."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02513CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-dena-fields",
+      "date": "2026-12-20",
+      "time": "19:54",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02504CR",
+        "26003846"
+      ],
+      "title": "Criminal trespass charge: Dena Lynn Fields",
+      "body": [
+        "Dena Lynn Fields, 53, is charged with criminal trespass in the second degree — entering or remaining unlawfully on another's premises — a Class B misdemeanor. 500 block of Second Avenue, Fairbanks, Dec. 20 at 7:54 p.m.; Fairbanks Police. Police case 26003846.",
+        "Case 4FA-26-02504CR, before Judge Ben A. Seekins. The charging document was filed on Dec. 22 and arraignment is set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 20",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02504CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-indecent-exposure-charge-alan-bronson",
+      "date": "2026-12-21",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02505CR"
+      ],
+      "title": "Drunk driving and indecent exposure charges: Alan Paul Bronson",
+      "body": [
+        "Alan Paul Bronson is charged with driving under the influence of alcohol or drugs, a Class A misdemeanor, and with indecent exposure in the second degree with a victim aged 18 or over, a Class B misdemeanor. The offense is dated Dec. 21 with an offense location of North Pole.",
+        "Case 4FA-26-02505CR. The charging document was filed on Dec. 22 and arraignment is set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02505CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "license-charge-trever-edstrom",
+      "date": "2026-12-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02506CR"
+      ],
+      "title": "Driving with a revoked license charge: Trever Paul Edstrom",
+      "body": [
+        "Trever Paul Edstrom is charged with driving with a canceled, revoked or suspended license after a previous conviction, a Class A misdemeanor. The offense is dated Dec. 21 in Fairbanks.",
+        "Case 4FA-26-02506CR. The charging document was filed on Dec. 22 and arraignment is set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02506CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
@@ -131,6 +305,55 @@
       ]
     },
     {
+      "id": "vcor-arrest-donald-pannick",
+      "date": "2026-12-22",
+      "time": "02:00",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26124552"
+      ],
+      "title": "Arrest for violating conditions of release: Donald Pannick",
+      "body": [
+        "Donald Pannick was arrested on a charge of violating his conditions of release. Fairbanks, Dec. 22 at about 2 a.m.; Alaska State Troopers.",
+        "Troopers say they responded to multiple 911 hang-up calls and determined that he was violating his conditions of release. He was remanded to the Fairbanks Correctional Center. He has an open Fairbanks case, 4FA-26-01929CR, charging harassment in the first degree, a Class A misdemeanor, with an arraignment set for Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 22",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-01929CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "domestic-disturbance-north-pole-dec22",
+      "date": "2026-12-22",
+      "time": "03:16",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26124553"
+      ],
+      "title": "Charges forwarded after North Pole domestic disturbance",
+      "body": [
+        "Troopers were called at about 3:16 a.m. on Dec. 22 to a residence in North Pole on a report of a delayed domestic disturbance. The release states the complainant alleged the suspect struck her with a wood stove door and spat in her face before walking away, that the suspect could not be located, and that charges have been forwarded. No one was arrested and no one is named."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 22",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
       "id": "birch-lane-disturbance-charges-forwarded-dec21",
       "date": "2026-12-21",
       "time": "06:00",
@@ -149,6 +372,126 @@
         {
           "label": "AST daily dispatch, Dec. 21",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
+      "id": "permit-arrest-kayleah-peter",
+      "date": "2026-12-21",
+      "time": "05:35",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003863"
+      ],
+      "title": "Instruction permit arrest: Kayleah Renee Peter",
+      "body": [
+        "Kayleah Renee Peter, 19, was arrested on a charge of driving in violation of an instruction permit, recorded by police as a misdemeanor. 100 block of Wilson Street at Twenty-Eighth Avenue, Fairbanks, Dec. 21 at 5:35 a.m.; Fairbanks Police. Police case 26003863.",
+        "No court case has been opened in that name."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 21",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "minor-consuming-arrest-michael-ahgook-hugo",
+      "date": "2026-12-19",
+      "time": "20:09",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003864"
+      ],
+      "title": "Minor consuming alcohol arrest: Michael Jonas Ahgook-Hugo",
+      "body": [
+        "Michael Jonas Ahgook-Hugo, 20, was arrested on a charge of a minor consuming, possessing or controlling alcohol, first or second offense, recorded by police as a misdemeanor. 400 block of Merhar Avenue, Fairbanks, Dec. 19 at 8:09 p.m.; Fairbanks Police. Police case 26003864.",
+        "No court case has been opened in that name."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 19",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "burglary-cushman-street-dec21",
+      "date": "2026-12-21",
+      "time": "01:08",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "26003848"
+      ],
+      "title": "Forced burglary reported on Cushman Street",
+      "body": [
+        "Fairbanks Police recorded a forced burglary at the 1100 block of Cushman Street at 1:08 a.m. on Dec. 21, under police case 26003848. No one has been arrested and no one is named. The bulletin states nothing further about what was taken or how entry was made."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 21",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-jordan-prine",
+      "date": "2026-10-04",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02510CR"
+      ],
+      "title": "Drunk driving charge: Jordan James Kenneth Prine",
+      "body": [
+        "Jordan James Kenneth Prine is charged with driving under the influence of alcohol or drugs, a Class A misdemeanor, on an offense dated Oct. 4 in Fairbanks.",
+        "Case 4FA-26-02510CR, before Judge Matthew C. Christian. A summons was issued on Dec. 22. No hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02510CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "license-charge-nicole-thompson",
+      "date": "2026-12-17",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02512CR"
+      ],
+      "title": "Driving with a revoked license charge: Nicole Noelle Thompson",
+      "body": [
+        "Nicole Noelle Thompson is charged with driving with a canceled, revoked or suspended license after a previous conviction, a Class A misdemeanor, on an offense dated Dec. 17 in Fairbanks.",
+        "Case 4FA-26-02512CR, before Judge Matthew C. Christian. Arraignment is set for Jan. 12, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02512CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     }
@@ -514,7 +857,7 @@
       "defendant": "Claxton, Dante Nathaniel Larry",
       "level": "Unclassified felony",
       "charges": "Kidnapping with injury or sexual assault; assault in the fourth degree; interfering with a report of a domestic violence crime - all recorded domestic violence related",
-      "next": "Calendar call Dec. 22, 2026; trial week of Jan. 11, 2027",
+      "next": "Omnibus hearing Feb. 4, 2027; trial week of Feb. 22, 2027",
       "judge": "Peterson, Earl A",
       "last_docket": "2026-12-01"
     },
@@ -526,15 +869,6 @@
       "next": "Omnibus hearing Jan. 21, 2027",
       "judge": "Welch, Amy K",
       "last_docket": "2026-11-20"
-    },
-    {
-      "case": "4FA-26-01818CR",
-      "defendant": "Ostlund, William Bruce",
-      "level": "Class A felony",
-      "charges": "Three counts of misconduct involving a controlled substance in the second degree, manufacture or delivery of methamphetamine",
-      "next": "Calendar call Dec. 22, 2026; trial week of Jan. 11, 2027",
-      "judge": "Peterson, Earl A",
-      "last_docket": "2026-11-17"
     },
     {
       "case": "4FA-26-01644CR",
@@ -661,6 +995,15 @@
       "next": "Arraignment Dec. 29, 2026",
       "judge": "Not stated on the file",
       "last_docket": "2026-12-17"
+    },
+    {
+      "case": "4FA-26-02513CR",
+      "defendant": "Kelly Jr, Joseph",
+      "level": "Class C felony",
+      "charges": "Theft in the second degree, property worth $750 to $24,999",
+      "next": "Preliminary hearing Dec. 31, 2026",
+      "judge": "Schwalm, Kirk F",
+      "last_docket": "2026-12-22"
     }
   ],
   "sources": [
