@@ -1,10 +1,80 @@
 {
   "date": "2026-12-23",
-  "compiled": "03:35 AKST",
+  "compiled": "17:22 AKST",
   "window": "Dec. 16-23, 2026",
-  "summary": "The indictment in the federal child sexual abuse material case against a former Child and Youth Services civilian employee at Fort Wainwright is now public, and it charges one count of receipt of child pornography. Three federal defendants are due for arraignment in Fairbanks on Dec. 23. The Alaska Court System's weekly report of criminal charges filed, covering Dec. 16 to Dec. 22, lists 44 cases in the Fairbanks area - 43 at the Fairbanks court and one at Nenana - and prints no section at all for the Healy or Delta Junction courts, so no count is available for either. Fairbanks Police added one arrest to their Dec. 22 bulletin after it had been read twice at none, and troopers reported nothing for Dec. 23 as of early morning.",
+  "summary": "A federal indictment charging two people with conspiring to get Suboxone into the Fairbanks Correctional Center became publicly readable, two months after it was returned. A Fort Wainwright soldier charged with the armed robbery of a Fairbanks marijuana store was arraigned in federal court. A Fairbanks grand jury returned indictments in two sexual assault cases from Dec. 9 and in a felony drunk driving case, and two other felony cases were arraigned in the Superior Court and set for trial in February. Six new criminal cases were opened at the Fairbanks courthouse. The Alaska Court System's weekly report of criminal charges filed, covering Dec. 16 to Dec. 22, lists 44 cases in the Fairbanks area - 43 at the Fairbanks court and one at Nenana - and prints no section at all for the Healy or Delta Junction courts, so no count is available for either.",
   "commentary": null,
   "entries": [
+    {
+      "id": "federal-drug-conspiracy-porter-wallace",
+      "date": "2026-10-21",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court, District of Alaska",
+      "category": "drug",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00021"
+      ],
+      "title": "Federal drug conspiracy charges: Justin Michael Porter and Madisyn Jane Wallace",
+      "body": [
+        "Justin Michael Porter and Madisyn Jane Wallace are charged in federal court at Fairbanks with conspiring to distribute and to possess with intent to distribute Suboxone, a schedule III controlled substance - agreeing with one another to hand the drug on to other people. Wallace is also charged with attempting to provide contraband to an inmate in prison, and Porter with attempting, as an inmate, to obtain it. A federal grand jury in the District of Alaska returned the three-count indictment on Oct. 21, 2026. Case 4:26-cr-00021.",
+        "The indictment alleges that between at least Sept. 16 and at least Sept. 21, 2026 Wallace attempted to deliver Suboxone and marijuana to Porter, who was then an inmate of the Fairbanks Correctional Center. The jail is named in the indictment as a facility that houses federal inmates under contract with the United States Attorney General.",
+        "The conspiracy count is laid under 21 U.S.C. sections 846 and 841(a)(1), (b)(1)(E), and the two contraband counts under 18 U.S.C. section 1791. No hearing in the case stands on the federal court's public calendar through Dec. 28. Both are charged, not convicted, and an indictment is an allegation."
+      ],
+      "sources": [
+        {
+          "label": "CourtListener RECAP Archive, 4:26-cr-00021, indictment",
+          "url": "https://www.courtlistener.com/docket/75005351/united-states-v-porter/"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, public calendar",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+        }
+      ]
+    },
+    {
+      "id": "armed-robbery-golden-federal-update-2026-12-23",
+      "date": "2026-12-23",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court, District of Alaska",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00026"
+      ],
+      "title": "Federal arraignment held in Fort Wainwright soldier's armed robbery case: Quintin Golden",
+      "body": [
+        "Quintin Golden, 22, a Fort Wainwright service member, was due in federal court in Fairbanks on Dec. 23 for an arraignment and a detention hearing, set for 11:30 a.m. in Fairbanks Courtroom 2 before U.S. Magistrate Judge Scott A. Oravec. The court issued a writ to produce him from state custody that morning and a pretrial services report was filed the same day. Case 4:26-cr-00026.",
+        "He is charged with interference with commerce by robbery - taking property by force or threat in a way that affects interstate commerce - and with brandishing a firearm during and in relation to a crime of violence. A federal grand jury returned the indictment on Dec. 18. The U.S. Attorney's Office says the robbery count carries a maximum of 40 years in prison and the firearm count a mandatory minimum of seven years to life, to be served after any sentence on the robbery.",
+        "According to prosecutors, Golden entered the Grass Station 49 marijuana dispensary in Fairbanks on Dec. 2, 2026, pointed a firearm at an employee and took product from the store. The FBI, Army Criminal Investigation Division and Fairbanks Police investigated. A separate state case, 4FA-26-02393CR, charges a defendant of the same name with robbery in the first degree, assault in the third degree and two theft counts over a Dec. 2 offense; its next hearing is an omnibus hearing on Jan. 28, 2027. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "U.S. Attorney, District of Alaska, Dec. 21",
+          "url": "https://www.justice.gov/usao-ak/pr/fort-wainwright-service-member-charged-robbery-and-brandishing-firearm"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        },
+        {
+          "label": "U.S. District Court, District of Alaska, public calendar",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
+        },
+        {
+          "label": "CourtListener RECAP Archive, 4:26-cr-00026",
+          "url": "https://www.courtlistener.com/docket/75547983/united-states-v-golden/"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "csam-indictment-christopher-pitka",
       "date": "2026-12-16",
@@ -38,57 +108,264 @@
       ]
     },
     {
-      "id": "federal-arraignments-fairbanks-2026-12-23",
+      "id": "sexual-assault-indictment-james-jones",
       "date": "2026-12-23",
       "place": "Fairbanks",
-      "agency": "U.S. District Court, District of Alaska",
-      "category": "court",
+      "agency": "Alaska Court System",
+      "category": "violent",
       "severity": "felony",
       "cases": [
-        "4:26-cr-00025",
-        "4:26-cr-00027"
+        "4FA-26-02479CR"
       ],
-      "title": "Three federal arraignments set in Fairbanks",
+      "title": "Sexual assault and assault indictment: James Henry Jones",
       "body": [
-        "Three defendants are due in federal court in Fairbanks on Dec. 23, each for an arraignment, where the charges are read, and a detention hearing, where a judge decides whether they stay in custody. Sanchez, case 4:26-cr-00025, is set for 10 a.m.; Ostlund, case 4:26-cr-00027, for 10:45 a.m.; and Pitka, case 4:26-cr-00022, for 1:30 p.m. All three are before U.S. Magistrate Judge Scott A. Oravec.",
-        "A defense attorney entered an appearance in each of the three cases on Dec. 22, and a pretrial services report was filed in the Sanchez case the same day. Prosecutors have not announced the charges in the Sanchez or Ostlund cases, and the indictments in both remain unavailable to the public.",
-        "A fourth Fairbanks defendant indicted on Dec. 18, Quintin Golden, has no federal hearing scheduled through Dec. 28. He is charged with interference with commerce by robbery and brandishing a firearm during a crime of violence over the armed robbery of a Fairbanks marijuana store on Dec. 2."
+        "James Henry Jones is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, punishable by up to 99 years. He is also charged with assault in the first degree, causing unconsciousness with a dangerous instrument, a Class A felony punishable by up to 20 years, and assault in the second degree, causing injury with a weapon, a Class B felony punishable by up to 10 years. All three counts are recorded as domestic violence related. The offense date is Dec. 9, 2026 at Fairbanks. Case 4FA-26-02479CR.",
+        "A Fairbanks grand jury returned an indictment on Dec. 23 on all three counts exactly as originally charged. Jurisdiction passed to the Superior Court and the preliminary hearings set for Dec. 28 and Jan. 7 were vacated.",
+        "A Superior Court arraignment is set for Dec. 30 at 1:30 p.m. before Judge Thomas I. Temple, with an omnibus hearing on Jan. 21, 2027 and a trial week beginning Feb. 8, 2027 before Judge Amy K. Welch. He is charged, not convicted."
       ],
       "sources": [
         {
-          "label": "U.S. District Court, District of Alaska, public calendar",
-          "url": "https://ecf.akd.uscourts.gov/cgi-bin/PublicCalWeb.pl"
-        },
-        {
-          "label": "U.S. District Court, District of Alaska, ECF docket feed",
-          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "trespass-arrest-alex-osborn",
+      "id": "sexual-assault-indictment-d-rochelle-jackson",
+      "date": "2026-12-23",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02477CR"
+      ],
+      "title": "Sexual assault and assault indictment: D Rochelle Jackson",
+      "body": [
+        "D Rochelle Jackson is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, punishable by up to 99 years, and with assault in the second degree, causing injury with a weapon, a Class B felony punishable by up to 10 years. Neither count is recorded as domestic violence related. The offense date is Dec. 9, 2026 at Fairbanks. Case 4FA-26-02477CR.",
+        "A Fairbanks grand jury returned an indictment on Dec. 23 on both counts exactly as originally charged. Jurisdiction passed to the Superior Court and the preliminary hearings set for Dec. 24 and Jan. 6 were vacated. An arraignment on the original charges was held Dec. 17 after a warrant was served.",
+        "A Superior Court arraignment is set for Dec. 30 at 1:30 p.m. before Judge Thomas I. Temple, with an omnibus hearing on Jan. 21, 2027 and a trial week beginning Feb. 8, 2027 before Judge Amy K. Welch. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-harassment-charges-horace-tinsley",
+      "date": "2026-12-23",
+      "time": "07:13",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02520CR"
+      ],
+      "title": "Assault and harassment charges after Fairbanks disturbance: Horace Tinsley",
+      "body": [
+        "Horace Tinsley is charged with harassment in the first degree - offensive contact with bodily fluids - and assault in the fourth degree, recklessly causing injury. Both are Class A misdemeanors. The offense date is Dec. 23, 2026 at Fairbanks. Case 4FA-26-02520CR; arraignment held the same day at 1:30 p.m., with the Public Defender Agency appointed from the bench and release conditions set.",
+        "Troopers say they went to a Fairbanks residence at about 7:13 a.m. on Dec. 23 after a report of a domestic disturbance, that the woman who called provided video, and that the man was charged with harassment in the first degree and assault in the fourth degree and taken to the Fairbanks Correctional Center. The trooper release names nobody.",
+        "The court file records neither count as domestic violence related. A pre-trial conference is set for Feb. 18, 2027 and a trial week for March 1, 2027. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska State Troopers daily dispatch, Dec. 23",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-alex-osborn",
       "date": "2026-12-22",
       "time": "15:11",
       "place": "Fairbanks",
       "agency": "Fairbanks Police Department",
       "category": "other",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
-        "26003866"
+        "4FA-26-02515CR"
       ],
-      "title": "Criminal trespass arrest: Alex Knight Osborn",
+      "title": "Criminal trespass charge: Alex Knight Osborn",
       "body": [
-        "Alex Knight Osborn, 41, was arrested on a charge of criminal trespass in the second degree - entering or remaining unlawfully on another's premises - recorded by police as a misdemeanor. 1300 block of South University Avenue, Fairbanks, Dec. 22 at 3:11 p.m.; Fairbanks Police. Police case 26003866.",
-        "No court case had been opened in his name as of early Dec. 23, so the charge above is the one police recorded on the arrest."
+        "Alex Knight Osborn, 41, is charged with criminal trespass in the second degree - entering or remaining unlawfully on another's premises - a Class B misdemeanor. 1300 block of South University Avenue, Fairbanks, Dec. 22 at 3:11 p.m.; Fairbanks Police. Case 4FA-26-02515CR; arraignment Dec. 29.",
+        "A pre-trial conference is set for Feb. 18, 2027 and a trial week for March 1, 2027, before Judge Ben A. Seekins. He is charged, not convicted."
       ],
       "sources": [
         {
-          "label": "Fairbanks Police daily bulletin, Dec. 22",
+          "label": "Fairbanks Police daily bulletin",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charge-michael-morry",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02516CR"
+      ],
+      "title": "Criminal trespass charge: Michael Eli Morry",
+      "body": [
+        "Michael Eli Morry, 52, is charged with criminal trespass in the second degree - entering or remaining unlawfully on another's premises - a Class B misdemeanor. The offense date is Dec. 22, 2026 at Fairbanks. Case 4FA-26-02516CR, opened Dec. 23; arraignment Dec. 29, with release on the standard schedule.",
+        "A separate case against him, 4FA-26-02508CR, was opened after a trespass arrest at the 100 block of College Road on Dec. 21 and still carries no charging document. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "permit-charge-kayleah-peter",
+      "date": "2026-12-21",
+      "time": "05:35",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02517CR"
+      ],
+      "title": "Instruction permit charge: Kayleah Renee Peter",
+      "body": [
+        "Kayleah Renee Peter, 19, is charged with driving in violation of an instruction permit - driving without the licensed adult a learner's permit requires. The court records the charge as a misdemeanor without a class. 100 block of Wilson Street at Twenty-Eighth Avenue, Fairbanks, Dec. 21 at 5:35 a.m.; Fairbanks Police. Case 4FA-26-02517CR.",
+        "The arraignment was set for Jan. 22, 2027 and has been moved to Jan. 28, 2027. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "fire-device-charge-daniel-bishop",
+      "date": "2026-11-20",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02518CR"
+      ],
+      "title": "Fire protection device charge: Daniel Dean Bishop",
+      "body": [
+        "Daniel Dean Bishop is charged with criminal mischief in the fourth degree, tampering with a fire protection device, a Class A misdemeanor. The offense date is Nov. 20, 2026 at Fairbanks. Case 4FA-26-02518CR, opened Dec. 22.",
+        "A summons was issued to the Alaska State Troopers at Fairbanks on Dec. 23. No hearing has been set. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "evidence-tampering-charge-chanson-johnson",
+      "date": "2026-12-03",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02519CR"
+      ],
+      "title": "Attempted evidence tampering charge: Chanson A Johnson",
+      "body": [
+        "Chanson A Johnson is charged with attempted tampering with physical evidence to prevent a proceeding - trying to destroy, alter or hide evidence - a Class A misdemeanor. The offense date is Dec. 3, 2026 at Fairbanks. Case 4FA-26-02519CR, charged by information on Dec. 22.",
+        "A change of plea hearing is set for Dec. 24 at 2:45 p.m. before Judge Thomas I. Temple. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-indictment-angeline-custer",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02457CR"
+      ],
+      "title": "Felony drunk driving indictment: Angeline Bessie Custer",
+      "body": [
+        "Angeline Bessie Custer is charged with driving under the influence with two or more prior convictions, a Class C felony punishable by up to five years, and with driving with a license revoked for a criminal offense. Case 4FA-26-02457CR.",
+        "A Fairbanks grand jury returned an indictment on Dec. 22, an information added a misdemeanor count to it, and jurisdiction passed to the Superior Court. The preliminary hearings set for Dec. 23 and Dec. 31 were vacated. A bail hearing was held on Dec. 22.",
+        "A Superior Court arraignment is set for Dec. 30 at 1:30 p.m. before Judge Thomas I. Temple, with an omnibus hearing on Jan. 28, 2027 and a trial week beginning Feb. 15, 2027. She is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "superior-court-arraignments-dec23",
+      "date": "2026-12-23",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02188CR",
+        "4DJ-26-00074CR"
+      ],
+      "title": "Two felony cases arraigned in Superior Court and set for trial in February",
+      "body": [
+        "Braxton J Peterson was arraigned in the Superior Court at Fairbanks on Dec. 23 at 1:30 p.m. before Judge Thomas I. Temple. He is charged on a Dec. 10 indictment with robbery in the first degree, a Class A felony punishable by up to 20 years, burglary in the first degree armed with a firearm, theft in the second degree, assault in the third degree and tampering with physical evidence. Case 4FA-26-02188CR; an omnibus hearing is set for Jan. 28, 2027 and a trial week for Feb. 15, 2027. Private counsel entered an appearance the same day.",
+        "Richard Lee was arraigned in the Superior Court the same afternoon before the same judge. He is charged with assault in the second degree, a Class B felony punishable by up to 10 years, assault in the third degree and assault in the fourth degree, all three recorded as domestic violence related, on an indictment returned Dec. 16. Case 4DJ-26-00074CR; the preliminary hearing set for Dec. 24 was vacated, with an omnibus hearing on Jan. 28, 2027 and a trial week beginning Feb. 15, 2027.",
+        "Both are charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "fire-death-maryleigh-avenue",
+      "date": "2026-12-18",
+      "time": "22:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Fire Department",
+      "category": "other",
+      "severity": "other",
+      "cases": [],
+      "title": "One person dead in Fairbanks house fire",
+      "body": [
+        "One person was found dead after a house fire off Maryleigh Avenue in Fairbanks on the night of Dec. 18, the Fairbanks Fire Department says. Firefighters were called at about 10 p.m., put out the fire and searched the building.",
+        "No identity has been released. The fire marshal's office says the cause of the fire remains under investigation and is asking anyone with information to contact it."
+      ],
+      "sources": [
+        {
+          "label": "KTVF, published Dec. 22",
+          "url": "https://www.webcenterfairbanks.com/2026/12/23/one-person-dead-after-fairbanks-house-fire/"
         }
       ]
     }
@@ -129,37 +406,37 @@
       "case": "4FA-26-02479CR",
       "defendant": "Jones, James Henry",
       "level": "Unclassified felony",
-      "charges": "Sexual assault in the first degree; assault in the first degree; assault in the second degree - all three recorded domestic violence related. The $250,000 warrant was returned served Dec. 18, the arraignment was held and release conditions were set",
-      "next": "Preliminary hearing Dec. 28, 2026",
+      "charges": "Sexual assault in the first degree; assault in the first degree; assault in the second degree - all three recorded domestic violence related and all three indicted as charged on Dec. 23",
+      "next": "Superior Court arraignment Dec. 30, 2026; omnibus hearing Jan. 21, 2027; trial week of Feb. 8, 2027",
       "judge": "Welch, Amy K",
-      "last_docket": "2026-12-18"
+      "last_docket": "2026-12-23"
     },
     {
       "case": "4FA-26-02477CR",
       "defendant": "Jackson, D Rochelle",
       "level": "Unclassified felony",
-      "charges": "Sexual assault in the first degree. Warrant served; release conditions set at arraignment",
-      "next": "Preliminary hearing Dec. 24, 2026",
+      "charges": "Sexual assault in the first degree; assault in the second degree - both indicted as charged on Dec. 23",
+      "next": "Superior Court arraignment Dec. 30, 2026; omnibus hearing Jan. 21, 2027; trial week of Feb. 8, 2027",
       "judge": "Welch, Amy K",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-23"
     },
     {
       "case": "4FA-26-02188CR",
       "defendant": "Peterson, Braxton J",
       "level": "Class A felony",
       "charges": "Robbery in the first degree; burglary in the first degree armed with a firearm; theft in the second degree; assault in the third degree; tampering with physical evidence. Five counts as indicted Dec. 10; warrant returned served Dec. 17 and arraignment held Dec. 18",
-      "next": "Superior Court arraignment Dec. 23, 2026",
+      "next": "Omnibus hearing Jan. 28, 2027; trial week of Feb. 15, 2027",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-18"
+      "last_docket": "2026-12-23"
     },
     {
       "case": "4DJ-26-00074CR",
       "defendant": "Lee, Richard",
       "level": "Class B felony",
       "charges": "Assault in the second degree, as indicted; assault in the third degree; assault in the fourth degree - all three recorded domestic violence related",
-      "next": "Superior Court arraignment Dec. 23, 2026",
+      "next": "Omnibus hearing Jan. 28, 2027; trial week of Feb. 15, 2027",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-17"
+      "last_docket": "2026-12-23"
     },
     {
       "case": "4FA-26-02445CR",
@@ -220,9 +497,9 @@
       "defendant": "Golden, Quintin",
       "level": "Federal felony",
       "charges": "Interference with commerce by robbery; brandishing a firearm during and in relation to a crime of violence. Indicted Dec. 18 over a Dec. 2 robbery",
-      "next": "No federal hearing calendared",
-      "judge": "Not stated",
-      "last_docket": "2026-12-21"
+      "next": "Arraignment and detention hearing Dec. 23, 2026, Fairbanks Courtroom 2",
+      "judge": "Oravec, Scott A (magistrate)",
+      "last_docket": "2026-12-23"
     },
     {
       "case": "4FA-26-02393CR",
@@ -255,10 +532,10 @@
       "case": "4FA-26-02457CR",
       "defendant": "Custer, Angeline Bessie",
       "level": "Class C felony",
-      "charges": "Driving under the influence with two or more prior convictions; driving with a license revoked for a criminal offense",
-      "next": "Preliminary hearings Dec. 23 and Dec. 31, 2026",
+      "charges": "Driving under the influence with two or more prior convictions; driving with a license revoked for a criminal offense. Indicted Dec. 22, with an information adding a misdemeanor count",
+      "next": "Superior Court arraignment Dec. 30, 2026; omnibus hearing Jan. 28, 2027; trial week of Feb. 15, 2027",
       "judge": "Temple, Thomas I",
-      "last_docket": "2026-12-13"
+      "last_docket": "2026-12-22"
     },
     {
       "case": "4FA-26-02465CR",
@@ -601,6 +878,69 @@
       "next": "Preliminary hearing Dec. 31, 2026",
       "judge": "Schwalm, Kirk F",
       "last_docket": "2026-12-22"
+    },
+    {
+      "case": "4:26-cr-00021",
+      "defendant": "Porter, Justin Michael and Wallace, Madisyn Jane",
+      "level": "Federal felony",
+      "charges": "Conspiracy to distribute and possess with intent to distribute Suboxone; attempting to provide contraband to an inmate; attempting to obtain contraband as an inmate. Indicted Oct. 21",
+      "next": "No federal hearing calendared through Dec. 28",
+      "judge": "Beistline, Ralph R",
+      "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02515CR",
+      "defendant": "Osborn, Alex Knight",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree, upon premises",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02516CR",
+      "defendant": "Morry, Michael Eli",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree, upon premises",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02517CR",
+      "defendant": "Peter, Kayleah Renee",
+      "level": "Misdemeanor, not classified",
+      "charges": "Driving in violation of an instruction permit",
+      "next": "Arraignment Jan. 28, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02518CR",
+      "defendant": "Bishop, Daniel Dean",
+      "level": "Class A misdemeanor",
+      "charges": "Criminal mischief in the fourth degree, tampering with a fire protection device. Summons issued Dec. 23",
+      "next": "None calendared",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02519CR",
+      "defendant": "Johnson, Chanson A",
+      "level": "Class A misdemeanor",
+      "charges": "Attempted tampering with physical evidence to prevent a proceeding",
+      "next": "Change of plea Dec. 24, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-22"
+    },
+    {
+      "case": "4FA-26-02520CR",
+      "defendant": "Tinsley, Horace",
+      "level": "Class A misdemeanor",
+      "charges": "Harassment in the first degree; assault in the fourth degree. Arraigned Dec. 23",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week of March 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-23"
     }
   ],
   "sources": [
