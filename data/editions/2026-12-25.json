@@ -1,10 +1,37 @@
 {
   "date": "2026-12-25",
-  "compiled": "03:35 AKST",
+  "compiled": "05:04 AKST",
   "window": "Dec. 19-25, 2026",
-  "summary": "Fairbanks Police records now show the arrests behind two theft and trespass cases filed at the Fairbanks court on Dec. 24, and Alaska State Troopers report a drink-driving arrest on Thomas Street in Fairbanks late on Dec. 24. Troopers also reported a burglary in the Chena Ridge area on Dec. 20 and the seizure of multiple animals in a Fairbanks animal-cruelty investigation on Dec. 22, both still open. The Alaska Court System's weekly charges report for Dec. 18 to Dec. 24 lists 46 criminal cases filed inside the coverage area, 45 at Fairbanks and one at Nenana.",
+  "summary": "A criminal trespass arrest at the 400 block of Merhar Avenue in Fairbanks on the evening of Dec. 22 stands behind a charge filed at the Fairbanks court the following day. Fairbanks Police records now show the arrests behind two theft and trespass cases filed at the Fairbanks court on Dec. 24, and Alaska State Troopers report a drink-driving arrest on Thomas Street in Fairbanks late on Dec. 24. Troopers also reported a burglary in the Chena Ridge area on Dec. 20 and the seizure of multiple animals in a Fairbanks animal-cruelty investigation on Dec. 22, both still open. The Alaska Court System's weekly charges report for Dec. 18 to Dec. 24 lists 46 criminal cases filed inside the coverage area, 45 at Fairbanks and one at Nenana.",
   "commentary": null,
   "entries": [
+    {
+      "id": "trespass-arrest-michael-morry",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02516CR"
+      ],
+      "title": "Criminal trespass arrest: Michael Eli Morry",
+      "body": [
+        "Michael Eli Morry, 52, was arrested on a charge of criminal trespass in the second degree — entering or remaining unlawfully on another's premises — a Class B misdemeanor. 400 block of Merhar Avenue, Fairbanks, Dec. 22 at 6:30 p.m.; Fairbanks Police. Case 4FA-26-02516CR; arraignment Dec. 29.",
+        "The charge was filed at the Fairbanks court on Dec. 23, before Judge Ben A. Seekins, and he was released on the standard schedule. He is charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 22",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "dui-arrest-donovan-williams",
       "date": "2026-12-24",
