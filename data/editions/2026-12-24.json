@@ -1,25 +1,25 @@
 {
   "date": "2026-12-24",
-  "compiled": "03:35 AKST",
-  "window": "Dec. 20-24, 2026",
-  "summary": "Alaska State Troopers reported two Fairbanks arrests in the early hours of Dec. 24, both from incidents on Dec. 23: a domestic violence assault in which troopers say a household member was assaulted by strangulation, and a burglary on Charlotte Road in which troopers say a trooper was assaulted during the arrest. No charging document had been filed in either case, and the Fairbanks court has opened no new criminal file since Dec. 23. Fairbanks Police reported one arrest on Dec. 23 and none on Dec. 24. The court's weekly charges report for Dec. 17-23 lists 41 filings at Fairbanks and one at Nenana, and prints no section at all for the Healy or Delta Junction courts, so no count is available for either. The federal court's public calendar lists no Fairbanks hearing of any kind through Dec. 28. All records were read for this edition.",
+  "compiled": "17:19 AKST",
+  "window": "Dec. 21-24, 2026",
+  "summary": "The Fairbanks court opened ten criminal cases on Dec. 24 and held an afternoon arraignment calendar. Among them, Noel Showwalter Curtis is charged on six counts, all recorded as domestic violence related and led by a Class B felony count of assault in the second degree, over a Fairbanks assault troopers say involved strangulation; and on the Charlotte Road burglary arrest of Dec. 23 the prosecution dismissed the only felony count, burglary in the first degree, on the day the case was opened, leaving two misdemeanor assault counts. Troopers also reported a Woodridge Street domestic violence arrest and a North Pole drink-driving stop on Dec. 24, both charged the same day, and two Airport Way collisions in which citations were issued and no criminal charge was filed. Fairbanks Police reported five entries for Dec. 23, including a misdemeanor theft arrest at the 100 block of Lacey Street, and none for Dec. 24. One person was found dead after a North Pole fire reported at 1:31 a.m. on Dec. 24; foul play is not suspected and no identity has been released. The court's weekly charges report covers Dec. 17-23 and so does not include any of the ten cases filed on Dec. 24; it lists 41 filings at Fairbanks and one at Nenana and prints no section at all for the Healy or Delta Junction courts, so no count is available for either. The federal court docketed no Fairbanks-division entry and its public calendar lists no Fairbanks hearing through Dec. 28. All records were read for this edition.",
   "commentary": null,
   "entries": [
     {
-      "id": "dv-assault-arrest-noel-curtis",
+      "id": "dv-assault-charged-noel-curtis",
       "date": "2026-12-23",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "felony",
       "cases": [
-        "AK26125198"
+        "4FA-26-02526CR"
       ],
-      "title": "Domestic violence assault arrest: Noel Curtis",
+      "title": "Domestic violence assault charges: Noel Showwalter Curtis",
       "body": [
-        "Noel Curtis was arrested on charges of assault in the second degree, assault in the third degree, two counts of assault in the fourth degree and assault in the presence of a child. Fairbanks, Dec. 23; Alaska State Troopers. No charge classification is available, because no charging document had been filed in the case as of early Dec. 24.",
-        "Troopers say they responded to a report of a domestic violence assault in Fairbanks on Dec. 23 and determined that Curtis assaulted a household member by strangulation, restricting the person's breathing and causing visible injuries. Troopers say that during the investigation they also developed information about a separate assault reported to have occurred on Dec. 21 in the presence of a child.",
-        "No court case number has been assigned."
+        "Noel Showwalter Curtis is charged with assault in the second degree — intentionally causing physical injury with a dangerous instrument — a Class B felony, punishable by up to 10 years; assault in the third degree, causing fear of injury with a dangerous instrument, a Class C felony, punishable by up to 5 years; two counts of assault in the fourth degree, recklessly injuring another person, Class A misdemeanors; assault when a child is present, a Class A misdemeanor; and reckless endangerment, a Class A misdemeanor. The court records all six counts as domestic violence related.",
+        "Troopers say they responded to a report of a domestic violence assault in Fairbanks on Dec. 23 and determined that Curtis assaulted a household member by strangulation, restricting the person's breathing and causing visible injuries. Troopers say that during the same investigation they developed information about a separate assault reported to have occurred on Dec. 21 in the presence of a child. One of the two fourth-degree assault counts carries an offense date of Dec. 21 and the other five counts carry Dec. 23.",
+        "Fairbanks, Dec. 23; Alaska State Troopers. Case 4FA-26-02526CR; arraignment held Dec. 24, preliminary hearings Dec. 31 and Jan. 13, 2027."
       ],
       "sources": [
         {
@@ -27,26 +27,26 @@
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, 4FA-26-02526CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "burglary-assault-arrest-jason-martinez",
+      "id": "burglary-assault-charged-jason-martinez",
       "date": "2026-12-23",
-      "place": "Fairbanks",
+      "place": "North Pole",
       "agency": "Alaska State Troopers",
       "category": "violent",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
-        "AK26125164"
+        "4FA-26-02524CR"
       ],
-      "title": "Burglary and assault arrest: Jason Martinez",
+      "title": "Assault charges after Charlotte Road burglary arrest: Jason Andrew Martinez",
       "body": [
-        "Jason Martinez was arrested on charges of burglary in the first degree, two counts of assault in the fourth degree and an outstanding warrant. Charlotte Road, Fairbanks, Dec. 23; Alaska State Troopers. No charge classification is available, because no charging document had been filed in the case as of early Dec. 24.",
-        "Troopers say they responded to a report of a disturbance at a residence on Charlotte Road and determined that Martinez had entered the residence unlawfully and assaulted an adult male. Troopers say they located him later and arrested him on an outstanding warrant, and that he assaulted a trooper while being taken into custody.",
-        "He was remanded to the Fairbanks Correctional Center. No court case number has been assigned."
+        "Jason Andrew Martinez is charged with two counts of assault in the fourth degree — one for recklessly injuring another person and one for causing fear of injury — both Class A misdemeanors. A third count of burglary in the first degree, causing or attempting injury after unlawfully entering a building, a Class B felony, was dismissed by the prosecution on Dec. 24, the day the case was opened. The court records none of the three counts as domestic violence related.",
+        "Troopers say they responded to a report of a disturbance at a residence on Charlotte Road in Fairbanks on Dec. 23 and determined that Martinez entered the residence unlawfully and assaulted an adult male. Troopers say they located him later and arrested him on an outstanding warrant, and that he assaulted a trooper while being taken into custody. He was taken to the Fairbanks Correctional Center. The court records the offense location as North Pole, where the trooper release says Fairbanks.",
+        "Dec. 23; Alaska State Troopers. Case 4FA-26-02524CR; arraignment held Dec. 24, pre-trial conference Feb. 18, 2027."
       ],
       "sources": [
         {
@@ -54,26 +54,105 @@
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, 4FA-26-02524CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "harassment-arrest-carmen-mccarty",
+      "id": "harassment-charged-carmen-mccarty",
       "date": "2026-12-23",
-      "time": "13:05",
       "place": "Fairbanks",
       "agency": "Fairbanks Police Department",
       "category": "other",
       "severity": "misdemeanor",
       "cases": [
-        "26003877"
+        "4FA-26-02523CR"
       ],
-      "title": "Harassment arrest: Carmen Jared McCarty",
+      "title": "Harassment charges: Carmen Jared McCarty",
       "body": [
-        "Carmen Jared McCarty, 42, was arrested on charges of harassment in the second degree by offensive physical contact and violating conditions of release, both recorded by police as misdemeanors. 500 block of the Johansen Expressway, Fairbanks, Dec. 23 at 1:05 p.m.; Fairbanks Police.",
-        "Police case 26003877. No court case has been opened in that name."
+        "Carmen Jared McCarty, 42, is charged with two counts of harassment in the second degree by offensive physical contact, Class B misdemeanors, and one count of violating conditions of release on a felony case, a Class A misdemeanor. 500 block of the Johansen Expressway, Fairbanks, Dec. 23 at 1:05 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02523CR; arraignment held Dec. 24, pre-trial conference Feb. 18, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 23",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02523CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charged-neegoo-venable",
+      "date": "2026-12-24",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02530CR"
+      ],
+      "title": "Domestic violence assault charge: Neegoo Megann Venable",
+      "body": [
+        "Neegoo Tsal Megann Mar Venable is charged with assault in the fourth degree — recklessly injuring another person — a Class A misdemeanor, which the court records as domestic violence related.",
+        "Troopers say they responded to a disturbance at a residence on Woodridge Street in Fairbanks on Dec. 24 after a caller reported yelling and the sounds of a physical altercation, and that an argument between a couple escalated into a physical confrontation after both had been drinking. Troopers say they observed injuries consistent with the reported assault and that she later admitted biting the other person. She was taken to the Fairbanks Correctional Center.",
+        "Woodridge Street, Fairbanks, Dec. 24; Alaska State Troopers. Case 4FA-26-02530CR; arraignment held Dec. 24, pre-trial conference Feb. 18, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 24",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02530CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charged-allen-frank-sr",
+      "date": "2026-12-24",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02529CR"
+      ],
+      "title": "DUI charge: Allen Lee Frank Sr",
+      "body": [
+        "Allen Lee Frank Sr is charged with driving under the influence — blood alcohol content of .08 percent or more — a Class A misdemeanor.",
+        "Troopers say they stopped a vehicle for speeding and failure to maintain its lane at about 1 a.m. on Dec. 24 and determined the driver was under the influence. He was taken to the Fairbanks Correctional Center.",
+        "North Pole, Dec. 24 at about 1 a.m.; Alaska State Troopers. Case 4FA-26-02529CR; arraignment held Dec. 24, pre-trial conference Feb. 18, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 24",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02529CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-arrest-leonard-bergman",
+      "date": "2026-12-23",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26001175"
+      ],
+      "title": "Theft arrest: Leonard Raymond Bergman",
+      "body": [
+        "Leonard Raymond Bergman, 48, was arrested on a charge of theft in the third degree, value $250 to $749 — taking property in that value range — recorded by police as a misdemeanor. 100 block of Lacey Street, Fairbanks, Dec. 23 at noon; Fairbanks Police.",
+        "Police case 26001175. No court case has been opened in that name as of the evening of Dec. 24."
       ],
       "sources": [
         {
@@ -82,6 +161,93 @@
         },
         {
           "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "north-pole-fatal-fire-dec-24",
+      "date": "2026-12-24",
+      "place": "North Pole",
+      "agency": "Alaska Division of Fire and Life Safety",
+      "category": "other",
+      "severity": "other",
+      "cases": [],
+      "title": "One person found dead after North Pole fire",
+      "body": [
+        "The Alaska Division of Fire and Life Safety says the North Star Volunteer Fire Department received a report of a residential fire in North Pole at 1:31 a.m. on Dec. 24, in which a caller reported that a stove had caught fire and that one person was still inside and unable to get out.",
+        "Crews responded and found a bus heavily engulfed in flames, and located human remains inside it after the fire was suppressed. The caller was taken to a local hospital with burns. A deputy fire marshal from Fairbanks responded to conduct an origin and cause investigation. The division says foul play is not suspected and that next of kin have been notified.",
+        "The body was to be taken to the State Medical Examiner's Office for identification and an autopsy. No identity has been released."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Division of Fire and Life Safety, Dec. 24",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
+      "id": "theft-charged-devon-mathis",
+      "date": "2026-12-23",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02521CR"
+      ],
+      "title": "Theft charge: Devon Tyler Mathis",
+      "body": [
+        "Devon Tyler Mathis is charged with theft in the fourth degree, value less than $250 — taking property worth less than $250 — a Class B misdemeanor.",
+        "Fairbanks, Dec. 23. Case 4FA-26-02521CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02521CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "license-charged-wesley-niegel",
+      "date": "2026-12-23",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02522CR"
+      ],
+      "title": "Driving with a revoked license charge: Wesley Burton Niegel",
+      "body": [
+        "Wesley Burton Niegel is charged with driving with a license canceled, revoked or suspended for a criminal offense — driving while barred from doing so after a criminal conviction — a Class A misdemeanor.",
+        "North Pole, Dec. 23. Case 4FA-26-02522CR; arraignment Dec. 29."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02522CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "trespass-charged-terry-sikvayugak",
+      "date": "2026-12-24",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02528CR"
+      ],
+      "title": "Criminal trespass charge: Terry Osisana Sikvayugak",
+      "body": [
+        "Terry Osisana Sikvayugak is charged with criminal trespass in the second degree — entering or remaining unlawfully on premises — and violating conditions of release on a misdemeanor case, both Class B misdemeanors.",
+        "Fairbanks, Dec. 24. Case 4FA-26-02528CR; arraignment held Dec. 24, pre-trial conference Feb. 18, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, 4FA-26-02528CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
@@ -107,9 +273,130 @@
         "count": 0
       }
     ],
-    "new": []
+    "new": [
+      {
+        "case": "4FA-26-02521CR",
+        "defendant": "Mathis, Devon Tyler",
+        "charges": "Theft 4, value less than $250",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02522CR",
+        "defendant": "Niegel, Wesley Burton",
+        "charges": "Driving with license canceled, revoked or suspended for a criminal offense",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02523CR",
+        "defendant": "McCarty, Carmen Jared",
+        "charges": "Harassment 2, offensive physical contact (2 counts); violating conditions of release on a felony case",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02524CR",
+        "defendant": "Martinez, Jason Andrew",
+        "charges": "Assault 4 (2 counts); burglary 1 dismissed by the prosecution on the day of filing",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02526CR",
+        "defendant": "Curtis, Noel Showwalter",
+        "charges": "Assault 2; assault 3; assault 4 (2 counts); assault when a child is present; reckless endangerment — all recorded domestic violence related",
+        "felony": true
+      },
+      {
+        "case": "4FA-26-02528CR",
+        "defendant": "Sikvayugak, Terry Osisana",
+        "charges": "Criminal trespass 2; violating conditions of release on a misdemeanor case",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02529CR",
+        "defendant": "Frank Sr, Allen Lee",
+        "charges": "DUI, blood alcohol .08 percent or more",
+        "felony": false
+      },
+      {
+        "case": "4FA-26-02530CR",
+        "defendant": "Venable, Neegoo Tsal Megann Mar",
+        "charges": "Assault 4, recorded domestic violence related",
+        "felony": false
+      }
+    ]
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02521CR",
+      "defendant": "Mathis, Devon Tyler",
+      "level": "Class B misdemeanor",
+      "charges": "Theft in the fourth degree, value less than $250",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02522CR",
+      "defendant": "Niegel, Wesley Burton",
+      "level": "Class A misdemeanor",
+      "charges": "Driving with a license canceled, revoked or suspended for a criminal offense",
+      "next": "Arraignment Dec. 29, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02523CR",
+      "defendant": "McCarty, Carmen Jared",
+      "level": "Class A misdemeanor",
+      "charges": "Violating conditions of release on a felony case; harassment in the second degree, offensive physical contact (two counts)",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week Mar. 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02524CR",
+      "defendant": "Martinez, Jason Andrew",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree (two counts); burglary in the first degree dismissed by the prosecution Dec. 24",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week Mar. 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02526CR",
+      "defendant": "Curtis, Noel Showwalter",
+      "level": "Class B felony",
+      "charges": "Assault in the second degree; assault in the third degree; assault in the fourth degree (two counts); assault when a child is present; reckless endangerment — all six recorded domestic violence related",
+      "next": "Preliminary hearings Dec. 31, 2026 and Jan. 13, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02528CR",
+      "defendant": "Sikvayugak, Terry Osisana",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree; violating conditions of release on a misdemeanor case",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week Mar. 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02529CR",
+      "defendant": "Frank Sr, Allen Lee",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence, blood alcohol content .08 percent or more",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week Mar. 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
+    {
+      "case": "4FA-26-02530CR",
+      "defendant": "Venable, Neegoo Tsal Megann Mar",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree, recorded domestic violence related",
+      "next": "Pre-trial conference Feb. 18, 2027; trial week Mar. 1, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-24"
+    },
     {
       "case": "4FA-24-02118CR",
       "defendant": "Sarten, Cedar Mae",
