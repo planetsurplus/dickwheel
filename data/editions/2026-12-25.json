@@ -1,10 +1,90 @@
 {
   "date": "2026-12-25",
-  "compiled": "05:04 AKST",
+  "compiled": "17:12 AKST",
   "window": "Dec. 19-25, 2026",
-  "summary": "A criminal trespass arrest at the 400 block of Merhar Avenue in Fairbanks on the evening of Dec. 22 stands behind a charge filed at the Fairbanks court the following day. Fairbanks Police records now show the arrests behind two theft and trespass cases filed at the Fairbanks court on Dec. 24, and Alaska State Troopers report a drink-driving arrest on Thomas Street in Fairbanks late on Dec. 24. Troopers also reported a burglary in the Chena Ridge area on Dec. 20 and the seizure of multiple animals in a Fairbanks animal-cruelty investigation on Dec. 22, both still open. The Alaska Court System's weekly charges report for Dec. 18 to Dec. 24 lists 46 criminal cases filed inside the coverage area, 45 at Fairbanks and one at Nenana.",
+  "summary": "Alaska State Troopers report a domestic disturbance at an address in North Pole on the afternoon of Dec. 25, with the investigation ongoing and charges forwarded to the District Attorney's Office; no one has been arrested. Court cases were opened at the Fairbanks court on Dec. 25 behind two arrests already reported here, a drink-driving arrest on Thomas Street in Fairbanks late on Dec. 24 and a theft arrest on the Johansen Expressway that afternoon; no charging document has been filed in either. A criminal trespass arrest at the 400 block of Merhar Avenue on the evening of Dec. 22 stands behind a charge filed the following day. Troopers also reported a burglary in the Chena Ridge area on Dec. 20 and the seizure of multiple animals in a Fairbanks animal-cruelty investigation on Dec. 22, both still open. The Alaska Court System's weekly charges report for Dec. 18 to Dec. 24 lists 46 criminal cases filed inside the coverage area, 45 at Fairbanks and one at Nenana.",
   "commentary": null,
   "entries": [
+    {
+      "id": "dv-report-north-pole-1225",
+      "date": "2026-12-25",
+      "time": "13:41",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26125568"
+      ],
+      "title": "Domestic disturbance reported in North Pole; charges forwarded",
+      "body": [
+        "Alaska State Troopers say they responded to an address in North Pole on Dec. 25 at 1:41 p.m. for a report of a domestic disturbance.",
+        "Troopers say the investigation is ongoing and that charges will be forwarded to the District Attorney's Office. No arrest has been reported and no one is named in the trooper report."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 25",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
+      "id": "dui-arrest-donovan-williams",
+      "date": "2026-12-24",
+      "time": "22:27",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "AK26125491",
+        "4FA-26-02532CR"
+      ],
+      "title": "DUI arrest: Donovan Williams",
+      "body": [
+        "Donovan Williams was arrested on a charge of driving under the influence and a further charge of refusal to submit to a chemical test. Thomas Street, Fairbanks, Dec. 24 at about 10:27 p.m.; Alaska State Troopers.",
+        "Troopers say the vehicle was stopped for equipment violations, that Williams showed several signs of alcohol impairment and admitted consuming alcohol, and that he twice refused to provide an evidentiary breath sample. He was remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02532CR was opened at the Fairbanks court on Dec. 25. No charging document has been filed, so the court record states no charge and no charge class."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 25",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02532CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "theft-arrest-alyssa-morry",
+      "date": "2026-12-24",
+      "time": "15:46",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003887",
+        "4FA-26-02531CR"
+      ],
+      "title": "Theft arrest: Alyssa Faith Morry",
+      "body": [
+        "Alyssa Faith Morry, 30, was arrested on a charge of theft in the fourth degree, value under $250 - taking property worth less than $250 - recorded by police as a misdemeanor. 500 block of the Johansen Expressway, Fairbanks, Dec. 24 at 3:46 p.m.; Fairbanks Police.",
+        "Case 4FA-26-02531CR was opened at the Fairbanks court on Dec. 25. No charging document has been filed, so the court record states no charge and no charge class."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 24",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, 4FA-26-02531CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "trespass-arrest-michael-morry",
       "date": "2026-12-22",
@@ -33,29 +113,6 @@
       ]
     },
     {
-      "id": "dui-arrest-donovan-williams",
-      "date": "2026-12-24",
-      "time": "22:27",
-      "place": "Fairbanks",
-      "agency": "Alaska State Troopers",
-      "category": "dui",
-      "severity": "other",
-      "cases": [
-        "AK26125491"
-      ],
-      "title": "DUI arrest: Donovan Williams",
-      "body": [
-        "Donovan Williams was arrested on a charge of driving under the influence and a further charge of refusal to submit to a chemical test. Thomas Street, Fairbanks, Dec. 24 at about 10:27 p.m.; Alaska State Troopers.",
-        "Troopers say the vehicle was stopped for equipment violations, that Williams showed several signs of alcohol impairment and admitted consuming alcohol, and that he twice refused to provide an evidentiary breath sample. He was remanded to the Fairbanks Correctional Center."
-      ],
-      "sources": [
-        {
-          "label": "AST daily dispatch, Dec. 25",
-          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
-        }
-      ]
-    },
-    {
       "id": "trespass-arrest-marta-ferkinhoff",
       "date": "2026-12-23",
       "time": "13:39",
@@ -79,28 +136,6 @@
         {
           "label": "Alaska Court System, criminal charges filed",
           "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
-        }
-      ]
-    },
-    {
-      "id": "theft-arrest-alyssa-morry",
-      "date": "2026-12-24",
-      "time": "15:46",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "property",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003887"
-      ],
-      "title": "Theft arrest: Alyssa Faith Morry",
-      "body": [
-        "Alyssa Faith Morry, 30, was arrested on a charge of theft in the fourth degree, value under $250 - taking property worth less than $250 - recorded by police as a misdemeanor. 500 block of the Johansen Expressway, Fairbanks, Dec. 24 at 3:46 p.m.; Fairbanks Police."
-      ],
-      "sources": [
-        {
-          "label": "FPD daily bulletin, Dec. 24",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     },
