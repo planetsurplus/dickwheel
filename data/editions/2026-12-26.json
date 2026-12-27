@@ -1,30 +1,141 @@
 {
   "date": "2026-12-26",
-  "compiled": "03:33 AKST",
+  "compiled": "17:14 AKST",
   "window": "Dec. 23-26, 2026",
-  "summary": "Alaska State Troopers report a second drink-driving arrest in Fairbanks on Dec. 25, made after a traffic stop near University Avenue and College Road and announced late that night. No new criminal cases were opened at the Fairbanks, Nenana, Healy or Delta Junction courts between Christmas Day and the morning of Dec. 26, and the federal court in Alaska docketed nothing in the same period.",
+  "summary": "Alaska State Troopers charged a North Pole woman on Dec. 26 over a Christmas-night family disturbance, and a court file was opened the same day behind a Fairbanks drink-driving arrest of Dec. 25 without any charge yet being filed on it. Troopers also reported a Fairbanks domestic assault of Dec. 24 in which charges were forwarded to prosecutors and nobody was arrested, a traffic stop of the same day that ended in citations, and an unexpected death at a Fairbanks home. Nothing was opened at the Nenana, Healy or Delta Junction courts.",
   "commentary": null,
   "entries": [
     {
-      "id": "dui-arrest-madison-johnson",
+      "id": "dv-charge-dominique-frey",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "place": "North Pole",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02535CR"
+      ],
+      "title": "Criminal mischief charge: Dominique Dashea Frey",
+      "body": [
+        "Dominique Dashea Frey is charged with criminal mischief in the fourth degree - damaging another person's property worth $250 to $749 - a Class A misdemeanor recorded as domestic violence related, and with violating conditions of release on a felony case, also a Class A misdemeanor. North Pole, Dec. 25 at about 11 p.m.; Alaska State Troopers.",
+        "Troopers say they responded to Biathalon Avenue in North Pole for a disturbance call, that the investigation found she had been in a physical altercation with other members of her family and had broken items in a shared residence, and that she was arrested and remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02535CR, filed Dec. 26 before Judge Ben A. Seekins. She was arraigned the same day and counsel was appointed from the bench. A pre-trial conference is set for Feb. 18, 2027 and a trial week for Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 26",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/26/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02535CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-madison-johnson",
       "date": "2026-12-25",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "dui",
       "severity": "other",
       "cases": [
+        "4FA-26-02536CR",
         "AK26125621"
       ],
       "title": "DUI arrest: Madison Johnson",
       "body": [
-        "Madison Johnson was arrested on a charge of driving under the influence - operating a motor vehicle while impaired.",
-        "Troopers say they were on patrol near University Avenue and College Road in Fairbanks on Dec. 25 and stopped a compact SUV, identified the driver, and determined from further investigation that she had been driving while impaired. She was arrested and remanded to the Fairbanks Correctional Center. The release gives no time for the stop and states no breath-test result.",
-        "No court case had been opened in that name as of the morning of Dec. 26, so no charge has been filed and no court date is set."
+        "Madison Johnson was arrested on a charge of driving under the influence - operating a motor vehicle while impaired. Near University Avenue and College Road, Fairbanks, Dec. 25; Alaska State Troopers.",
+        "Troopers say they were on patrol and stopped a compact SUV, identified the driver, and determined from further investigation that she had been driving while impaired. She was arrested and remanded to the Fairbanks Correctional Center. The release gives no time for the stop and states no breath-test result.",
+        "A court case, 4FA-26-02536CR, was opened at Fairbanks on Dec. 26. No charging document has been filed on it, so no charge and no charge class stands on the court record. Arraignment is set for Jan. 5, 2027."
       ],
       "sources": [
         {
           "label": "AST daily dispatch, Dec. 25",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/25/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02536CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charges-forwarded-margaret-smoke",
+      "date": "2026-12-24",
+      "time": "14:22",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "AK26125405"
+      ],
+      "title": "Domestic assault reported: Margaret Smoke",
+      "body": [
+        "Margaret Smoke, 64, has had charges forwarded to the District Attorney's Office for assault in the fourth degree - recklessly injuring another person. A Fairbanks residence, Dec. 24 at about 2:22 p.m.; Alaska State Troopers.",
+        "Troopers say they responded to a disturbance at the residence, that the investigation determined she assaulted a household member recklessly causing injury, and that she had left the scene before troopers arrived.",
+        "She was not arrested, and no criminal case has been opened in that name in the Fairbanks court. No charge has been filed."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 26",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/26/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, name index",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "ignition-interlock-citation-willie-lewis",
+      "date": "2026-12-24",
+      "time": "11:54",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26125328"
+      ],
+      "title": "Ignition interlock citation: Willie Lewis",
+      "body": [
+        "Willie Lewis, 48, was charged with operating a vehicle without a required ignition interlock device - driving without a breath-test device the court ordered installed. Fairbanks, Dec. 24 at about 11:54 a.m.; Alaska State Troopers.",
+        "Troopers say they stopped the vehicle, that the driver was operating it without a court-ordered ignition interlock device installed, and that his license was revoked at the time of the stop. He was issued citations and released on scene with a court date.",
+        "No court file stands behind the citations yet, so no charge class is recorded."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 26",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/26/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, name index",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "death-investigation-fairbanks-residence",
+      "date": "2026-12-26",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26125715"
+      ],
+      "title": "Death investigation at a Fairbanks residence",
+      "body": [
+        "Alaska State Troopers responded on Dec. 26 to a Fairbanks residence for an unexpected death at home.",
+        "Troopers identified the person who died as Bruce Haak, 65, of Fairbanks, and say next of kin have been notified and the investigation is ongoing. The release states no cause and no manner of death."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 26",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/26/2026+12:00:00+AM"
         }
       ]
     }
@@ -52,6 +163,15 @@
     "new": []
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02535CR",
+      "defendant": "Frey, Dominique Dashea",
+      "level": "Class A misdemeanor",
+      "charges": "Criminal mischief in the fourth degree (domestic violence related); violating conditions of release on a felony case",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-26"
+    },
     {
       "case": "4FA-26-02521CR",
       "defendant": "Mathis, Devon Tyler",
