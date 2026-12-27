@@ -1,10 +1,67 @@
 {
   "date": "2026-12-27",
-  "compiled": "03:37 AKST",
+  "compiled": "05:02 AKST",
   "window": "Nov. 16 - Dec. 27, 2026",
-  "summary": "A sexual assault reported with a domestic violence modifier, a protective order violation, two stalking reports, the burglary of a university office and a hit and run all appear on the University of Alaska Fairbanks police department's public crime log, which this report read for the first time and which no other Fairbanks-area record carries. Fairbanks Police logged a criminal trespass arrest on College Road on the evening of Dec. 26, and troopers issued misdemeanor summonses to a Fairbanks driver stopped at Cantwell, returnable in the Nenana court. The Alaska Court System's weekly charges report for Dec. 20 to Dec. 26 lists 36 criminal files at the Fairbanks courthouse and none at Nenana, Healy or Delta Junction; three of the case numbers it prints cannot be found in the court's own case database.",
+  "summary": "Troopers arrested a Fairbanks driver on a charge of driving under the influence after a traffic stop on Airport Way late on Dec. 26, and two court files opened on Dec. 26 behind a Dec. 24 Fairbanks traffic stop record two non-criminal motor vehicle counts and no ignition interlock offense, which is the offense the trooper release named. A sexual assault reported with a domestic violence modifier, a protective order violation, two stalking reports, the burglary of a university office and a hit and run all appear on the University of Alaska Fairbanks police department's public crime log, which this report read for the first time and which no other Fairbanks-area record carries. Fairbanks Police logged a criminal trespass arrest on College Road on the evening of Dec. 26, and troopers issued misdemeanor summonses to a Fairbanks driver stopped at Cantwell, returnable in the Nenana court. The Alaska Court System's weekly charges report for Dec. 20 to Dec. 26 lists 36 criminal files at the Fairbanks courthouse and none at Nenana, Healy or Delta Junction; three of the case numbers it prints cannot be found in the court's own case database.",
   "commentary": null,
   "entries": [
+    {
+      "id": "dui-arrest-addison-hurt",
+      "date": "2026-12-26",
+      "time": "23:30",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "AK26125845"
+      ],
+      "title": "DUI arrest: Addison Hurt",
+      "body": [
+        "Addison Hurt was arrested on a charge of driving under the influence, which covers operating a vehicle while impaired by alcohol. Airport Way, Fairbanks, Dec. 26 at about 11:30 p.m.; Alaska State Troopers.",
+        "Troopers say they stopped a black pickup truck for failing to maintain its lane while heading east on Airport Way, that the driver was found to be under the influence of alcohol, and that he provided a breath sample measuring 0.187 g/210L at the Peger Road trooper post. He was remanded to the Fairbanks Correctional Center. The release gives no age.",
+        "No court case has been opened in that name, so no charge class is given here. He is arrested, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 27",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/27/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "insurance-and-revoked-license-citations-willie-lewis-jr",
+      "date": "2026-12-24",
+      "time": "11:54",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "4FA-26-06571MO",
+        "4FA-26-06572MO"
+      ],
+      "title": "Insurance and revoked-license citations: Willie Lewis Jr.",
+      "body": [
+        "Willie Lewis Jr., 48, was cited for failing to carry and show proof of insurance on demand, and for driving while his license was canceled, suspended or revoked. The court records both counts as non-criminal. Fairbanks, Dec. 24 at 11:54 a.m.; Alaska State Troopers. Cases 4FA-26-06571MO and 4FA-26-06572MO, both filed Dec. 26; arraignment Jan. 7 at the Fairbanks Courthouse.",
+        "Troopers say they stopped a vehicle in Fairbanks, that the driver was operating it without a court-ordered ignition interlock device installed, and that his license was revoked at the time of the stop. He was issued citations and released at the scene with a court date.",
+        "Neither court file carries a count of operating without a required ignition interlock device. The insurance file records a $500 fine and a $20 police training surcharge and directs a response to the citation within 30 days."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 26",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/26/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
     {
       "id": "uaf-log-sexual-assault-report",
       "date": "2026-12-23",
