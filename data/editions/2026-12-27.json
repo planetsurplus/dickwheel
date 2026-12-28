@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "compiled": "05:02 AKST",
+  "compiled": "17:14 AKST",
   "window": "Nov. 16 - Dec. 27, 2026",
-  "summary": "Troopers arrested a Fairbanks driver on a charge of driving under the influence after a traffic stop on Airport Way late on Dec. 26, and two court files opened on Dec. 26 behind a Dec. 24 Fairbanks traffic stop record two non-criminal motor vehicle counts and no ignition interlock offense, which is the offense the trooper release named. A sexual assault reported with a domestic violence modifier, a protective order violation, two stalking reports, the burglary of a university office and a hit and run all appear on the University of Alaska Fairbanks police department's public crime log, which this report read for the first time and which no other Fairbanks-area record carries. Fairbanks Police logged a criminal trespass arrest on College Road on the evening of Dec. 26, and troopers issued misdemeanor summonses to a Fairbanks driver stopped at Cantwell, returnable in the Nenana court. The Alaska Court System's weekly charges report for Dec. 20 to Dec. 26 lists 36 criminal files at the Fairbanks courthouse and none at Nenana, Healy or Delta Junction; three of the case numbers it prints cannot be found in the court's own case database.",
+  "summary": "A court file was opened at the Fairbanks courthouse on Dec. 27 behind the drink-driving arrest troopers made on Airport Way late on Dec. 26, and a second Fairbanks drink-driving arrest, made at Ninth Avenue and Barnette Street at 11:01 p.m. on Dec. 26, also now carries a court file; no charging document has been filed on either, and both are set for arraignment on Jan. 5, 2027. The criminal trespass arrest Fairbanks Police logged on College Road on the evening of Dec. 26 was charged on two Class B misdemeanor counts and arraigned on Dec. 27. A criminal trespass reported on the University of Alaska Fairbanks campus on Dec. 24 appears on the university police department's public crime log. The Alaska Court System's weekly charges report for Dec. 20 to Dec. 26 lists 36 criminal files at the Fairbanks courthouse and none at Nenana, Healy or Delta Junction; three of the case numbers it prints cannot be found in the court's own case database.",
   "commentary": null,
   "entries": [
     {
-      "id": "dui-arrest-addison-hurt",
+      "id": "dui-charge-addison-hurt",
       "date": "2026-12-26",
       "time": "23:30",
       "place": "Fairbanks",
@@ -14,13 +14,14 @@
       "category": "dui",
       "severity": "other",
       "cases": [
-        "AK26125845"
+        "AK26125845",
+        "4FA-26-02539CR"
       ],
       "title": "DUI arrest: Addison Hurt",
       "body": [
         "Addison Hurt was arrested on a charge of driving under the influence, which covers operating a vehicle while impaired by alcohol. Airport Way, Fairbanks, Dec. 26 at about 11:30 p.m.; Alaska State Troopers.",
         "Troopers say they stopped a black pickup truck for failing to maintain its lane while heading east on Airport Way, that the driver was found to be under the influence of alcohol, and that he provided a breath sample measuring 0.187 g/210L at the Peger Road trooper post. He was remanded to the Fairbanks Correctional Center. The release gives no age.",
-        "No court case has been opened in that name, so no charge class is given here. He is arrested, not convicted."
+        "Case 4FA-26-02539CR was opened at the Fairbanks courthouse on Dec. 27. No charging document has been filed on it, so no charge class is given here. Arraignment Jan. 5, 2027."
       ],
       "sources": [
         {
@@ -30,6 +31,85 @@
         {
           "label": "Alaska CourtView",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-arrest-lautaro-rubke",
+      "date": "2026-12-26",
+      "time": "23:01",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003901",
+        "4FA-26-02540CR"
+      ],
+      "title": "DUI arrest: Lautaro Kweli Estil Rubke",
+      "body": [
+        "Lautaro Kweli Estil Rubke, 21, was arrested on a charge of driving under the influence of alcohol or a controlled substance, which covers operating a vehicle while impaired. Police record it as a misdemeanor. 700 block of Ninth Avenue at Barnette Street, Fairbanks, Dec. 26 at 11:01 p.m.; Fairbanks Police, case 26003901.",
+        "Case 4FA-26-02540CR was opened at the Fairbanks courthouse on Dec. 27. No charging document has been filed on it. Arraignment Jan. 5, 2027."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 26",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "criminal-trespass-charge-michael-eli-morry",
+      "date": "2026-12-26",
+      "time": "19:34",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "property",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003900",
+        "4FA-26-02542CR"
+      ],
+      "title": "Criminal trespass arrest: Michael Eli Morry",
+      "body": [
+        "Michael Eli Morry, 52, is charged with criminal trespass in the second degree, which covers entering or remaining unlawfully on another person's premises, and with violating a condition of release. The court file records both as Class B misdemeanors. 100 block of College Road, Fairbanks, Dec. 26 at 7:34 p.m.; Fairbanks Police, case 26003900.",
+        "Case 4FA-26-02542CR. He was arraigned on Dec. 27, counsel was appointed and release conditions were entered. A pre-trial conference is set for Feb. 18, 2027 and a trial week for Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 26",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "uaf-log-criminal-trespass-wood-center",
+      "date": "2026-12-24",
+      "time": "10:34",
+      "place": "Fairbanks",
+      "agency": "University of Alaska Fairbanks Police Department",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "DCL-UAF-26251"
+      ],
+      "title": "Criminal trespass reported at a Fairbanks campus building",
+      "body": [
+        "University of Alaska Fairbanks police logged a criminal trespass report at the Wood Center on the Fairbanks campus. The log records the offense at 10:34 a.m. on Dec. 24, reported the same day, with no disposition listed.",
+        "The log names no one."
+      ],
+      "sources": [
+        {
+          "label": "UAF Police daily crime log",
+          "url": "https://www.uaf.edu/police/campus-safety-clery/daily-reports.php"
         }
       ]
     },
@@ -197,33 +277,6 @@
       ]
     },
     {
-      "id": "criminal-trespass-arrest-michael-eli-morry",
-      "date": "2026-12-26",
-      "time": "19:34",
-      "place": "Fairbanks",
-      "agency": "Fairbanks Police",
-      "category": "property",
-      "severity": "misdemeanor",
-      "cases": [
-        "26003900"
-      ],
-      "title": "Criminal trespass arrest: Michael Eli Morry",
-      "body": [
-        "Michael Eli Morry, 52, was arrested on a charge of criminal trespass in the second degree, which covers entering or remaining unlawfully on another person's premises, and on a charge of violating a condition of release. Police record both as misdemeanors. 100 block of College Road, Fairbanks, Dec. 26 at 7:34 p.m.; Fairbanks Police, case 26003900.",
-        "No court case had been opened in that name as of the morning of Dec. 27."
-      ],
-      "sources": [
-        {
-          "label": "FPD daily bulletin, Dec. 26",
-          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
-        },
-        {
-          "label": "Alaska CourtView",
-          "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        }
-      ]
-    },
-    {
       "id": "revoked-license-summons-kylen-lamarque",
       "date": "2026-12-26",
       "time": "16:30",
@@ -274,6 +327,15 @@
     "new": []
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02542CR",
+      "defendant": "Morry, Michael Eli",
+      "level": "Class B misdemeanor",
+      "charges": "Criminal trespass in the second degree; violating a condition of release",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-27"
+    },
     {
       "case": "4FA-26-02535CR",
       "defendant": "Frey, Dominique Dashea",
