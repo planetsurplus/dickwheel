@@ -1,12 +1,297 @@
 {
   "date": "2026-12-28",
-  "compiled": "03:37 AKST",
-  "window": "Nov. 16 - Dec. 28, 2026",
-  "summary": "A man was arrested in Fairbanks on an assault charge on the afternoon of Dec. 27, and the arrest reached the police bulletin on Dec. 28; no court case had been filed in his name as of that morning. The Alaska Court System's weekly report of criminal charges filed, covering Dec. 21 to Dec. 27, lists 36 cases at the Fairbanks court and none at the Nenana, Healy or Delta Junction courts. Alaska State Troopers reported no new incidents in the Fairbanks area for Dec. 28.",
+  "compiled": "17:25 AKST",
+  "window": "May 21 - Dec. 28, 2026",
+  "summary": "The Alaska Court System's report of criminal cases disposed was refreshed on Dec. 28 and records four Fairbanks cases closed between Dec. 22 and Dec. 27 on which no charging document was ever filed, along with two convictions and eight dismissals inside the Fairbanks area. A man was charged with three counts of domestic violence assault and one of harassment after troopers say he assaulted two family members on Hess Avenue in Fairbanks on the night of Dec. 27. A Class B felony charge of burning in a state forest was filed at the Nenana court against an offense at Healy last May. Human remains were found in a structure fire off Farmers Loop Road. Four defendants in the Fairbanks division of the federal court were arraigned and ordered detained. The weekly report of criminal charges filed, covering Dec. 21 to Dec. 27, lists 36 cases at the Fairbanks court and none at Nenana, Healy or Delta Junction, although three cases were filed at the Nenana court on Dec. 25 and Dec. 27.",
   "commentary": null,
   "entries": [
     {
-      "id": "assault-arrest-michael-aaron-tritt",
+      "id": "dv-assault-charge-william-rexford",
+      "date": "2026-12-27",
+      "time": "22:55",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "AK26126046",
+        "4FA-26-02548CR"
+      ],
+      "title": "Domestic violence assault charge: William Avaiyak Rexford",
+      "body": [
+        "William Avaiyak Rexford, 21, is charged with three counts of assault in the fourth degree - placing another person in fear of injury - and one count of harassment in the first degree, offensive contact with bodily fluids. All four are Class A misdemeanors. The court records the three assault counts as domestic violence related and the harassment count as not. Hess Avenue, Fairbanks, Dec. 27 at about 10:55 p.m.; Alaska State Troopers.",
+        "Troopers say they responded to Hess Avenue for a physical domestic disturbance, that Rexford had assaulted two family members, and that he later spat on a trooper. He was arrested and remanded to the Fairbanks Correctional Center.",
+        "Case 4FA-26-02548CR. He was arraigned on Dec. 28, counsel was appointed from the bench and release conditions were entered. A pre-trial conference is set for Feb. 18, 2027 and a trial week for Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 28",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/28/2026+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-charge-wesley-campbell",
+      "date": "2026-12-26",
+      "time": "14:50",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003898",
+        "4FA-26-02538CR"
+      ],
+      "title": "Assault charge: Wesley Keith Campbell",
+      "body": [
+        "Wesley Keith Campbell, 35, is charged with assault in the fourth degree - recklessly causing physical injury to another person - a Class A misdemeanor, recorded by the court as not domestic violence related. 3600 block of Braddock Street, Fairbanks, Dec. 26 at 2:50 p.m.; Fairbanks Police, case 26003898.",
+        "Case 4FA-26-02538CR, filed at the Fairbanks courthouse on Dec. 27. Bail of $500 is recorded posted on Dec. 28. Arraignment Jan. 5, 2027, with a pre-trial conference on Feb. 18, 2027 and a trial week of Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 26",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-madison-johnson",
+      "date": "2026-12-25",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02536CR"
+      ],
+      "title": "DUI charge: Madison Brooke Johnson",
+      "body": [
+        "Madison Brooke Johnson is charged with driving under the influence with a blood alcohol level of .08 percent or more, a Class A misdemeanor. Offense recorded at Fairbanks on Dec. 25.",
+        "Case 4FA-26-02536CR, filed Dec. 26. Arraignment Jan. 5, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-charge-max-kiehl",
+      "date": "2026-12-25",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02537CR"
+      ],
+      "title": "DUI charge: Max Alan Kiehl",
+      "body": [
+        "Max Alan Kiehl is charged with driving under the influence, which covers operating a vehicle while impaired by alcohol or drugs, a Class A misdemeanor. Offense recorded at North Pole on Dec. 25.",
+        "Case 4FA-26-02537CR, filed Dec. 26. Arraignment Jan. 5, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "burglary-charge-brett-fortier",
+      "date": "2026-12-21",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "property",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02546CR"
+      ],
+      "title": "Second-degree burglary charge: Brett John Francis Fortier",
+      "body": [
+        "Brett John Francis Fortier, 37, is charged with burglary in the second degree - entering or remaining unlawfully in a building with intent to commit a crime - a Class C felony, punishable by up to five years. He is also charged with criminal trespass in the first degree and criminal mischief in the fourth degree, damage of $250 to $749, both Class A misdemeanors. None of the three counts is recorded as domestic violence related. Offense recorded at Fairbanks on Dec. 21.",
+        "Case 4FA-26-02546CR, filed Dec. 27. No judge has been assigned and no hearing has been set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dv-assault-charge-james-martin",
+      "date": "2026-12-24",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02545CR"
+      ],
+      "title": "Domestic violence assault charge: James Donald Martin Sr.",
+      "body": [
+        "James Donald Martin Sr. is charged with assault in the fourth degree - recklessly causing physical injury to another person - a Class A misdemeanor, and with criminal mischief in the fifth degree, damaging property worth less than $250, a Class B misdemeanor. The court records both counts as domestic violence related. Offense recorded at Fairbanks on Dec. 24.",
+        "Case 4FA-26-02545CR, filed Dec. 25. A summons was issued on Dec. 28. No hearing has been set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "state-forest-burning-charge-gregory-femrite",
+      "date": "2026-05-21",
+      "place": "Healy",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "felony",
+      "cases": [
+        "4NE-26-00120CR"
+      ],
+      "title": "State forest burning charge: Gregory Eugene Femrite",
+      "body": [
+        "Gregory Eugene Femrite is charged with burning in the second degree in a state forest, a Class B felony, punishable by up to ten years, and with criminally negligent burning in the second degree, a Class A misdemeanor. Neither count is recorded as domestic violence related. Offense recorded at Healy on May 21, 2026.",
+        "Case 4NE-26-00120CR, filed at the Nenana court on Dec. 27, seven months after the offense date. Arraignment Jan. 25, 2027 at the Nenana courthouse before Judge Raechyl D. Huisingh."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "driving-charges-angelique-dreher",
+      "date": "2026-12-24",
+      "place": "Cantwell",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4NE-26-00118CR"
+      ],
+      "title": "Driving charges: Angelique Brittany Dreher",
+      "body": [
+        "Angelique Brittany Dreher is charged with driving in violation of an instruction permit and with driving in violation of a restricted license, both unclassified misdemeanors. Offense recorded at Cantwell on Dec. 24.",
+        "Case 4NE-26-00118CR, filed at the Nenana court on Dec. 25. Arraignment Jan. 4, 2027. Cantwell lies outside the area this report covers; the item appears here because the case is returnable in a court inside it."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "storage-units-broken-into-old-steese",
+      "date": "2026-12-28",
+      "time": "13:50",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "AK26126223"
+      ],
+      "title": "Storage yard gate rammed and units broken into",
+      "body": [
+        "Troopers say the manager of the storage units at 351 Old Steese Highway in Fairbanks reported that someone in a dark-colored pickup truck rammed and disabled the locked security gate and is suspected of breaking into several rented units. Repair of the gate is estimated at $3,000 and the stolen property has not yet been determined. Fairbanks, Dec. 28 at about 1:50 p.m.",
+        "No one has been named or arrested. Troopers ask anyone with information to call the Alaska State Troopers in Fairbanks at (907) 451-5100, or to submit a tip at dps.alaska.gov/tips."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 28",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/28/2026+12:00:00+AM"
+        }
+      ]
+    },
+    {
+      "id": "human-remains-farmers-loop-fire",
+      "date": "2026-12-27",
+      "time": "01:32",
+      "place": "Fairbanks",
+      "agency": "Alaska Division of Fire and Life Safety",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "AK26125953"
+      ],
+      "title": "Human remains found in a structure fire off Farmers Loop Road",
+      "body": [
+        "Deputy fire marshals investigating the cause of a structure fire off Farmers Loop Road in Fairbanks located one set of human remains in the structure. The Division of Fire and Life Safety says troopers were notified of the fire at 1:32 a.m. on Dec. 27 and that the structure stood outside a fire service area.",
+        "The remains were sent to the State Medical Examiner's Office for identification. The investigation is continuing and foul play is not suspected. No identity has been released."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 28",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/28/2026+12:00:00+AM"
+        }
+      ]
+    },
+    {
+      "id": "federal-arraignments-fairbanks-dec-28",
+      "date": "2026-12-28",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court, District of Alaska",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00022",
+        "4:26-cr-00025",
+        "4:26-cr-00026",
+        "4:26-cr-00027"
+      ],
+      "title": "Four federal defendants arraigned and ordered detained at Fairbanks",
+      "body": [
+        "Four defendants in the Fairbanks division of the U.S. District Court for the District of Alaska were arraigned on Dec. 28 and ordered detained, each also filing a speedy-trial acknowledgment and waiver. The cases are United States v. Pitka, 4:26-cr-00022; United States v. Sanchez, 4:26-cr-00025; United States v. Golden, 4:26-cr-00026; and United States v. Ostlund, 4:26-cr-00027. Protective orders were entered in the Pitka and Ostlund cases.",
+        "The indictment in the Pitka case charges one count of receipt of child pornography under 18 U.S.C. section 2252A. The indictments in the other three cases are not publicly readable without payment and the charges in them are not stated here. All four defendants are charged, not convicted."
+      ],
+      "sources": [
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        }
+      ]
+    },
+    {
+      "id": "in-radius-case-dispositions-dec-22-27",
+      "date": "2026-12-22",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-26-01651CR",
+        "4FA-26-02304CR",
+        "4FA-26-01818CR"
+      ],
+      "title": "Ten Interior criminal cases closed, two on convictions",
+      "body": [
+        "The Alaska Court System's report of criminal cases disposed, refreshed on Dec. 28, records ten criminal cases inside the Fairbanks area closed between Dec. 22 and Dec. 27, nine at the Fairbanks court and one at Nenana.",
+        "Two convictions were entered, both on Dec. 22. In case 4FA-26-01651CR a count of assault in the fourth degree is recorded as a guilty conviction after a plea of guilty, and a Class C felony count of assault in the third degree with a weapon was dismissed by the prosecution. In case 4FA-26-02304CR a count of criminal trespass in the second degree is recorded as a guilty conviction after a plea of no contest. The report records no sentence against either.",
+        "Eight cases closed on dismissal. Among them, case 4FA-26-01818CR closed on Dec. 22 with all three counts of manufacturing or delivering methamphetamine dismissed by the prosecution. Four further cases - 4FA-26-02511CR, 4FA-26-02525CR, 4FA-26-02534CR and 4FA-26-02543CR - are recorded as closed with no charging document ever filed on them."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System criminal cases disposed, Dec. 28",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
+        }
+      ]
+    },
+    {
+      "id": "assault-charge-michael-aaron-tritt",
       "date": "2026-12-27",
       "time": "15:29",
       "place": "Fairbanks",
@@ -14,37 +299,42 @@
       "category": "violent",
       "severity": "misdemeanor",
       "cases": [
-        "26003905"
+        "26003905",
+        "4FA-26-02547CR"
       ],
-      "title": "Assault arrest: Michael Aaron Tritt",
+      "title": "Assault charge: Michael Aaron Tritt",
       "body": [
-        "Michael Aaron Tritt, 52, was arrested on a charge of assault in the fourth degree - recklessly causing physical injury to another person - recorded by police as a misdemeanor. 100 block of Clay Street, Fairbanks, Dec. 27 at 3:29 p.m.; Fairbanks Police. Police case 26003905.",
-        "No court case had been filed in that name as of the morning of Dec. 28, so no charge classification from the court file and no court date are available."
+        "Michael Aaron Tritt, 52, is charged with assault in the fourth degree - recklessly causing physical injury to another person - a Class A misdemeanor. 100 block of Clay Street, Fairbanks, Dec. 27 at 3:29 p.m.; Fairbanks Police, case 26003905.",
+        "Case 4FA-26-02547CR was opened at the Fairbanks courthouse on Dec. 28. He was arraigned the same day, counsel was appointed from the bench and release conditions were entered. The court records the count as not domestic violence related. A pre-trial conference is set for Feb. 18, 2027 and a trial week for Mar. 1, 2027."
       ],
       "sources": [
         {
           "label": "Fairbanks Police daily bulletin, Dec. 27",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "dui-charge-addison-hurt",
+      "id": "dui-charge-addison-hurt-filed",
       "date": "2026-12-26",
       "time": "23:30",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
       "category": "dui",
-      "severity": "other",
+      "severity": "misdemeanor",
       "cases": [
         "AK26125845",
         "4FA-26-02539CR"
       ],
-      "title": "DUI arrest: Addison Hurt",
+      "title": "DUI charge: Addison Hurt",
       "body": [
-        "Addison Hurt was arrested on a charge of driving under the influence, which covers operating a vehicle while impaired by alcohol. Airport Way, Fairbanks, Dec. 26 at about 11:30 p.m.; Alaska State Troopers.",
+        "Addison Cole Hurt is charged with driving under the influence, which covers operating a vehicle while impaired by alcohol or drugs, a Class A misdemeanor. Airport Way, Fairbanks, Dec. 26 at about 11:30 p.m.; Alaska State Troopers.",
         "Troopers say they stopped a black pickup truck for failing to maintain its lane while heading east on Airport Way, that the driver was found to be under the influence of alcohol, and that he provided a breath sample measuring 0.187 g/210L at the Peger Road trooper post. He was remanded to the Fairbanks Correctional Center. The release gives no age.",
-        "Case 4FA-26-02539CR was opened at the Fairbanks courthouse on Dec. 27. No charging document has been filed on it, so no charge class is given here. Arraignment Jan. 5, 2027."
+        "Case 4FA-26-02539CR. Arraignment Jan. 5, 2027."
       ],
       "sources": [
         {
@@ -58,7 +348,7 @@
       ]
     },
     {
-      "id": "dui-arrest-lautaro-rubke",
+      "id": "dui-charge-lautaro-rubke-filed",
       "date": "2026-12-26",
       "time": "23:01",
       "place": "Fairbanks",
@@ -69,10 +359,10 @@
         "26003901",
         "4FA-26-02540CR"
       ],
-      "title": "DUI arrest: Lautaro Kweli Estil Rubke",
+      "title": "DUI charge: Lautaro Kweli Estil Rubke",
       "body": [
-        "Lautaro Kweli Estil Rubke, 21, was arrested on a charge of driving under the influence of alcohol or a controlled substance, which covers operating a vehicle while impaired. Police record it as a misdemeanor. 700 block of Ninth Avenue at Barnette Street, Fairbanks, Dec. 26 at 11:01 p.m.; Fairbanks Police, case 26003901.",
-        "Case 4FA-26-02540CR was opened at the Fairbanks courthouse on Dec. 27. No charging document has been filed on it. Arraignment Jan. 5, 2027."
+        "Lautaro Kweli Estil Rubke, 21, is charged with driving under the influence, which covers operating a vehicle while impaired by alcohol or drugs, a Class A misdemeanor. 700 block of Ninth Avenue at Barnette Street, Fairbanks, Dec. 26 at 11:01 p.m.; Fairbanks Police, case 26003901.",
+        "Case 4FA-26-02540CR. Bail of $250 is recorded posted on Dec. 28. Arraignment Jan. 5, 2027."
       ],
       "sources": [
         {
@@ -300,7 +590,7 @@
       ]
     },
     {
-      "id": "revoked-license-summons-kylen-lamarque",
+      "id": "revoked-license-charge-kylen-lamarque",
       "date": "2026-12-26",
       "time": "16:30",
       "place": "Cantwell",
@@ -308,12 +598,13 @@
       "category": "other",
       "severity": "misdemeanor",
       "cases": [
-        "AK26125782"
+        "AK26125782",
+        "4NE-26-00119CR"
       ],
       "title": "Driving with a revoked license: Kylen Lamarque",
       "body": [
-        "Kylen Lamarque, 31, of Fairbanks was issued misdemeanor summonses for driving while his license was revoked, for having no motor vehicle liability insurance, and for failing to transfer a vehicle title into his name. Troopers say they stopped a car near Mile 209 of the Parks Highway at Cantwell at 4:30 p.m. on Dec. 26 for a moving violation. The summonses carry a mandatory court date in the Nenana court.",
-        "Cantwell lies outside the area this report covers; the item appears here because the case is returnable in a court inside it. No court case has been opened on it yet."
+        "Kylen James Osbourn Lamarque, 31, of Fairbanks is charged with driving while his license was canceled, suspended or revoked for a criminal offense, a Class A misdemeanor, together with having no motor vehicle liability insurance and failing to secure transfer of the registration and title as a new owner, both unclassified misdemeanors. Troopers say they stopped a car near Mile 209 of the Parks Highway at Cantwell at 4:30 p.m. on Dec. 26 for a moving violation.",
+        "Case 4NE-26-00119CR, filed at the Nenana court on Dec. 27. Arraignment Jan. 4, 2027. Cantwell lies outside the area this report covers; the item appears here because the case is returnable in a court inside it."
       ],
       "sources": [
         {
@@ -350,6 +641,114 @@
     "new": []
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02548CR",
+      "defendant": "Rexford, William Avaiyak",
+      "level": "Class A misdemeanor",
+      "charges": "Three counts of assault in the fourth degree, domestic violence related; harassment in the first degree",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02547CR",
+      "defendant": "Tritt, Michael Aaron",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02546CR",
+      "defendant": "Fortier, Brett John Francis",
+      "level": "Class C felony",
+      "charges": "Burglary in the second degree; criminal trespass in the first degree; criminal mischief in the fourth degree",
+      "next": "Not set",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-27"
+    },
+    {
+      "case": "4FA-26-02545CR",
+      "defendant": "Martin Sr, James Donald",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree and criminal mischief in the fifth degree, both domestic violence related",
+      "next": "Not set",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02540CR",
+      "defendant": "Rubke, Lautaro Kweli Estil",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02539CR",
+      "defendant": "Hurt, Addison Cole",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02538CR",
+      "defendant": "Campbell, Wesley Keith",
+      "level": "Class A misdemeanor",
+      "charges": "Assault in the fourth degree",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02537CR",
+      "defendant": "Kiehl, Max Alan",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4FA-26-02536CR",
+      "defendant": "Johnson, Madison Brooke",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence, blood alcohol .08 percent or more",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-28"
+    },
+    {
+      "case": "4NE-26-00120CR",
+      "defendant": "Femrite, Gregory Eugene",
+      "level": "Class B felony",
+      "charges": "Burning in the second degree in a state forest; criminally negligent burning in the second degree",
+      "next": "Arraignment Jan. 25, 2027",
+      "judge": "Peterson, Earl A",
+      "last_docket": "2026-12-27"
+    },
+    {
+      "case": "4NE-26-00119CR",
+      "defendant": "Lamarque, Kylen James Osbourn",
+      "level": "Class A misdemeanor",
+      "charges": "Driving with a canceled, suspended or revoked license; no motor vehicle liability insurance; new owner failing to transfer title",
+      "next": "Arraignment Jan. 4, 2027",
+      "judge": "Huisingh, Raechyl D",
+      "last_docket": "2026-12-27"
+    },
+    {
+      "case": "4NE-26-00118CR",
+      "defendant": "Dreher, Angelique Brittany",
+      "level": "Unclassified misdemeanor",
+      "charges": "Driving in violation of an instruction permit; driving in violation of a restricted license",
+      "next": "Arraignment Jan. 4, 2027",
+      "judge": "Huisingh, Raechyl D",
+      "last_docket": "2026-12-25"
+    },
     {
       "case": "4FA-26-02542CR",
       "defendant": "Morry, Michael Eli",
@@ -1042,6 +1441,10 @@
     {
       "name": "Alaska Department of Public Safety newsroom",
       "url": "https://dps.alaska.gov/newsroom/"
+    },
+    {
+      "name": "Alaska Division of Fire and Life Safety",
+      "url": "https://dps.alaska.gov/Fire/Home"
     }
   ]
 }
