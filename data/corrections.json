@@ -120,6 +120,16 @@
     "text": "The Dec. 18 edition said Fairbanks Police had reported no events for Dec. 17; the department's daily bulletin now lists five events for that date, including two arrests."
   },
   {
+    "date": "today",
+    "edition": "edition-2026-12-29.json",
+    "text": "The first edition for Dec. 29 gave a street address for the residence in the domestic violence arrest entry; the address has been removed and the location is given as Fairbanks."
+  },
+  {
+    "date": "today",
+    "edition": "edition-2026-12-29-r2.json",
+    "text": "An earlier revision today carried a separate entry for a Dec. 24 drink-driving charge at North Pole, reported by the Fairbanks Daily News-Miner with the defendant's given names and surname reversed, and stated that no case number was recorded. The charge is case 4FA-26-02529CR and is published in the edition for Dec. 24; the duplicate entry has been removed."
+  },
+  {
     "date": "2026-12-22",
     "edition": "2026-12-21 and 2026-12-22",
     "text": "Earlier editions said the charges against Golden in federal case 4:26-cr-00026 were not public. The U.S. Attorney's Office announced them on Dec. 21."

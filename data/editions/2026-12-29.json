@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "compiled": "03:38 AKST",
+  "compiled": "17:26 AKST",
   "window": "Dec. 26 - 29, 2026",
-  "summary": "A hit-and-run at 23rd Avenue and Turner Street in Fairbanks late on Dec. 27 has left a man in intensive care, and Fairbanks Police are asking for witnesses and footage; no arrest has been reported. Troopers arrested a Fairbanks man early on Dec. 29 on a report of domestic assault, and Fairbanks Police logged a resisting-arrest arrest on College Road on Dec. 28. The Alaska Court System's weekly charges report now covers Dec. 22 to Dec. 28; it lists no cases at the Healy or Delta Junction courts for that week.",
+  "summary": "A hit-and-run at 23rd Avenue and Turner Street in Fairbanks late on Dec. 27 has left a man in intensive care, and Fairbanks Police are still asking for witnesses and footage; no arrest has been reported. Four criminal cases were filed at the Fairbanks court on Dec. 29, among them a felony escape charge over court-ordered electronic monitoring and a four-count drink-driving and weapons case, and the file opened against an early-morning domestic violence arrest was closed the same day with no charging document filed. The weekly charges report still covers Dec. 22 to Dec. 28 and lists no cases at the Healy or Delta Junction courts for that week.",
   "commentary": null,
   "entries": [
     {
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "id": "dv-assault-arrest-johnnie-commack",
+      "id": "dv-assault-arrest-johnnie-commack-court-file",
       "date": "2026-12-29",
       "time": "00:55",
       "place": "Fairbanks",
@@ -38,27 +38,73 @@
       "category": "violent",
       "severity": "other",
       "cases": [
-        "AK26126341"
+        "4FA-26-02553CR"
       ],
       "title": "Domestic violence assault arrest: Johnnie Commack",
       "body": [
-        "Johnnie Commack was arrested on a report of domestic assault, which troopers describe as assaulting a household or family member. 5100 Dale Road, Fairbanks, Dec. 29 at about 12:55 a.m.; Alaska State Troopers.",
-        "Troopers say they responded to a call of a physical disturbance and that their investigation found he had committed a domestic assault. He was remanded to the Fairbanks Correctional Center.",
-        "The release states no degree of offense and no charge class. No court case had been opened in that name as of the morning of Dec. 29, so there is no case number and no court date yet."
+        "Johnnie Commack, 56, of Anchorage, was arrested on a charge of assault in the fourth degree. Fairbanks, Dec. 29 at about 12:55 a.m.; Alaska State Troopers.",
+        "Troopers say they responded to a residence for a report of a physical disturbance, that their investigation found he assaulted an adult female, and that he was remanded to the Fairbanks Correctional Center.",
+        "A court file, 4FA-26-02553CR, was opened at Fairbanks on Dec. 29 and closed the same day with no charging document filed. Neither the trooper release nor the court file states a charge class."
       ],
       "sources": [
         {
-          "label": "AST daily dispatch, Dec. 29, case AK26126341",
+          "label": "AST daily dispatch, Dec. 29",
           "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=12/29/2026+12:00:00+AM"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, case 4FA-26-02553CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "resisting-arrest-samuel-cobbs",
+      "id": "felony-escape-charge-jesse-may",
+      "date": "2026-12-28",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02552CR"
+      ],
+      "title": "Felony escape charge: Jesse Mae May",
+      "body": [
+        "Jesse Mae May is charged with escape in the third degree, which covers a released misdemeanant removing court-ordered electronic monitoring without authorization. It is a Class C felony, punishable under Alaska law by up to five years. A second count charges violating conditions of release on a felony case, a Class A misdemeanor.",
+        "The offense is recorded on Dec. 28 at Fairbanks. Neither count is recorded as domestic violence related.",
+        "Case 4FA-26-02552CR. May was arraigned on Dec. 29; preliminary hearings are set for Jan. 8 and Jan. 15, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02552CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-weapons-charges-vincent-usibelli",
+      "date": "2026-12-28",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02549CR"
+      ],
+      "title": "DUI and weapons charges: Vincent John Chepoda Usibelli",
+      "body": [
+        "Vincent John Chepoda Usibelli is charged with driving under the influence and with two counts of misconduct involving weapons in the fourth degree, one for possessing a firearm while intoxicated and one for having or selling metal knuckles. All three are Class A misdemeanors. A fourth count charges misconduct involving weapons in the fifth degree, carrying a concealed handgun and failing to inform an officer, a Class B misdemeanor.",
+        "The offense is recorded on Dec. 28 at Fairbanks.",
+        "Case 4FA-26-02549CR; arraignment Jan. 5, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02549CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "resisting-arrest-samuel-cobbs-charged",
       "date": "2026-12-28",
       "time": "15:13",
       "place": "Fairbanks",
@@ -66,13 +112,14 @@
       "category": "other",
       "severity": "misdemeanor",
       "cases": [
+        "4FA-26-02551CR",
         "26003913"
       ],
       "title": "Resisting arrest: Samuel Joseph Cobbs",
       "body": [
-        "Samuel Joseph Cobbs, 25, was arrested on a charge of resisting or interfering with arrest by force, which means using force against an officer making an arrest. It is recorded by police as a misdemeanor.",
-        "100 block of College Road, Fairbanks, Dec. 28 at 3:13 p.m.; Fairbanks Police. Case number 26003913.",
-        "No court case had been opened in that name as of the morning of Dec. 29, so no charge class from a court file and no court date is recorded."
+        "Samuel Joseph Cobbs, 25, is charged with resisting or interfering with arrest by force, which means using force against an officer making an arrest. It is a Class A misdemeanor.",
+        "100 block of College Road, Fairbanks, Dec. 28 at 3:13 p.m.; Fairbanks Police. Police case number 26003913.",
+        "Case 4FA-26-02551CR. He was arraigned on Dec. 29; a further arraignment is set for Dec. 30, a pre-trial conference for Feb. 18 and a trial week for Mar. 1, 2027."
       ],
       "sources": [
         {
@@ -80,8 +127,55 @@
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska Court System criminal charges filed",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+          "label": "Alaska CourtView, case 4FA-26-02551CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "drug-charge-jona-schandelmeier",
+      "date": "2026-12-26",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "drug",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02550CR"
+      ],
+      "title": "Drug charge: Jona Anna-Marie Schandelmeier",
+      "body": [
+        "Jona Anna-Marie Schandelmeier is charged with misconduct involving a controlled substance in the sixth degree, which covers using or displaying any amount of a scheduled substance. It is a Class B misdemeanor.",
+        "The offense is recorded on Dec. 26 at Fairbanks.",
+        "Case 4FA-26-02550CR; arraignment Jan. 8, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02550CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "revoked-license-arrest-caleb-gum",
+      "date": "2026-12-26",
+      "time": "01:00",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "26003916"
+      ],
+      "title": "Driving with a revoked license: Caleb James Gum",
+      "body": [
+        "Caleb James Gum, 23, was arrested on a charge of driving with a canceled, suspended or revoked license, recorded by police as a misdemeanor.",
+        "300 block of Fifth Avenue at Noble Street, Fairbanks, Dec. 26 at 1 a.m.; Fairbanks Police. Police case number 26003916.",
+        "No court case has been opened in that name, and no court date is recorded."
+      ],
+      "sources": [
+        {
+          "label": "Fairbanks Police daily bulletin, Dec. 26",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         }
       ]
     }
@@ -855,6 +949,42 @@
       "next": "Pre-trial conference Feb. 18, 2027; trial week of March 1, 2027",
       "judge": "Seekins, Ben A",
       "last_docket": "2026-12-23"
+    },
+    {
+      "case": "4FA-26-02549CR",
+      "defendant": "Usibelli, Vincent John Chepoda",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence; two counts of misconduct involving weapons in the fourth degree; misconduct involving weapons in the fifth degree",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-29"
+    },
+    {
+      "case": "4FA-26-02550CR",
+      "defendant": "Schandelmeier, Jona Anna-Marie",
+      "level": "Class B misdemeanor",
+      "charges": "Misconduct involving a controlled substance in the sixth degree",
+      "next": "Arraignment Jan. 8, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-29"
+    },
+    {
+      "case": "4FA-26-02551CR",
+      "defendant": "Cobbs, Samuel Joseph",
+      "level": "Class A misdemeanor",
+      "charges": "Resisting or interfering with arrest by force",
+      "next": "Arraignment Dec. 30, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-29"
+    },
+    {
+      "case": "4FA-26-02552CR",
+      "defendant": "May, Jesse Mae",
+      "level": "Class C felony",
+      "charges": "Escape in the third degree; violating conditions of release for a felony",
+      "next": "Preliminary hearing Jan. 8, 2027",
+      "judge": "Not assigned",
+      "last_docket": "2026-12-29"
     }
   ],
   "sources": [
