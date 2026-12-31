@@ -1,12 +1,61 @@
 {
   "date": "2026-12-30",
-  "compiled": "03:39 AKST",
+  "compiled": "17:20 AKST",
   "window": "Dec. 27 - 30, 2026",
-  "summary": "A 62-year-old man was arrested on a felony vehicle theft charge at Chena Hot Springs Road and North Nordale Road in Fairbanks on Dec. 29. Two Fairbanks cases carrying charges of sexual assault in the first degree are set for Superior Court arraignment on Dec. 30. The Alaska Court System's weekly charges report for Dec. 23 to Dec. 29 lists 37 criminal cases filed inside the Fairbanks area, 36 at the Fairbanks court and one at Nenana; the report carries no section at all for the Healy or Delta Junction courts, where an empty week is normal.",
+  "summary": "Four criminal cases were filed in the Fairbanks court on Dec. 30, including two Class C felony counts of possession of child sexual abuse material and a felony vehicle theft charge against a man arrested the day before. A woman was charged with two counts of domestic violence assault after a trooper response in Fairbanks the same day. Two Fairbanks cases carrying charges of sexual assault in the first degree were arraigned in Superior Court on Dec. 30. Troopers announced two deaths inside the Fairbanks area, at Nenana on Dec. 28 and at Fairbanks on Dec. 29, neither with a stated cause or manner. The Alaska Court System's weekly charges report covers Dec. 23 to Dec. 29 and so does not include the cases filed on Dec. 30.",
   "commentary": null,
   "entries": [
     {
-      "id": "vehicle-theft-arrest-michael-brand",
+      "id": "dv-assault-arrest-jesslyn-hildebrand",
+      "date": "2026-12-30",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02554CR"
+      ],
+      "title": "Domestic violence assault arrest: Jesslyn Hildebrand",
+      "body": [
+        "Jesslyn Celene Hildebrand is charged with two counts of assault in the fourth degree - recklessly injuring another person - both Class A misdemeanors, and the court records both counts as domestic violence related.",
+        "Troopers say they received a 911 hangup on Dec. 30, heard a disturbance inside the residence when they arrived, and determined that Hildebrand had assaulted an adult male. Troopers say she was remanded to the Fairbanks Correctional Center.",
+        "Fairbanks, Dec. 30; Alaska State Troopers. Case 4FA-26-02554CR. She was arraigned the same day and counsel was appointed from the bench. A pre-trial conference is set for Feb. 18 and a trial week for Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 30",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02554CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "child-sexual-abuse-material-charges-brian-hoffman",
+      "date": "2026-12-29",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02557CR"
+      ],
+      "title": "Child sexual abuse material charges: Brian David Hoffman",
+      "body": [
+        "Brian David Hoffman is charged with two counts of possession of child sexual abuse material depicting a person under 18, each a Class C felony, punishable by up to five years.",
+        "Fairbanks, Dec. 29; charges filed in the Fairbanks court on Dec. 30. Case 4FA-26-02557CR. The file was opened, closed without a charging document and reopened with the charges refiled, all on Dec. 30. An arraignment is set for Dec. 31 at 1:30 p.m., with a pre-trial conference on Feb. 18 and a trial week on Mar. 1, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02557CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-theft-charges-michael-brand",
       "date": "2026-12-29",
       "time": "14:30",
       "place": "Fairbanks",
@@ -14,22 +63,120 @@
       "category": "property",
       "severity": "felony",
       "cases": [
+        "4FA-26-02555CR",
         "26003888"
       ],
-      "title": "Vehicle theft arrest: Michael Howard Brand",
+      "title": "Vehicle theft charges: Michael Brand",
       "body": [
-        "Michael Howard Brand, 62, was arrested on a charge of vehicle theft in the first degree - taking a vehicle from its owner for seven days or more - recorded by police as a felony.",
-        "2200 block of Chena Hot Springs Road at North Nordale Road, Fairbanks, Dec. 29 at 2:30 p.m.; Fairbanks Police. Police case number 26003888."
+        "Michael Brand, 62, is charged with vehicle theft in the first degree - taking a vehicle without the owner's consent - a Class C felony, punishable by up to five years, and with failure to return a rental vehicle, which the court file records as a felony of no class.",
+        "2200 block of Chena Hot Springs Road at North Nordale Road, Fairbanks; arrested Dec. 29 at 2:30 p.m. by Fairbanks Police under police case number 26003888. The court records the offense date as Dec. 24.",
+        "Case 4FA-26-02555CR, filed Dec. 30. He was arraigned the same day and counsel was appointed from the bench. Preliminary hearings are set for Jan. 8 and Jan. 19, 2027."
       ],
       "sources": [
         {
           "label": "Fairbanks Police daily bulletin, Dec. 29",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02555CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
         }
       ]
     },
     {
-      "id": "superior-court-arraignment-two-sexual-assault-cases",
+      "id": "release-conditions-charges-sean-paul-knezovich",
+      "date": "2026-12-29",
+      "place": "North Pole",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02556CR"
+      ],
+      "title": "Release-condition and court-order charges: Sean-Paul Knezovich",
+      "body": [
+        "Sean-Paul Hunter Knezovich is charged with violating a condition of release on a felony case and with unlawful contact in breach of a court order, both Class A misdemeanors. The court records the second count as domestic violence related.",
+        "North Pole, Dec. 29; charges filed in the Fairbanks court on Dec. 30. Case 4FA-26-02556CR. A warrant has been requested and no hearing is set."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02556CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "warrant-arrest-donald-pannick",
+      "date": "2026-12-29",
+      "time": "14:20",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-01929CR"
+      ],
+      "title": "Warrant arrest: Donald Pannick",
+      "body": [
+        "Donald Pannick, 70, was arrested on an outstanding warrant. The case behind it charges harassment in the first degree - unwanted contact with an intimate part of another person - a Class A misdemeanor, and violating conditions of release on a misdemeanor case, a Class B misdemeanor.",
+        "Troopers say they responded to a disturbance at a Fairbanks residence on Dec. 29 at about 2:20 p.m., found that Pannick had an outstanding warrant for his arrest, and remanded him to the Fairbanks Correctional Center.",
+        "Case 4FA-26-01929CR, filed Sept. 26. The warrant was issued on Dec. 29 at $2,500, ten percent appearance bond, and returned served the same day. Conditions of release were entered on Dec. 30 and the next court date is Feb. 18, 2027."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 30",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-01929CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "death-investigation-nenana-dec-28",
+      "date": "2026-12-28",
+      "time": "12:53",
+      "place": "Nenana",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [],
+      "title": "Death investigation in Nenana",
+      "body": [
+        "Troopers say they received a report of a death in Nenana on Dec. 28 at 12:53 p.m. and that Yvonne Carlo, 76, was found dead at her home.",
+        "Troopers say foul play is not suspected, that the State Medical Examiner's Office was notified and the remains released to her family, and that next of kin has been notified. No cause or manner of death has been stated."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 30",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
+      "id": "death-investigation-fairbanks-dec-29",
+      "date": "2026-12-29",
+      "time": "10:53",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "other",
+      "cases": [],
+      "title": "Death found on a welfare check in Fairbanks",
+      "body": [
+        "Troopers say they responded to a welfare check at a Fairbanks residence on Dec. 29 at about 10:53 a.m. and located Wilburn Allen, 85, deceased.",
+        "Troopers say the investigation found no signs of foul play, that next of kin was notified and that the State Medical Examiner released the body. No cause or manner of death has been stated."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 30",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        }
+      ]
+    },
+    {
+      "id": "superior-court-arraignment-held-two-sexual-assault-cases",
       "date": "2026-12-30",
       "place": "Fairbanks",
       "agency": "Alaska Court System",
@@ -39,21 +186,17 @@
         "4FA-26-02477CR",
         "4FA-26-02479CR"
       ],
-      "title": "Two Fairbanks sexual assault cases set for Superior Court arraignment",
+      "title": "Two Fairbanks sexual assault cases arraigned in Superior Court",
       "body": [
-        "Two Fairbanks cases filed on Dec. 16 over offenses on Dec. 9 are set for arraignment in Superior Court on Dec. 30 at 1:30 p.m. before Judge Thomas I. Temple. A grand jury indicted both defendants on Dec. 23 on every count as charged.",
-        "D Rochelle Jackson is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, punishable by up to 99 years, and assault in the second degree, a Class B felony, punishable by up to 10 years.",
+        "Two Fairbanks cases filed on Dec. 16 over offenses on Dec. 9 were arraigned in Superior Court on Dec. 30 at 1:30 p.m. before Judge Thomas I. Temple. A grand jury indicted both defendants on Dec. 23 on every count as charged.",
+        "D Rochelle Jackson is charged with sexual assault in the first degree - sexual penetration without consent, by force - an unclassified felony, punishable by up to 99 years, and assault in the second degree, a Class B felony, punishable by up to 10 years. Counsel was appointed from the bench at the arraignment.",
         "James Henry Jones is charged with assault in the first degree, a Class A felony, punishable by up to 20 years, sexual assault in the first degree, an unclassified felony, punishable by up to 99 years, and assault in the second degree, a Class B felony. All three counts are recorded as domestic violence related.",
-        "Cases 4FA-26-02477CR and 4FA-26-02479CR. An omnibus hearing is set for Jan. 21 and a trial week for Feb. 8, 2027, before Judge Amy K. Welch."
+        "Cases 4FA-26-02477CR and 4FA-26-02479CR. No plea, bail change or amended count is recorded on either file. An omnibus hearing is set for Jan. 21 and a trial week for Feb. 8, 2027, before Judge Amy K. Welch."
       ],
       "sources": [
         {
           "label": "Alaska CourtView, cases 4FA-26-02477CR and 4FA-26-02479CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
-        },
-        {
-          "label": "Alaska Court System, criminal charges filed, Dec. 23-29, 2026",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
         }
       ]
     }
@@ -81,6 +224,51 @@
     "new": []
   },
   "open_cases": [
+    {
+      "case": "4FA-26-02557CR",
+      "defendant": "Hoffman, Brian David",
+      "level": "Class C felony",
+      "charges": "Two counts of possession of child sexual abuse material depicting a person under 18",
+      "next": "Arraignment Dec. 31, 2026",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-30"
+    },
+    {
+      "case": "4FA-26-02556CR",
+      "defendant": "Knezovich, Sean-Paul Hunter",
+      "level": "Class A misdemeanor",
+      "charges": "Violating a condition of release on a felony case; unlawful contact in breach of a court order, domestic violence related",
+      "next": "Not set; warrant requested",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-30"
+    },
+    {
+      "case": "4FA-26-02555CR",
+      "defendant": "Brand, Michael",
+      "level": "Class C felony",
+      "charges": "Vehicle theft in the first degree; failure to return a rental vehicle",
+      "next": "Preliminary hearing Jan. 8, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2026-12-30"
+    },
+    {
+      "case": "4FA-26-02554CR",
+      "defendant": "Hildebrand, Jesslyn Celene",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of assault in the fourth degree, both domestic violence related",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-30"
+    },
+    {
+      "case": "4FA-26-01929CR",
+      "defendant": "Pannick, Donald",
+      "level": "Class A misdemeanor",
+      "charges": "Harassment in the first degree; violating conditions of release on a misdemeanor case",
+      "next": "Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-30"
+    },
     {
       "case": "4FA-26-02548CR",
       "defendant": "Rexford, William Avaiyak",
