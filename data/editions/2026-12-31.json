@@ -1,10 +1,159 @@
 {
   "date": "2026-12-31",
-  "compiled": "03:40 AKST",
+  "compiled": "17:16 AKST",
   "window": "Dec. 28 - 31, 2026",
-  "summary": "A Fairbanks grand jury declined to indict Noel Showwalter Curtis on both felony counts in a Dec. 23 domestic violence assault case, leaving four misdemeanor counts standing. No criminal case was opened at any of the four Interior courthouses on Dec. 31, and neither daily police feed recorded an incident inside the coverage area for Dec. 30 or Dec. 31. The weekly charges report for Dec. 24-30 lists 37 cases filed inside the coverage area and prints five Fairbanks case numbers that the court's own case database will not serve.",
+  "summary": "Alaska State Troopers reported the arrest of a North Pole man on two felony counts of possessing child sexual abuse material, and the Fairbanks court arraigned him the same afternoon. Five criminal cases were opened at the Fairbanks courthouse on Dec. 31, after the close of the weekly charges report's window, so none of them appears in it; that report, for Dec. 24-30, lists 37 cases filed inside the coverage area. A Fairbanks grand jury declined earlier in the week to indict Noel Showwalter Curtis on both felony counts in a Dec. 23 domestic violence assault case, leaving four misdemeanor counts standing.",
   "commentary": null,
   "entries": [
+    {
+      "id": "csam-charges-brian-hoffman",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
+      "severity": "felony",
+      "cases": [
+        "4FA-26-02557CR"
+      ],
+      "title": "Child sexual abuse material charges: Brian David Hoffman",
+      "body": [
+        "Brian David Hoffman, of North Pole, whose age troopers give as 46, is charged with two counts of possession of child sexual abuse material depicting a person under 18 - knowingly possessing material showing a child in sexual conduct - each a Class C felony, punishable by up to five years.",
+        "Alaska State Troopers say they contacted Hoffman on Dec. 30 at 7:30 a.m. after an investigation into him possessing child sexual abuse material, that the investigation revealed he was in possession of it, and that he was remanded to the Fairbanks Correctional Center. Troopers say the investigation is ongoing.",
+        "Case 4FA-26-02557CR, Fairbanks, offense date Dec. 29. He was arraigned on Dec. 31 at 1:30 p.m. in Courtroom 102, the Public Defender Agency was appointed and release conditions were set. Preliminary hearings are set for Jan. 8 and Jan. 20, 2027 before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Dec. 31",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02557CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-drug-charges-roman-malyk",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "dui",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02562CR"
+      ],
+      "title": "DUI and drug charges: Roman Viktorovich Malyk",
+      "body": [
+        "Roman Viktorovich Malyk is charged with driving under the influence of alcohol or drugs, misconduct involving a controlled substance in the fifth degree - possessing any amount of a scheduled substance - and driving while his license was canceled, suspended or revoked after a previous conviction. The court file records all three counts as Class A misdemeanors.",
+        "Fairbanks, offense date Dec. 31. Case 4FA-26-02562CR. He was arraigned the same afternoon at 1:30 p.m., the Public Defender Agency was appointed and release conditions were set.",
+        "A pre-trial conference is set for Feb. 18 and a trial week for Mar. 1, 2027 before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02562CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "release-conditions-unlawful-contact-audrey-sheldon",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02560CR"
+      ],
+      "title": "Release condition and unlawful contact charges: Audrey Kitik Sheldon",
+      "body": [
+        "Audrey Kitik Sheldon is charged with violating a condition of release on a felony case and with unlawful contact in breach of a court order - contacting a person the court had ordered her not to contact. Both counts are Class A misdemeanors in the court file, and the court records the unlawful contact count as domestic violence related.",
+        "Fairbanks, offense date Dec. 25. Case 4FA-26-02560CR. She was arraigned on Dec. 31 at 1:30 p.m., the Public Defender Agency was appointed and release conditions were set.",
+        "A pre-trial conference is set for Feb. 18 and a trial week for Mar. 1, 2027 before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02560CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "disorderly-conduct-charge-benjamin-clement-mulberger",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02559CR"
+      ],
+      "title": "Disorderly conduct charge: Benjamin John Clement Mulberger",
+      "body": [
+        "Benjamin John Clement Mulberger is charged with disorderly conduct by challenge to fight - challenging another person to fight in a public place - a Class B misdemeanor in the court file.",
+        "Fairbanks, offense date Dec. 31. Case 4FA-26-02559CR, filed the same day. An arraignment is set for Jan. 5, 2027 at 8:30 a.m. before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-26-02559CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "disorderly-conduct-arrest-ellis-akpik",
+      "date": "2026-12-30",
+      "time": "23:07",
+      "place": "Fairbanks",
+      "agency": "Fairbanks Police Department",
+      "category": "other",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-26-02558CR"
+      ],
+      "title": "Disorderly conduct arrest: Ellis Mathew Akpik",
+      "body": [
+        "Ellis Mathew Akpik, 37, was arrested on a charge of disorderly conduct by creating a hazardous condition, recorded by police as a misdemeanor. 1400 block of South Cushman Street, Fairbanks, Dec. 30 at 11:07 p.m.; Fairbanks Police, case 26003929.",
+        "A court file opened on Dec. 31, case 4FA-26-02558CR, records no charging document as yet filed, so the court states no charge class. An arraignment is set for Jan. 5, 2027 at 8:30 a.m."
+      ],
+      "sources": [
+        {
+          "label": "FPD daily bulletin, Dec. 30",
+          "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-26-02558CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "federal-drug-conspiracy-plea-notice-2026-12-31",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "U.S. District Court, District of Alaska",
+      "category": "court",
+      "severity": "felony",
+      "cases": [
+        "4:26-cr-00021"
+      ],
+      "title": "Drug conspiracy case: notice of intent to change plea filed",
+      "body": [
+        "A notice of intent to change plea was filed on Dec. 31 on the docket of the second defendant in United States v. Porter, a federal drug conspiracy case in the Fairbanks division.",
+        "The indictment, returned at Fairbanks on Oct. 21, charges both defendants with conspiring to distribute Suboxone and charges the second with attempting to deliver Suboxone and marijuana to the first inside the Fairbanks Correctional Center, where the first was an inmate.",
+        "Case 4:26-cr-00021. A change of plea is a notice of intent and not a conviction; no plea has been entered on the record read here."
+      ],
+      "sources": [
+        {
+          "label": "U.S. District Court, District of Alaska, ECF docket feed",
+          "url": "https://ecf.akd.uscourts.gov/cgi-bin/rss_outside.pl"
+        },
+        {
+          "label": "CourtListener RECAP Archive, 4:26-cr-00021",
+          "url": "https://www.courtlistener.com/"
+        }
+      ]
+    },
     {
       "id": "grand-jury-no-true-bill-noel-curtis",
       "date": "2026-12-30",
@@ -104,13 +253,49 @@
   },
   "open_cases": [
     {
+      "case": "4FA-26-02558CR",
+      "defendant": "Akpik, Ellis Mathew",
+      "level": "Not stated; charging document pending",
+      "charges": "Charging document pending or not filed; recorded by police as disorderly conduct, creating a hazardous condition",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-31"
+    },
+    {
+      "case": "4FA-26-02559CR",
+      "defendant": "Clement Mulberger, Benjamin John",
+      "level": "Class B misdemeanor",
+      "charges": "Disorderly conduct by challenge to fight",
+      "next": "Arraignment Jan. 5, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-31"
+    },
+    {
+      "case": "4FA-26-02560CR",
+      "defendant": "Sheldon, Audrey Kitik",
+      "level": "Class A misdemeanor",
+      "charges": "Violating a condition of release on a felony case; unlawful contact in breach of a court order, domestic violence related",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-31"
+    },
+    {
+      "case": "4FA-26-02562CR",
+      "defendant": "Malyk, Roman Viktorovich",
+      "level": "Class A misdemeanor",
+      "charges": "Driving under the influence; misconduct involving a controlled substance in the fifth degree; driving with a canceled, suspended or revoked license after a previous conviction",
+      "next": "Pre-trial conference Feb. 18, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2026-12-31"
+    },
+    {
       "case": "4FA-26-02557CR",
       "defendant": "Hoffman, Brian David",
       "level": "Class C felony",
       "charges": "Two counts of possession of child sexual abuse material depicting a person under 18",
-      "next": "Arraignment Dec. 31, 2026",
+      "next": "Preliminary hearing Jan. 8, 2027",
       "judge": "Seekins, Ben A",
-      "last_docket": "2026-12-30"
+      "last_docket": "2026-12-31"
     },
     {
       "case": "4FA-26-02556CR",
