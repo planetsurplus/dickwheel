@@ -1,10 +1,31 @@
 {
   "date": "2027-01-01",
-  "compiled": "03:34 AKST",
+  "compiled": "04:58 AKST",
   "window": "Dec. 29 – 31, 2026",
-  "summary": "Fairbanks Police added five records to their bulletin for Dec. 31, including three arrests: an assault arrest on Adams Drive early that morning, a disorderly conduct arrest on Harold Bentley Avenue, and an arrest that afternoon for leaving the scene of an accident on Driveway Street. University police recorded a domestic violence report on the Fairbanks campus on the evening of Dec. 31. The Alaska Court System's weekly charges report, covering Dec. 25 to 31, lists 32 criminal filings at the Fairbanks court and three at Nenana, and no section at all for the Healy or Delta Junction courts. No new criminal case has been filed at any of the four courts in the coverage area since Dec. 31. One item gathered for this edition is withheld pending review.",
+  "summary": "Troopers arrested a Fairbanks man on charges of driving under the influence and endangering the welfare of a child in the first degree after a snowmachine collision on Dec. 31 in which a juvenile passenger was injured; no court case has been filed against the arrest. Fairbanks Police added five records to their bulletin for Dec. 31, including three arrests: an assault arrest on Adams Drive early that morning, a disorderly conduct arrest on Harold Bentley Avenue, and an arrest that afternoon for leaving the scene of an accident on Driveway Street. University police recorded a domestic violence report on the Fairbanks campus on the evening of Dec. 31. The Alaska Court System's weekly charges report, covering Dec. 25 to 31, lists 32 criminal filings at the Fairbanks court and three at Nenana, and no section at all for the Healy or Delta Junction courts. No new criminal case has been filed at any of the four courts in the coverage area since Dec. 31. One item gathered for this edition is withheld pending review.",
   "commentary": null,
   "entries": [
+    {
+      "id": "dui-child-endangerment-arrest-hugh-kriska",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [],
+      "title": "DUI arrest: Hugh Kriska",
+      "body": [
+        "Hugh Kriska was arrested on charges of driving under the influence — operating a vehicle while impaired — and endangering the welfare of a child in the first degree. The trooper release states no age for him, and the release records no charge classification for either count.",
+        "Fairbanks, Dec. 31; Alaska State Troopers. Troopers say they responded to a snowmachine collision involving Kriska and a juvenile passenger, that Kriska showed signs of impairment and admitted consuming alcohol, and that a preliminary breath test returned .116 and a later Datamaster sample .130. Troopers say the juvenile passenger was taken to hospital and treated for minor injuries.",
+        "Trooper case AK26127350. No court case has been filed against the arrest."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Jan. 1",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=1/1/2027+12:00:00+AM"
+        }
+      ]
+    },
     {
       "id": "assault-arrest-russell-moses",
       "date": "2026-12-31",
