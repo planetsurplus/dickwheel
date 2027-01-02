@@ -1,23 +1,54 @@
 {
   "date": "2027-01-01",
-  "compiled": "04:58 AKST",
-  "window": "Dec. 29 – 31, 2026",
-  "summary": "Troopers arrested a Fairbanks man on charges of driving under the influence and endangering the welfare of a child in the first degree after a snowmachine collision on Dec. 31 in which a juvenile passenger was injured; no court case has been filed against the arrest. Fairbanks Police added five records to their bulletin for Dec. 31, including three arrests: an assault arrest on Adams Drive early that morning, a disorderly conduct arrest on Harold Bentley Avenue, and an arrest that afternoon for leaving the scene of an accident on Driveway Street. University police recorded a domestic violence report on the Fairbanks campus on the evening of Dec. 31. The Alaska Court System's weekly charges report, covering Dec. 25 to 31, lists 32 criminal filings at the Fairbanks court and three at Nenana, and no section at all for the Healy or Delta Junction courts. No new criminal case has been filed at any of the four courts in the coverage area since Dec. 31. One item gathered for this edition is withheld pending review.",
+  "compiled": "17:23 AKST",
+  "window": "Dec. 29, 2026 - Jan. 1, 2027",
+  "summary": "Troopers arrested a Fairbanks man on a felony domestic violence assault charge alleging a weapon after a New Year's Day call on Chena Hot Springs; the court filed five counts against him, including assault in the second degree, a Class B felony. A Fairbanks man died on New Year's Eve of injuries from a homemade explosive device near Ballaine Road. A head-on collision on the Steese Highway on Jan. 1 left a driver reporting injuries and ended in a drink-driving arrest on a felony assault count. The Fairbanks court opened ten criminal files on Jan. 1, the first of the 2027 series, five of them with no charging document filed yet; the Delta Junction court opened its first. The Alaska Court System's weekly charges report, covering Dec. 25 to 31, lists 32 criminal filings at the Fairbanks court and three at Nenana, and no section at all for the Healy or Delta Junction courts, so filings made at Delta Junction since are not in its counts. One item gathered for this edition is withheld pending review.",
   "commentary": null,
   "entries": [
     {
-      "id": "dui-child-endangerment-arrest-hugh-kriska",
-      "date": "2026-12-31",
+      "id": "felony-dv-assault-weapon-theron-jackson",
+      "date": "2027-01-01",
+      "time": "02:29",
       "place": "Fairbanks",
       "agency": "Alaska State Troopers",
-      "category": "dui",
+      "category": "violent",
+      "severity": "felony",
+      "cases": [
+        "4FA-27-00008CR"
+      ],
+      "title": "Man charged with felony domestic violence assault alleging a weapon after New Year's Day call on Chena Hot Springs",
+      "body": [
+        "Alaska State Troopers say that at about 2:29 a.m. on Jan. 1 they responded to a report of domestic violence at a residence on Chena Hot Springs, Fairbanks. Troopers say their investigation found that Theron Jackson, 23, had assaulted a family member several times since Nov. 26, 2026, and that he was arrested and remanded to the Fairbanks Correctional Center.",
+        "Troopers released no further account of what happened, and no other record of the incident has been published. Nothing is stated here about the person assaulted beyond what troopers say, which is that the person is a family member.",
+        "The charging document filed at the Fairbanks court the same day lists five counts against Theron O'neal Jackson Jr, all five recorded by the court as domestic violence related. Count one is assault in the second degree under AS 11.41.210(a)(1) - intending to cause injury with a dangerous instrument - a Class B felony, punishable by up to 10 years, on an offense dated Nov. 26. Count four is criminal mischief in the third degree - damaging property worth $750 or more - a Class C felony, punishable by up to 5 years, on an offense dated Jan. 1.",
+        "The three remaining counts are Class A misdemeanors: assault in the fourth degree by recklessly causing injury, on an offense dated Dec. 31; assault in the fourth degree by causing fear of injury, on Jan. 1; and criminal trespass in the first degree - entering land intending to commit a crime - on Jan. 1.",
+        "He was arraigned on Jan. 1 at 1:30 p.m. in Courtroom 102 at the Fairbanks courthouse. The court appointed the Public Defender Agency from the bench and entered conditions of release. Case 4FA-27-00008CR, before Judge Thomas I. Temple; preliminary hearings are set for Jan. 11 and Jan. 21, 2027, each at 1:30 p.m."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Jan. 1",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=1/1/2027+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-27-00008CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "fatal-explosive-device-injury-ballaine-road",
+      "date": "2026-12-31",
+      "time": "23:01",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "other",
       "severity": "other",
       "cases": [],
-      "title": "DUI arrest: Hugh Kriska",
+      "title": "Man dies of injuries from a homemade explosive device near Ballaine Road",
       "body": [
-        "Hugh Kriska was arrested on charges of driving under the influence — operating a vehicle while impaired — and endangering the welfare of a child in the first degree. The trooper release states no age for him, and the release records no charge classification for either count.",
-        "Fairbanks, Dec. 31; Alaska State Troopers. Troopers say they responded to a snowmachine collision involving Kriska and a juvenile passenger, that Kriska showed signs of impairment and admitted consuming alcohol, and that a preliminary breath test returned .116 and a later Datamaster sample .130. Troopers say the juvenile passenger was taken to hospital and treated for minor injuries.",
-        "Trooper case AK26127350. No court case has been filed against the arrest."
+        "Larsen Hess, 43, of Fairbanks died on the night of Dec. 31 of injuries from the detonation of a homemade explosive device, Alaska State Troopers say.",
+        "Troopers say they received a 911 call at 11:01 p.m. from a cell phone at a residence in the Ballaine Road area of Fairbanks, that troopers and EMS responded and found Hess with severe injuries to both legs, and that lifesaving efforts were unsuccessful. He was pronounced dead at the scene and his next of kin was notified.",
+        "Troopers say their investigation found the injuries came from a homemade device commonly called a sparkler bomb, which he was standing next to when it exploded. His remains are being taken to the State Medical Examiner's Office for autopsy. Trooper case AK26127360. No charge has been filed."
       ],
       "sources": [
         {
@@ -27,7 +58,159 @@
       ]
     },
     {
-      "id": "assault-arrest-russell-moses",
+      "id": "dui-assault-arrest-haydar-canyurt",
+      "date": "2027-01-01",
+      "time": "10:19",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "4NE-26-00111CR"
+      ],
+      "title": "DUI and assault arrest after a head-on collision: Haydar Canyurt",
+      "body": [
+        "Haydar Canyurt, 48, was arrested on charges of driving under the influence and assault in the third degree - recklessly causing injury with a dangerous instrument. The trooper release states no charge classification for either count, and no court file has been opened against the arrest.",
+        "Steese Highway near Mile 13, Jan. 1 at about 10:19 a.m.; Alaska State Troopers. Troopers say Canyurt was driving a Chevrolet Malibu when he crossed into the oncoming lane and struck a Toyota Tacoma, and that the driver of the Toyota reported injuries. Troopers say they saw signs of impairment and arrested him, and that he was remanded to the Fairbanks Correctional Center.",
+        "Troopers say he was also remanded on an outstanding warrant for criminal trespass. The Nenana court issued that warrant on Dec. 30 in case 4NE-26-00111CR, which charges one count of criminal trespass in the second degree, a Class B misdemeanor, after he did not appear for arraignment. Bail on the warrant is $250. Trooper case AK26127495."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Jan. 1",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=1/1/2027+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4NE-26-00111CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-child-endangerment-court-file-hugh-kriska",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "4FA-27-00003CR"
+      ],
+      "title": "DUI and child endangerment arrest: Hugh Kriska",
+      "body": [
+        "Hugh Louis Kriska III was arrested on charges of driving under the influence and endangering the welfare of a child in the first degree. The trooper release states no age for him and no charge classification for either count.",
+        "Fairbanks, Dec. 31; Alaska State Troopers. Troopers say they responded to a snowmachine collision involving Kriska and a juvenile passenger, that Kriska showed signs of impairment and admitted consuming alcohol, and that a preliminary breath test returned .116 and a later Datamaster sample .130. Troopers say the juvenile passenger was taken to hospital and treated for minor injuries.",
+        "A court file has since been opened, case 4FA-27-00003CR. No charging document has been filed on it, so the court record states no charge and no classification. The court records the offense date as Jan. 1. Trooper case AK26127350. Arraignment Jan. 8, 2027 at 8:30 a.m. in Courtroom 102, Fairbanks."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Jan. 1",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=1/1/2027+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-27-00003CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "dui-arrest-shivang-patel",
+      "date": "2027-01-01",
+      "time": "03:50",
+      "place": "Fairbanks",
+      "agency": "Alaska State Troopers",
+      "category": "dui",
+      "severity": "other",
+      "cases": [
+        "4FA-27-00010CR"
+      ],
+      "title": "DUI arrest: Shivang D. Patel",
+      "body": [
+        "Shivang D. Patel, 33, of Fairbanks was arrested on a charge of driving under the influence under AS 28.35.030(a)(1) - operating a vehicle while impaired. A court file has been opened, but no charging document has been filed on it, so the court record states no charge and no classification.",
+        "Near 575 Harold Bentley Avenue, Fairbanks, Jan. 1 at about 3:50 a.m.; Alaska State Troopers. Troopers say they stopped the vehicle after seeing it travel through a red light at the intersection of Johansen Expressway and Northside Boulevard, that the driver showed signs of impairment and performed poorly on standardized field sobriety tests, and that a preliminary breath test indicated the presence of alcohol. Troopers say he was taken to the Fairbanks post for further testing.",
+        "Case 4FA-27-00010CR, which spells the first name Shirang; trooper case AK26127422. Arraignment Jan. 8, 2027 at 8:30 a.m. in Courtroom 102, Fairbanks."
+      ],
+      "sources": [
+        {
+          "label": "AST daily dispatch, Jan. 1",
+          "url": "https://dailydispatch.dps.alaska.gov/Home/Display?dateReceived=1/1/2027+12:00:00+AM"
+        },
+        {
+          "label": "Alaska CourtView, case 4FA-27-00010CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-child-present-charge-adrianne-peters",
+      "date": "2027-01-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-27-00006CR"
+      ],
+      "title": "Assault and assault-when-a-child-is-present charges: Adrianne Christebelle Peters",
+      "body": [
+        "Adrianne Christebelle Peters is charged with assault in the fourth degree - recklessly causing injury to another person - and two counts of assault when a child is present, all three Class A misdemeanors and all three recorded by the court as domestic violence related.",
+        "Fairbanks, offense dated Jan. 1; charged by the Fairbanks court. No police or trooper account of the incident has been published, and nothing is stated here about anyone else involved.",
+        "Case 4FA-27-00006CR. Arraigned Jan. 1 at 1:30 p.m. in Courtroom 102, with counsel appointed from the bench and conditions of release entered. Pre-trial conference Feb. 25, 2027; trial week of Mar. 8, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-27-00006CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-child-present-charge-wilson-blizzard",
+      "date": "2026-12-31",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-27-00007CR"
+      ],
+      "title": "Assault and driving-while-revoked charges: Wilson Lockard Blizzard",
+      "body": [
+        "Wilson Lockard Blizzard is charged with assault in the fourth degree - recklessly causing injury to another person - and assault when a child is present, both recorded by the court as domestic violence related, and with driving while his license was canceled, suspended or revoked for a criminal offense. All three counts are Class A misdemeanors.",
+        "Fairbanks, offense dated Dec. 31; charged by the Fairbanks court. No police or trooper account of the incident has been published, and nothing is stated here about anyone else involved.",
+        "Case 4FA-27-00007CR. Arraigned Jan. 1 at 1:30 p.m. in Courtroom 102, with counsel appointed from the bench and conditions of release entered. Pre-trial conference Feb. 25, 2027; trial week of Mar. 8, 2027."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-27-00007CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-charge-russell-moses-2027-01-01",
+      "date": "2027-01-01",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "violent",
+      "severity": "misdemeanor",
+      "cases": [
+        "4FA-27-00009CR"
+      ],
+      "title": "Assault charge: Russell Clarence Moses",
+      "body": [
+        "Russell Clarence Moses, 21, is charged with assault in the fourth degree - recklessly causing injury to another person - a Class A misdemeanor, recorded by the court as domestic violence related.",
+        "Fairbanks, offense dated Jan. 1; charged by the Fairbanks court. No police or trooper account of the incident has been published, and nothing is stated here about anyone else involved.",
+        "Case 4FA-27-00009CR. Arraigned Jan. 1 at 1:30 p.m. in Courtroom 102, with the Public Defender Agency appointed from the bench. Pre-trial conference Feb. 25, 2027; trial week of Mar. 8, 2027, before Judge Ben A. Seekins."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4FA-27-00009CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "assault-arrest-russell-moses-file-closed",
       "date": "2026-12-31",
       "time": "01:17",
       "place": "Fairbanks",
@@ -39,23 +222,23 @@
       ],
       "title": "Assault arrest: Russell Clarence Moses",
       "body": [
-        "Russell Clarence Moses, 21, was arrested on a charge of assault in the fourth degree — recklessly causing injury to another person — recorded by police as a misdemeanor.",
+        "Russell Clarence Moses, 21, was arrested on a charge of assault in the fourth degree - recklessly causing injury to another person - recorded by police as a misdemeanor.",
         "3200 block of Adams Drive, Fairbanks, Dec. 31 at 1:17 a.m.; Fairbanks Police. The bulletin records an assault incident at the same address seventeen minutes earlier under the same case number.",
-        "Case 26003930. A court file has been opened; no charge classification and no court date is recorded for it yet."
+        "The court file opened against the arrest was closed on Dec. 31 with no charging document filed on it, so no charge was ever brought on that file. Police case 26003930."
       ],
       "sources": [
         {
-          "label": "Fairbanks Police Department daily bulletin",
+          "label": "Fairbanks Police Department daily bulletin, Dec. 31",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska Court System, Criminal Cases Filed (weekly)",
-          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crchgfiled.pdf"
+          "label": "Alaska Court System, Criminal Cases Disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
         }
       ]
     },
     {
-      "id": "leaving-accident-arrest-tanner-claus",
+      "id": "leaving-accident-court-file-tanner-claus",
       "date": "2026-12-31",
       "time": "15:22",
       "place": "Fairbanks",
@@ -63,22 +246,71 @@
       "category": "other",
       "severity": "other",
       "cases": [
+        "4FA-27-00002CR",
         "26003935"
       ],
       "title": "Leaving the scene of an accident: Tanner Alan Claus",
       "body": [
         "Tanner Alan Claus, 34, was arrested on charges of leaving the scene of an accident without providing information and failing to give immediate notice of an accident, both recorded by police as misdemeanors.",
         "300 block of Driveway Street, Fairbanks, Dec. 31 at 3:22 p.m.; Fairbanks Police.",
-        "Case 26003935. No court file has been opened."
+        "A court file has since been opened, case 4FA-27-00002CR. No charging document has been filed on it, so the court record states no charge and no classification. Police case 26003935. Arraignment Jan. 8, 2027 at 8:30 a.m. in Courtroom 102, Fairbanks."
       ],
       "sources": [
         {
-          "label": "Fairbanks Police Department daily bulletin",
+          "label": "Fairbanks Police Department daily bulletin, Dec. 31",
           "url": "https://fairbanksalaska.policetocitizen.com/DailyBulletin"
         },
         {
-          "label": "Alaska CourtView",
+          "label": "Alaska CourtView, case 4FA-27-00002CR",
           "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "release-violation-unlawful-contact-charge-jason-clark",
+      "date": "2026-12-31",
+      "place": "Delta Junction",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "misdemeanor",
+      "cases": [
+        "4DJ-27-00001CR"
+      ],
+      "title": "Release-violation and unlawful-contact charges: Jason Edward Clark",
+      "body": [
+        "Jason Edward Clark is charged with two counts of violating conditions of release on a misdemeanor case, both Class B misdemeanors, and one count of unlawful contact in breach of a court order, a Class A misdemeanor recorded by the court as domestic violence related.",
+        "Delta Junction, offense dated Dec. 31; charged by the Delta Junction court. No police or trooper account of the incident has been published, and nothing is stated here about anyone else involved.",
+        "Case 4DJ-27-00001CR. Arraigned Jan. 1 at 1:30 p.m. at the Fairbanks courthouse, with the Public Defender Agency appointed from the bench and conditions of release entered. Rural calendar call Feb. 16, 2027 at 3 p.m. at the Delta Junction courthouse, before Judge Yvette Young."
+      ],
+      "sources": [
+        {
+          "label": "Alaska CourtView, case 4DJ-27-00001CR",
+          "url": "https://records.courts.alaska.gov/eaccess/home.page"
+        }
+      ]
+    },
+    {
+      "id": "court-dispositions-fairbanks-2026-12-29-31",
+      "date": "2026-12-29",
+      "place": "Fairbanks",
+      "agency": "Alaska Court System",
+      "category": "court",
+      "severity": "other",
+      "cases": [
+        "4FA-26-00765CR",
+        "4FA-26-01082CR",
+        "4FA-26-01199CR"
+      ],
+      "title": "Two convictions and several dismissals closed at the Fairbanks court",
+      "body": [
+        "Tamra Louise Healy was convicted on a guilty plea of assault in the fourth degree by causing fear of injury, on an offense dated Apr. 28, and of theft in the fourth degree of property worth less than $250, on an offense dated Apr. 24. Two counts of assault in the third degree - causing fear of injury with a weapon - and one count of giving false information as to identity at arrest were dismissed by the prosecution. Cases 4FA-26-00765CR and 4FA-26-01082CR, both closed Dec. 29. The court record states no sentence.",
+        "John Douglas Heffle Jr was convicted on a guilty plea of driving under the influence with a blood alcohol content of .08 percent or more, on an offense dated June 26. Case 4FA-26-01199CR, closed Dec. 29. The court record states no sentence.",
+        "A further Fairbanks file carrying one count of assault in the fourth degree, on an offense dated Sept. 18, was closed on Dec. 31 when the prosecution dismissed the count."
+      ],
+      "sources": [
+        {
+          "label": "Alaska Court System, Criminal Cases Disposed",
+          "url": "https://public.courts.alaska.gov/web/scheduled/docs/crimdisp.pdf"
         }
       ]
     },
@@ -197,6 +429,54 @@
         "case": "4FA-26-02561CR",
         "defendant": "Moses, Russell Clarence",
         "charges": "Charging document pending or not filed; arrested by police on a charge of assault in the fourth degree",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00008CR",
+        "defendant": "Jackson Jr, Theron O'neal",
+        "charges": "Assault 2 (injury with a dangerous instrument, intent), criminal mischief 3, two counts of assault 4, criminal trespass 1; all counts domestic violence related",
+        "felony": true
+      },
+      {
+        "case": "4FA-27-00006CR",
+        "defendant": "Peters, Adrianne Christebelle",
+        "charges": "Assault 4 and two counts of assault when a child is present; all counts domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00007CR",
+        "defendant": "Blizzard, Wilson Lockard",
+        "charges": "Assault 4 and assault when a child is present, both domestic violence related; driving while license canceled, suspended or revoked",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00009CR",
+        "defendant": "Moses, Russell Clarence",
+        "charges": "Assault 4, domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4DJ-27-00001CR",
+        "defendant": "Clark, Jason Edward",
+        "charges": "Two counts of violating conditions of release; unlawful contact in breach of a court order, domestic violence related",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00002CR",
+        "defendant": "Claus, Tanner A",
+        "charges": "Charging document pending or not filed; recorded by police as leaving the scene of an accident",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00003CR",
+        "defendant": "Kriska III, Hugh Louis",
+        "charges": "Charging document pending or not filed; recorded by troopers as DUI and endangering the welfare of a child",
+        "felony": false
+      },
+      {
+        "case": "4FA-27-00010CR",
+        "defendant": "Patel, Shirang D",
+        "charges": "Charging document pending or not filed; recorded by troopers as DUI",
         "felony": false
       }
     ]
@@ -1047,6 +1327,51 @@
       "next": "Preliminary hearing Jan. 8, 2027",
       "judge": "Not assigned",
       "last_docket": "2026-12-29"
+    },
+    {
+      "case": "4FA-27-00008CR",
+      "defendant": "Jackson Jr, Theron O'neal",
+      "level": "Class B felony",
+      "charges": "Assault 2 (injury with a dangerous instrument, intent); criminal mischief 3 (Class C felony); assault 4 x2; criminal trespass 1; all counts domestic violence related",
+      "next": "Preliminary hearing Jan. 11, 2027",
+      "judge": "Temple, Thomas I",
+      "last_docket": "2027-01-01"
+    },
+    {
+      "case": "4FA-27-00006CR",
+      "defendant": "Peters, Adrianne Christebelle",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4; two counts of assault when a child is present; all domestic violence related",
+      "next": "Pre-trial conference Feb. 25, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2027-01-01"
+    },
+    {
+      "case": "4FA-27-00007CR",
+      "defendant": "Blizzard, Wilson Lockard",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4 and assault when a child is present, both domestic violence related; driving while license canceled, suspended or revoked",
+      "next": "Pre-trial conference Feb. 25, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2027-01-01"
+    },
+    {
+      "case": "4FA-27-00009CR",
+      "defendant": "Moses, Russell Clarence",
+      "level": "Class A misdemeanor",
+      "charges": "Assault 4, domestic violence related",
+      "next": "Pre-trial conference Feb. 25, 2027",
+      "judge": "Seekins, Ben A",
+      "last_docket": "2027-01-01"
+    },
+    {
+      "case": "4DJ-27-00001CR",
+      "defendant": "Clark, Jason Edward",
+      "level": "Class A misdemeanor",
+      "charges": "Two counts of violating conditions of release (Class B misdemeanor); unlawful contact in breach of a court order, domestic violence related",
+      "next": "Rural calendar call Feb. 16, 2027",
+      "judge": "Young, Yvette",
+      "last_docket": "2027-01-01"
     }
   ],
   "sources": [
